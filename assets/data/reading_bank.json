@@ -1,0 +1,1086 @@
+{
+  "version": "2026.12.2",
+  "articles": [
+    {
+      "id": "ext_n5_konbini",
+      "level": "N5",
+      "subLevel": "上",
+      "contentType": "scenario",
+      "tags": ["初学者", "生活"],
+      "title": "便利店买便当与加热结账",
+      "summary": "日本便利店最高频的结账对话：加热便当、是否要塑料袋以及用交通卡支付。",
+      "durationSeconds": 42,
+      "accentColorValue": 4279148398,
+      "sentences": [
+        {
+          "id": "ext_n5_konbini_1",
+          "speaker": "店員",
+          "tokens": [
+            {"text": "いらっしゃいませ。", "kana": "", "romaji": "irasshaimase.", "isKey": false},
+            {"text": "お弁当", "kana": "おべんとう", "romaji": "obentou", "isKey": true},
+            {"text": "は", "kana": "", "romaji": "wa", "isKey": false},
+            {"text": "温めますか。", "kana": "あたためますか。", "romaji": "atatamemasu ka.", "isKey": true}
+          ],
+          "cn": "欢迎光临。便当需要加热吗？",
+          "note": "「温めますか」是便利店店员必问高频句，原型为「温める（加热）」。",
+          "blankIndices": [1, 3]
+        },
+        {
+          "id": "ext_n5_konbini_2",
+          "speaker": "ユイ",
+          "tokens": [
+            {"text": "はい、", "kana": "", "romaji": "hai,", "isKey": false},
+            {"text": "お願いします。", "kana": "おねがいします。", "romaji": "onegaishimasu.", "isKey": true},
+            {"text": "お箸", "kana": "おはし", "romaji": "ohashi", "isKey": true},
+            {"text": "も", "kana": "", "romaji": "mo", "isKey": false},
+            {"text": "一膳", "kana": "いちぜん", "romaji": "ichizen", "isKey": false},
+            {"text": "ください。", "kana": "", "romaji": "kudasai.", "isKey": false}
+          ],
+          "cn": "好的，麻烦您了。也请给我一双筷子。",
+          "note": "筷子量词用「膳（ぜん）」，说「一つ」虽能听懂，用「一膳」更地道。",
+          "blankIndices": [1, 2]
+        },
+        {
+          "id": "ext_n5_konbini_3",
+          "speaker": "店員",
+          "tokens": [
+            {"text": "レジ袋", "kana": "れじぶくろ", "romaji": "rejibukuro", "isKey": true},
+            {"text": "は", "kana": "", "romaji": "wa", "isKey": false},
+            {"text": "ご利用", "kana": "ごりよう", "romaji": "goriyou", "isKey": true},
+            {"text": "になりますか。", "kana": "", "romaji": "ni narimasu ka.", "isKey": false}
+          ],
+          "cn": "请问需要购物袋吗？",
+          "note": "日本便利店塑料袋收费，「レジ袋はご利用になりますか」是标准敬语问法。",
+          "blankIndices": [0, 2]
+        },
+        {
+          "id": "ext_n5_konbini_4",
+          "speaker": "ユイ",
+          "tokens": [
+            {"text": "大丈夫", "kana": "だいじょうぶ", "romaji": "daijoubu", "isKey": true},
+            {"text": "です。", "kana": "", "romaji": "desu.", "isKey": false},
+            {"text": "支払いは", "kana": "しはらいは", "romaji": "shiharai wa", "isKey": true},
+            {"text": "スイカで", "kana": "", "romaji": "Suica de", "isKey": false},
+            {"text": "お願いします。", "kana": "おねがいします。", "romaji": "onegaishimasu.", "isKey": false}
+          ],
+          "cn": "不用了。我用西瓜卡结账。",
+          "note": "拒绝不需要的服务时用「大丈夫です」最自然礼貌；支付方式用助词「で」。",
+          "blankIndices": [0, 2]
+        }
+      ]
+    },
+    {
+      "id": "ext_n5_station",
+      "level": "N5",
+      "subLevel": "中",
+      "contentType": "scenario",
+      "tags": ["初学者", "出行"],
+      "title": "在新宿站询问换乘路线",
+      "summary": "向车站工作人员确认去往浅草的换乘站台、车程时间与出口方向。",
+      "durationSeconds": 45,
+      "accentColorValue": 4280640491,
+      "sentences": [
+        {
+          "id": "ext_n5_station_1",
+          "speaker": "田中",
+          "tokens": [
+            {"text": "すみません、", "kana": "", "romaji": "sumimasen,", "isKey": false},
+            {"text": "浅草", "kana": "あさくさ", "romaji": "Asakusa", "isKey": true},
+            {"text": "へ", "kana": "", "romaji": "e", "isKey": false},
+            {"text": "行きたい", "kana": "いきたい", "romaji": "ikitai", "isKey": true},
+            {"text": "んですが。", "kana": "", "romaji": "n desu ga.", "isKey": false}
+          ],
+          "cn": "打扰一下，我想去浅草。",
+          "note": "句尾「～んですが」用于委婉引出请求或提问，比直接说「行きたいです」更柔和。",
+          "blankIndices": [1, 3]
+        },
+        {
+          "id": "ext_n5_station_2",
+          "speaker": "駅員",
+          "tokens": [
+            {"text": "まず", "kana": "", "romaji": "mazu", "isKey": false},
+            {"text": "中央線", "kana": "ちゅうおうせん", "romaji": "Chuuousen", "isKey": true},
+            {"text": "に", "kana": "", "romaji": "ni", "isKey": false},
+            {"text": "乗って、", "kana": "のって、", "romaji": "notte,", "isKey": false},
+            {"text": "神田", "kana": "かんだ", "romaji": "Kanda", "isKey": false},
+            {"text": "で", "kana": "", "romaji": "de", "isKey": false},
+            {"text": "乗り換えて", "kana": "のりかえて", "romaji": "norikaete", "isKey": true},
+            {"text": "ください。", "kana": "", "romaji": "kudasai.", "isKey": false}
+          ],
+          "cn": "请先坐中央线，然后在神田站换乘。",
+          "note": "「～に乗る（乘坐交通工具）」「～で乗り換える（在某站换乘）」是出行黄金搭配。",
+          "blankIndices": [1, 6]
+        },
+        {
+          "id": "ext_n5_station_3",
+          "speaker": "田中",
+          "tokens": [
+            {"text": "ここから", "kana": "", "romaji": "koko kara", "isKey": false},
+            {"text": "どのくらい", "kana": "", "romaji": "dono kurai", "isKey": true},
+            {"text": "かかりますか。", "kana": "", "romaji": "kakarimasu ka.", "isKey": true}
+          ],
+          "cn": "从这里过去大概要多久？",
+          "note": "「どのくらいかかりますか」既可问时间，也可问费用。",
+          "blankIndices": [1, 2]
+        },
+        {
+          "id": "ext_n5_station_4",
+          "speaker": "駅員",
+          "tokens": [
+            {"text": "だいたい", "kana": "", "romaji": "daitai", "isKey": false},
+            {"text": "三十分", "kana": "さんじゅっぷん", "romaji": "sanjuppun", "isKey": true},
+            {"text": "ぐらい", "kana": "", "romaji": "gurai", "isKey": false},
+            {"text": "です。", "kana": "", "romaji": "desu.", "isKey": false},
+            {"text": "気をつけて", "kana": "きをつけて", "romaji": "ki o tsukete", "isKey": true},
+            {"text": "どうぞ。", "kana": "", "romaji": "douzo.", "isKey": false}
+          ],
+          "cn": "大概三十分钟左右。路上请小心。",
+          "note": "「だいたい～ぐらい」表示约数，口语中常搭配使用。",
+          "blankIndices": [1, 4]
+        }
+      ]
+    },
+    {
+      "id": "ext_n5_cafe_podcast",
+      "level": "N5",
+      "subLevel": "下",
+      "contentType": "podcast",
+      "tags": ["初学者", "生活"],
+      "title": "周日早晨的咖啡馆独白",
+      "summary": "慢速清晰的初级日语播客，练习时间表达、日常动词与简单形容词。",
+      "durationSeconds": 48,
+      "accentColorValue": 4293548044,
+      "sentences": [
+        {
+          "id": "ext_n5_cafe_1",
+          "speaker": "ミナ",
+          "tokens": [
+            {"text": "皆さん、", "kana": "みなさん、", "romaji": "minasan,", "isKey": false},
+            {"text": "おはようございます。", "kana": "", "romaji": "ohayou gozaimasu.", "isKey": false},
+            {"text": "今日", "kana": "きょう", "romaji": "kyou", "isKey": false},
+            {"text": "は", "kana": "", "romaji": "wa", "isKey": false},
+            {"text": "とても", "kana": "", "romaji": "totemo", "isKey": false},
+            {"text": "いい天気", "kana": "いいてんき", "romaji": "ii tenki", "isKey": true},
+            {"text": "ですね。", "kana": "", "romaji": "desu ne.", "isKey": false}
+          ],
+          "cn": "大家早上好。今天天气真好啊。",
+          "note": "句尾「ですね」用来寻求听众共鸣，是播客开场最自然的语气词。",
+          "blankIndices": [5]
+        },
+        {
+          "id": "ext_n5_cafe_2",
+          "speaker": "ミナ",
+          "tokens": [
+            {"text": "今、", "kana": "いま、", "romaji": "ima,", "isKey": false},
+            {"text": "駅の", "kana": "えきの", "romaji": "eki no", "isKey": false},
+            {"text": "近くの", "kana": "ちかくの", "romaji": "chikaku no", "isKey": true},
+            {"text": "カフェで", "kana": "", "romaji": "kafe de", "isKey": false},
+            {"text": "コーヒーを", "kana": "", "romaji": "koohii o", "isKey": false},
+            {"text": "飲んでいます。", "kana": "のんでいます。", "romaji": "nonde imasu.", "isKey": true}
+          ],
+          "cn": "现在，我正在车站附近的咖啡馆喝咖啡。",
+          "note": "「～ています」表示动作正在进行；动作发生的场所用助词「で」。",
+          "blankIndices": [2, 5]
+        },
+        {
+          "id": "ext_n5_cafe_3",
+          "speaker": "ミナ",
+          "tokens": [
+            {"text": "この", "kana": "", "romaji": "kono", "isKey": false},
+            {"text": "お店", "kana": "おみせ", "romaji": "omise", "isKey": false},
+            {"text": "は", "kana": "", "romaji": "wa", "isKey": false},
+            {"text": "静か", "kana": "しずか", "romaji": "shizuka", "isKey": true},
+            {"text": "で、", "kana": "", "romaji": "de,", "isKey": false},
+            {"text": "音楽", "kana": "おんがく", "romaji": "ongaku", "isKey": true},
+            {"text": "も", "kana": "", "romaji": "mo", "isKey": false},
+            {"text": "素敵です。", "kana": "すてきです。", "romaji": "suteki desu.", "isKey": false}
+          ],
+          "cn": "这家店很安静，音乐也很棒。",
+          "note": "な形容词并列中顿用「～で」，例如「静かで（既安静又……）」。",
+          "blankIndices": [3, 5]
+        },
+        {
+          "id": "ext_n5_cafe_4",
+          "speaker": "ミナ",
+          "tokens": [
+            {"text": "午後", "kana": "ごご", "romaji": "gogo", "isKey": false},
+            {"text": "は", "kana": "", "romaji": "wa", "isKey": false},
+            {"text": "公園", "kana": "こうえん", "romaji": "kouen", "isKey": true},
+            {"text": "を", "kana": "", "romaji": "o", "isKey": false},
+            {"text": "散歩しよう", "kana": "さんぽしよう", "romaji": "sanpo shiyou", "isKey": true},
+            {"text": "と思います。", "kana": "とおもいます。", "romaji": "to omoimasu.", "isKey": false}
+          ],
+          "cn": "下午我打算去公园散散步。",
+          "note": "在公园里散步、经过某处用助词「を」（公園を散歩する）。",
+          "blankIndices": [2, 4]
+        }
+      ]
+    },
+    {
+      "id": "ext_n4_clinic",
+      "level": "N4",
+      "subLevel": "上",
+      "contentType": "scenario",
+      "tags": ["生活", "留学行政"],
+      "title": "感冒发烧去诊所看病",
+      "summary": "学会向日本医生准确描述嗓子痛、发烧症状，并听懂服药注意事项。",
+      "durationSeconds": 52,
+      "accentColorValue": 4278751666,
+      "sentences": [
+        {
+          "id": "ext_n4_clinic_1",
+          "speaker": "先生",
+          "tokens": [
+            {"text": "今日", "kana": "きょう", "romaji": "kyou", "isKey": false},
+            {"text": "は", "kana": "", "romaji": "wa", "isKey": false},
+            {"text": "どうなさいましたか。", "kana": "", "romaji": "dou nasaimashita ka.", "isKey": true}
+          ],
+          "cn": "今天哪里不舒服？",
+          "note": "「どうなさいましたか」是「どうしましたか」的尊他语，日本诊所问诊开场必听。",
+          "blankIndices": [2]
+        },
+        {
+          "id": "ext_n4_clinic_2",
+          "speaker": "アンナ",
+          "tokens": [
+            {"text": "昨日の夜", "kana": "きのうのよる", "romaji": "kinou no yoru", "isKey": false},
+            {"text": "から", "kana": "", "romaji": "kara", "isKey": false},
+            {"text": "喉が痛くて、", "kana": "のどがいたくて、", "romaji": "nodo ga itakute,", "isKey": true},
+            {"text": "少し", "kana": "すこし", "romaji": "sukoshi", "isKey": false},
+            {"text": "熱", "kana": "ねつ", "romaji": "netsu", "isKey": true},
+            {"text": "も", "kana": "", "romaji": "mo", "isKey": false},
+            {"text": "あります。", "kana": "", "romaji": "arimasu.", "isKey": false}
+          ],
+          "cn": "从昨晚开始喉咙痛，也有点发烧。",
+          "note": "い形容词「痛い」中顿变「痛くて」，用于罗列多种症状。",
+          "blankIndices": [2, 4]
+        },
+        {
+          "id": "ext_n4_clinic_3",
+          "speaker": "先生",
+          "tokens": [
+            {"text": "風邪", "kana": "かぜ", "romaji": "kaze", "isKey": true},
+            {"text": "ですね。", "kana": "", "romaji": "desu ne.", "isKey": false},
+            {"text": "食後に", "kana": "しょくごに", "romaji": "shokugo ni", "isKey": true},
+            {"text": "この薬を", "kana": "このくすりを", "romaji": "kono kusuri o", "isKey": false},
+            {"text": "飲んで", "kana": "のんで", "romaji": "nonde", "isKey": false},
+            {"text": "ください。", "kana": "", "romaji": "kudasai.", "isKey": false}
+          ],
+          "cn": "是感冒了。请在饭后服用这个药。",
+          "note": "日语吃药用动词「飲む（喝）」；「食後（しょくご）」指饭后。",
+          "blankIndices": [0, 2]
+        },
+        {
+          "id": "ext_n4_clinic_4",
+          "speaker": "アンナ",
+          "tokens": [
+            {"text": "分かりました。", "kana": "わかりました。", "romaji": "wakarimashita.", "isKey": false},
+            {"text": "今日", "kana": "きょう", "romaji": "kyou", "isKey": false},
+            {"text": "は", "kana": "", "romaji": "wa", "isKey": false},
+            {"text": "お風呂", "kana": "おふろ", "romaji": "ofuro", "isKey": true},
+            {"text": "に", "kana": "", "romaji": "ni", "isKey": false},
+            {"text": "入っても", "kana": "はいっても", "romaji": "haittemo", "isKey": true},
+            {"text": "いいですか。", "kana": "", "romaji": "ii desu ka.", "isKey": false}
+          ],
+          "cn": "明白了。今天可以泡澡吗？",
+          "note": "「～てもいいですか」用来征求许可，是 N4 核心句型。",
+          "blankIndices": [3, 5]
+        }
+      ]
+    },
+    {
+      "id": "ext_n4_hotel",
+      "level": "N4",
+      "subLevel": "中",
+      "contentType": "scenario",
+      "tags": ["出行", "生活"],
+      "title": "箱根温泉旅馆办理入住",
+      "summary": "旅行住宿实战：核对预约姓名、选择晚餐时间与确认大浴场开放时段。",
+      "durationSeconds": 55,
+      "accentColorValue": 4284369635,
+      "sentences": [
+        {
+          "id": "ext_n4_hotel_1",
+          "speaker": "ケン",
+          "tokens": [
+            {"text": "チェックイン", "kana": "", "romaji": "chekkuin", "isKey": true},
+            {"text": "を", "kana": "", "romaji": "o", "isKey": false},
+            {"text": "お願いします。", "kana": "おねがいします。", "romaji": "onegaishimasu.", "isKey": false},
+            {"text": "予約した", "kana": "よやくした", "romaji": "yoyaku shita", "isKey": true},
+            {"text": "ケンです。", "kana": "", "romaji": "Ken desu.", "isKey": false}
+          ],
+          "cn": "请帮我办理入住。我是预约过的健。",
+          "note": "「予約した＋人名」是报姓名核对订单的简洁地道表达。",
+          "blankIndices": [0, 3]
+        },
+        {
+          "id": "ext_n4_hotel_2",
+          "speaker": "スタッフ",
+          "tokens": [
+            {"text": "お待ちしておりました。", "kana": "おまちしておりました。", "romaji": "omachi shite orimashita.", "isKey": true},
+            {"text": "夕食", "kana": "ゆうしょく", "romaji": "yuushoku", "isKey": true},
+            {"text": "は", "kana": "", "romaji": "wa", "isKey": false},
+            {"text": "六時と", "kana": "ろくじと", "romaji": "rokuji to", "isKey": false},
+            {"text": "七時、", "kana": "しちじ、", "romaji": "shichiji,", "isKey": false},
+            {"text": "どちらが", "kana": "", "romaji": "dochira ga", "isKey": false},
+            {"text": "よろしいですか。", "kana": "", "romaji": "yoroshii desu ka.", "isKey": false}
+          ],
+          "cn": "恭候多时了。晚餐六点和七点，您更方便哪一个？",
+          "note": "「どちらがよろしいですか」是「どちらがいいですか」的礼貌版，用于二选一。",
+          "blankIndices": [0, 1]
+        },
+        {
+          "id": "ext_n4_hotel_3",
+          "speaker": "ケン",
+          "tokens": [
+            {"text": "七時", "kana": "しちじ", "romaji": "shichiji", "isKey": false},
+            {"text": "で", "kana": "", "romaji": "de", "isKey": false},
+            {"text": "お願いします。", "kana": "おねがいします。", "romaji": "onegaishimasu.", "isKey": false},
+            {"text": "温泉", "kana": "おんせん", "romaji": "onsen", "isKey": true},
+            {"text": "は", "kana": "", "romaji": "wa", "isKey": false},
+            {"text": "何時まで", "kana": "なんじまで", "romaji": "nanji made", "isKey": true},
+            {"text": "入れますか。", "kana": "はいれますか。", "romaji": "hairemasu ka.", "isKey": false}
+          ],
+          "cn": "请定在七点。温泉可以泡到几点？",
+          "note": "「入れます」是「入る」的可能态，表示能够进入/泡温泉。",
+          "blankIndices": [3, 5]
+        },
+        {
+          "id": "ext_n4_hotel_4",
+          "speaker": "スタッフ",
+          "tokens": [
+            {"text": "夜", "kana": "よる", "romaji": "yoru", "isKey": false},
+            {"text": "十一時", "kana": "じゅういちじ", "romaji": "juuichiji", "isKey": true},
+            {"text": "まで", "kana": "", "romaji": "made", "isKey": false},
+            {"text": "ご利用", "kana": "ごりよう", "romaji": "goriyou", "isKey": false},
+            {"text": "いただけます。", "kana": "", "romaji": "itadakemasu.", "isKey": false},
+            {"text": "どうぞ", "kana": "", "romaji": "douzo", "isKey": false},
+            {"text": "ごゆっくり。", "kana": "", "romaji": "goyukkuri.", "isKey": true}
+          ],
+          "cn": "可以使用到晚上十一点。祝您度过愉快的时光。",
+          "note": "「どうぞごゆっくり」是旅馆和餐厅常用的客套告别语，意为请慢慢享用/休息。",
+          "blankIndices": [1, 6]
+        }
+      ]
+    },
+    {
+      "id": "ext_n4_matsuri",
+      "level": "N4",
+      "subLevel": "下",
+      "contentType": "lecture",
+      "tags": ["文化", "生活"],
+      "title": "夏日祭典与浴衣小课堂",
+      "summary": "老师带你了解日本夏祭、捞金鱼与穿浴衣时的衣领礼仪常识。",
+      "durationSeconds": 58,
+      "accentColorValue": 4292552567,
+      "sentences": [
+        {
+          "id": "ext_n4_matsuri_1",
+          "speaker": "先生",
+          "tokens": [
+            {"text": "日本の夏", "kana": "にほんのなつ", "romaji": "Nihon no natsu", "isKey": false},
+            {"text": "といえば、", "kana": "", "romaji": "to ieba,", "isKey": true},
+            {"text": "花火大会", "kana": "はなびたいかい", "romaji": "hanabi taikai", "isKey": true},
+            {"text": "と", "kana": "", "romaji": "to", "isKey": false},
+            {"text": "夏祭り", "kana": "なつまつり", "romaji": "natsumatsuri", "isKey": false},
+            {"text": "ですね。", "kana": "", "romaji": "desu ne.", "isKey": false}
+          ],
+          "cn": "说到日本的夏天，就是烟花大会和夏日祭典呢。",
+          "note": "「～といえば」表示“说到……就会联想到……”，开启话题非常实用。",
+          "blankIndices": [1, 2]
+        },
+        {
+          "id": "ext_n4_matsuri_2",
+          "speaker": "ユイ",
+          "tokens": [
+            {"text": "浴衣", "kana": "ゆかた", "romaji": "yukata", "isKey": true},
+            {"text": "を", "kana": "", "romaji": "o", "isKey": false},
+            {"text": "着る", "kana": "きる", "romaji": "kiru", "isKey": false},
+            {"text": "とき、", "kana": "", "romaji": "toki,", "isKey": false},
+            {"text": "気をつけること", "kana": "きをつけること", "romaji": "ki o tsukeru koto", "isKey": true},
+            {"text": "は", "kana": "", "romaji": "wa", "isKey": false},
+            {"text": "ありますか。", "kana": "", "romaji": "arimasu ka.", "isKey": false}
+          ],
+          "cn": "穿浴衣的时候，有什么需要注意的地方吗？",
+          "note": "动词辞书形 +「とき」表示“做……的时候”。",
+          "blankIndices": [0, 4]
+        },
+        {
+          "id": "ext_n4_matsuri_3",
+          "speaker": "先生",
+          "tokens": [
+            {"text": "必ず", "kana": "かならず", "romaji": "kanarazu", "isKey": true},
+            {"text": "左側", "kana": "ひだりがわ", "romaji": "hidarigawa", "isKey": true},
+            {"text": "の襟が", "kana": "のえりが", "romaji": "no eri ga", "isKey": false},
+            {"text": "上に", "kana": "うえに", "romaji": "ue ni", "isKey": false},
+            {"text": "なるように", "kana": "", "romaji": "naru you ni", "isKey": false},
+            {"text": "着ます。", "kana": "きます。", "romaji": "kimasu.", "isKey": false}
+          ],
+          "cn": "一定要穿成左侧衣领压在上面（右衽）。",
+          "note": "和服与浴衣都必须是左压右（右前），反过来穿则是丧服穿法。",
+          "blankIndices": [0, 1]
+        },
+        {
+          "id": "ext_n4_matsuri_4",
+          "speaker": "ユイ",
+          "tokens": [
+            {"text": "なるほど！", "kana": "", "romaji": "naruhodo!", "isKey": false},
+            {"text": "間違えない", "kana": "まちがえない", "romaji": "machigaenai", "isKey": true},
+            {"text": "ように", "kana": "", "romaji": "you ni", "isKey": true},
+            {"text": "覚えて", "kana": "おぼえて", "romaji": "oboete", "isKey": false},
+            {"text": "おきます。", "kana": "", "romaji": "okimasu.", "isKey": false}
+          ],
+          "cn": "原来如此！为了不弄错，我先记住。",
+          "note": "「～ないように」表示“为了不……”；「～ておく」表示事先做好准备。",
+          "blankIndices": [1, 2]
+        }
+      ]
+    },
+    {
+      "id": "ext_n3_cityhall",
+      "level": "N3",
+      "subLevel": "上",
+      "contentType": "scenario",
+      "tags": ["留学行政", "生活"],
+      "title": "区役所办理迁入手续与医保",
+      "summary": "刚到日本留学必经的一关：提交在留卡、办理住民登录并加入国民健康保险。",
+      "durationSeconds": 62,
+      "accentColorValue": 4280640491,
+      "sentences": [
+        {
+          "id": "ext_n3_cityhall_1",
+          "speaker": "ケン",
+          "tokens": [
+            {"text": "先週", "kana": "せんしゅう", "romaji": "senshuu", "isKey": false},
+            {"text": "引っ越して", "kana": "ひっこして", "romaji": "hikkoshite", "isKey": true},
+            {"text": "きたので、", "kana": "", "romaji": "kita node,", "isKey": false},
+            {"text": "転入届", "kana": "てんにゅうとどけ", "romaji": "tennyuutodoke", "isKey": true},
+            {"text": "を", "kana": "", "romaji": "o", "isKey": false},
+            {"text": "出したいです。", "kana": "だしたいです。", "romaji": "dashitai desu.", "isKey": false}
+          ],
+          "cn": "因为上周刚搬过来，我想提交迁入申报表。",
+          "note": "「転入届（迁入申报）」通常需要在搬家后 14 天内到当地役所办理。",
+          "blankIndices": [1, 3]
+        },
+        {
+          "id": "ext_n3_cityhall_2",
+          "speaker": "窓口",
+          "tokens": [
+            {"text": "かしこまりました。", "kana": "", "romaji": "kashikomarimashita.", "isKey": false},
+            {"text": "在留カード", "kana": "ざいりゅうかーど", "romaji": "zairyuu kaado", "isKey": true},
+            {"text": "と", "kana": "", "romaji": "to", "isKey": false},
+            {"text": "パスポートを", "kana": "", "romaji": "pasupooto o", "isKey": false},
+            {"text": "お預かりします。", "kana": "おあずかりします。", "romaji": "oazukari shimasu.", "isKey": true}
+          ],
+          "cn": "好的。请把在留卡和护照交给我暂存核验。",
+          "note": "「お預かりします」是窗口人员收下证件或现金时最常用的谦让语。",
+          "blankIndices": [1, 4]
+        },
+        {
+          "id": "ext_n3_cityhall_3",
+          "speaker": "ケン",
+          "tokens": [
+            {"text": "ついでに", "kana": "", "romaji": "tsuide ni", "isKey": true},
+            {"text": "国民健康保険", "kana": "こくみんけんこうほけん", "romaji": "kokumin kenkou hoken", "isKey": true},
+            {"text": "の", "kana": "", "romaji": "no", "isKey": false},
+            {"text": "加入手続き", "kana": "かにゅうてつづき", "romaji": "kanyuu tetsuzuki", "isKey": false},
+            {"text": "も", "kana": "", "romaji": "mo", "isKey": false},
+            {"text": "できますか。", "kana": "", "romaji": "dekimasu ka.", "isKey": false}
+          ],
+          "cn": "顺便也能办一下国民健康保险的加入手续吗？",
+          "note": "「ついでに」是 N3 重点副词，表示“顺便、顺带做另一件事”。",
+          "blankIndices": [0, 1]
+        },
+        {
+          "id": "ext_n3_cityhall_4",
+          "speaker": "窓口",
+          "tokens": [
+            {"text": "はい、", "kana": "", "romaji": "hai,", "isKey": false},
+            {"text": "住所登録", "kana": "じゅうしょとうろく", "romaji": "juusho touroku", "isKey": true},
+            {"text": "が", "kana": "", "romaji": "ga", "isKey": false},
+            {"text": "終わり次第、", "kana": "おわりしだい、", "romaji": "owari shidai,", "isKey": true},
+            {"text": "隣の窓口へ", "kana": "となりのまどぐちへ", "romaji": "tonari no madoguchi e", "isKey": false},
+            {"text": "ご案内します。", "kana": "ごあんないします。", "romaji": "goannai shimasu.", "isKey": false}
+          ],
+          "cn": "可以的，地址登记一完成，我就引导您去旁边窗口办理。",
+          "note": "「动词ます形 + 次第（しだい）」是 N3/N2 核心语法，意为“一……就立刻……”。",
+          "blankIndices": [1, 3]
+        }
+      ]
+    },
+    {
+      "id": "ext_n3_baito",
+      "level": "N3",
+      "subLevel": "中",
+      "contentType": "scenario",
+      "tags": ["职场", "留学行政"],
+      "title": "咖啡店兼职面试沟通",
+      "summary": "练习留学生打工面试高频问答：说明每周可出勤时段与表达工作热情。",
+      "durationSeconds": 60,
+      "accentColorValue": 4293548044,
+      "sentences": [
+        {
+          "id": "ext_n3_baito_1",
+          "speaker": "店長",
+          "tokens": [
+            {"text": "週に", "kana": "しゅうに", "romaji": "shuu ni", "isKey": false},
+            {"text": "どのくらい", "kana": "", "romaji": "dono kurai", "isKey": false},
+            {"text": "シフト", "kana": "", "romaji": "shifuto", "isKey": true},
+            {"text": "に", "kana": "", "romaji": "ni", "isKey": false},
+            {"text": "入れそうですか。", "kana": "はいれそうですか。", "romaji": "hairesou desu ka.", "isKey": true}
+          ],
+          "cn": "每周大概能排几次班呢？",
+          "note": "「シフトに入る」指排班/出勤；「入れそう」是可能态加样态「そう」，语气更柔和。",
+          "blankIndices": [2, 4]
+        },
+        {
+          "id": "ext_n3_baito_2",
+          "speaker": "ミナ",
+          "tokens": [
+            {"text": "平日の夕方", "kana": "へいじつのゆうがた", "romaji": "heijitsu no yuugata", "isKey": true},
+            {"text": "と", "kana": "", "romaji": "to", "isKey": false},
+            {"text": "土日", "kana": "どにち", "romaji": "donichi", "isKey": false},
+            {"text": "でしたら、", "kana": "", "romaji": "deshitara,", "isKey": false},
+            {"text": "週三日", "kana": "しゅうみっか", "romaji": "shuu mikka", "isKey": true},
+            {"text": "入れます。", "kana": "はいれます。", "romaji": "hairemasu.", "isKey": false}
+          ],
+          "cn": "如果是工作日的傍晚和周末的话，我每周可以出勤三天。",
+          "note": "「～でしたら」是比「～なら」更客气的假设条件表达，面试中极好用。",
+          "blankIndices": [0, 4]
+        },
+        {
+          "id": "ext_n3_baito_3",
+          "speaker": "店長",
+          "tokens": [
+            {"text": "接客", "kana": "せっきゃく", "romaji": "sekkyaku", "isKey": true},
+            {"text": "の", "kana": "", "romaji": "no", "isKey": false},
+            {"text": "アルバイトは", "kana": "", "romaji": "arubaito wa", "isKey": false},
+            {"text": "初めて", "kana": "はじめて", "romaji": "hajimete", "isKey": true},
+            {"text": "ですか。", "kana": "", "romaji": "desu ka.", "isKey": false}
+          ],
+          "cn": "这是你第一次做接待客人的兼职吗？",
+          "note": "「接客（せっきゃく）」涵盖餐厅、便利店、咖啡店等面向顾客的服务岗位。",
+          "blankIndices": [0, 3]
+        },
+        {
+          "id": "ext_n3_baito_4",
+          "speaker": "ミナ",
+          "tokens": [
+            {"text": "はい、", "kana": "", "romaji": "hai,", "isKey": false},
+            {"text": "未経験", "kana": "みけいけん", "romaji": "mikeiken", "isKey": true},
+            {"text": "ですが、", "kana": "", "romaji": "desu ga,", "isKey": false},
+            {"text": "早く仕事を覚えて", "kana": "はやくしごとをおぼえて", "romaji": "hayaku shigoto o oboete", "isKey": true},
+            {"text": "頑張りたいです。", "kana": "がんばりたいです。", "romaji": "ganbaritai desu.", "isKey": false}
+          ],
+          "cn": "是的，虽然没有经验，但我想尽快熟悉工作好好努力。",
+          "note": "「未経験ですが、～」是面试中化解无经验短板的标准高情商转折句。",
+          "blankIndices": [1, 3]
+        }
+      ]
+    },
+    {
+      "id": "ext_n3_remote_podcast",
+      "level": "N3",
+      "subLevel": "下",
+      "contentType": "podcast",
+      "tags": ["生活", "文化"],
+      "title": "电车通勤与「断舍离」习惯",
+      "summary": "双人轻松日语播客，聊聊减少物品后每天早晨多出二十分钟的真实体验。",
+      "durationSeconds": 65,
+      "accentColorValue": 4279148398,
+      "sentences": [
+        {
+          "id": "ext_n3_remote_1",
+          "speaker": "ハル",
+          "tokens": [
+            {"text": "最近、", "kana": "さいきん、", "romaji": "saikin,", "isKey": false},
+            {"text": "部屋の物を", "kana": "へやのものを", "romaji": "heya no mono o", "isKey": false},
+            {"text": "半分ぐらい", "kana": "はんぶんぐらい", "romaji": "hanbun gurai", "isKey": true},
+            {"text": "減らして", "kana": "へらして", "romaji": "herashite", "isKey": true},
+            {"text": "みたんです。", "kana": "", "romaji": "mita n desu.", "isKey": false}
+          ],
+          "cn": "最近我试着把房间里的东西减少了一半左右。",
+          "note": "「～てみる」表示尝试做某事；「減らす」是他动词（主动减少）。",
+          "blankIndices": [2, 3]
+        },
+        {
+          "id": "ext_n3_remote_2",
+          "speaker": "ユイ",
+          "tokens": [
+            {"text": "すごいですね！", "kana": "", "romaji": "sugoi desu ne!", "isKey": false},
+            {"text": "生活は", "kana": "せいかつは", "romaji": "seikatsu wa", "isKey": false},
+            {"text": "どんなふうに", "kana": "", "romaji": "donna fuu ni", "isKey": true},
+            {"text": "変わりましたか。", "kana": "かわりましたか。", "romaji": "kawarimashita ka.", "isKey": true}
+          ],
+          "cn": "好厉害啊！生活发生了怎样的变化呢？",
+          "note": "「どんなふうに」意为“以怎样的方式”，比「どう」更具画面感。",
+          "blankIndices": [2, 3]
+        },
+        {
+          "id": "ext_n3_remote_3",
+          "speaker": "ハル",
+          "tokens": [
+            {"text": "朝", "kana": "あさ", "romaji": "asa", "isKey": false},
+            {"text": "服を", "kana": "ふくを", "romaji": "fuku o", "isKey": false},
+            {"text": "選ぶ時間", "kana": "えらぶじかん", "romaji": "erabu jikan", "isKey": true},
+            {"text": "が", "kana": "", "romaji": "ga", "isKey": false},
+            {"text": "なくなって、", "kana": "", "romaji": "nakunatte,", "isKey": false},
+            {"text": "心に余裕", "kana": "こころによゆう", "romaji": "kokoro ni yoyuu", "isKey": true},
+            {"text": "が", "kana": "", "romaji": "ga", "isKey": false},
+            {"text": "できました。", "kana": "", "romaji": "dekimashita.", "isKey": false}
+          ],
+          "cn": "早上不用花时间挑衣服，心里从容了许多。",
+          "note": "「心に余裕ができる」是地道惯用语，意为内心变得从容不迫。",
+          "blankIndices": [2, 5]
+        },
+        {
+          "id": "ext_n3_remote_4",
+          "speaker": "ユイ",
+          "tokens": [
+            {"text": "私も", "kana": "わたしも", "romaji": "watashi mo", "isKey": false},
+            {"text": "今週末、", "kana": "こんしゅうまつ、", "romaji": "konshuumatsu,", "isKey": false},
+            {"text": "まずは", "kana": "", "romaji": "mazu wa", "isKey": false},
+            {"text": "机の上", "kana": "つくえのうえ", "romaji": "tsukue no ue", "isKey": true},
+            {"text": "から", "kana": "", "romaji": "kara", "isKey": false},
+            {"text": "片付けてみよう", "kana": "かたづけてみよう", "romaji": "katazukete miyou", "isKey": true},
+            {"text": "かな。", "kana": "", "romaji": "kana.", "isKey": false}
+          ],
+          "cn": "那我这周末也先从书桌开始整理试试吧。",
+          "note": "意向形 +「かな」用于自言自语或轻松提出打算。",
+          "blankIndices": [3, 5]
+        }
+      ]
+    },
+    {
+      "id": "ext_n2_meeting",
+      "level": "N2",
+      "subLevel": "上",
+      "contentType": "scenario",
+      "tags": ["职场"],
+      "title": "向部长汇报项目延期与补救方案",
+      "summary": "日企职场「报联商」实战：先给结论、说明原因，并主动提出可落地的挽回措施。",
+      "durationSeconds": 68,
+      "accentColorValue": 4284369635,
+      "sentences": [
+        {
+          "id": "ext_n2_meeting_1",
+          "speaker": "田中",
+          "tokens": [
+            {"text": "部長、", "kana": "ぶちょう、", "romaji": "buchou,", "isKey": false},
+            {"text": "今", "kana": "いま", "romaji": "ima", "isKey": false},
+            {"text": "少し", "kana": "すこし", "romaji": "sukoshi", "isKey": false},
+            {"text": "お時間", "kana": "おじかん", "romaji": "ojikan", "isKey": true},
+            {"text": "よろしいでしょうか。", "kana": "", "romaji": "yoroshii deshou ka.", "isKey": true}
+          ],
+          "cn": "部长，您现在方便借一步说话吗？",
+          "note": "职场找上司汇报前的标准敲门句：「今少しお時間よろしいでしょうか」。",
+          "blankIndices": [3, 4]
+        },
+        {
+          "id": "ext_n2_meeting_2",
+          "speaker": "田中",
+          "tokens": [
+            {"text": "仕様変更", "kana": "しようへんこう", "romaji": "shiyou henkou", "isKey": true},
+            {"text": "に伴い、", "kana": "にともない、", "romaji": "ni tomonai,", "isKey": true},
+            {"text": "納期", "kana": "のうき", "romaji": "nouki", "isKey": false},
+            {"text": "が", "kana": "", "romaji": "ga", "isKey": false},
+            {"text": "二日ほど", "kana": "ふつかほど", "romaji": "futsuka hodo", "isKey": false},
+            {"text": "遅れる見込みです。", "kana": "おくれるみこみです。", "romaji": "okureru mikomi desu.", "isKey": false}
+          ],
+          "cn": "随着需求规格变更，交付日期预计会推迟两天左右。",
+          "note": "「～に伴い（伴随着……）」与「～見込みです（预计……）」都是 N2 职场高频表达。",
+          "blankIndices": [0, 1]
+        },
+        {
+          "id": "ext_n2_meeting_3",
+          "speaker": "部長",
+          "tokens": [
+            {"text": "分かった。", "kana": "わかった。", "romaji": "wakatta.", "isKey": false},
+            {"text": "取引先", "kana": "とりひきさき", "romaji": "torihikisaki", "isKey": true},
+            {"text": "への", "kana": "", "romaji": "e no", "isKey": false},
+            {"text": "影響", "kana": "えいきょう", "romaji": "eikyou", "isKey": true},
+            {"text": "を", "kana": "", "romaji": "o", "isKey": false},
+            {"text": "最小限に", "kana": "さいしょうげんに", "romaji": "saishougen ni", "isKey": false},
+            {"text": "抑える案", "kana": "おさえるあん", "romaji": "osaeru an", "isKey": false},
+            {"text": "はあるか。", "kana": "", "romaji": "wa aru ka.", "isKey": false}
+          ],
+          "cn": "知道了。有把对客户的影响降到最低的方案吗？",
+          "note": "「最小限に抑える（控制在最低限度）」是商业与项目管理常见固定搭配。",
+          "blankIndices": [1, 3]
+        },
+        {
+          "id": "ext_n2_meeting_4",
+          "speaker": "田中",
+          "tokens": [
+            {"text": "重要機能", "kana": "じゅうようきのう", "romaji": "juuyou kinou", "isKey": true},
+            {"text": "を", "kana": "", "romaji": "o", "isKey": false},
+            {"text": "先行リリース", "kana": "せんこうりりーす", "romaji": "senkou ririisu", "isKey": true},
+            {"text": "することで、", "kana": "", "romaji": "suru koto de,", "isKey": false},
+            {"text": "期日通りに", "kana": "きじつどおりに", "romaji": "kijitsudoori ni", "isKey": false},
+            {"text": "対応可能です。", "kana": "たいおうかのうです。", "romaji": "taiou kanou desu.", "isKey": false}
+          ],
+          "cn": "通过先行发布核心功能，我们可以按原定日期交付。",
+          "note": "「～することで（通过做某事）」连接手段与结果；「期日通り」指如期。",
+          "blankIndices": [0, 2]
+        }
+      ]
+    },
+    {
+      "id": "ext_n2_bank",
+      "level": "N2",
+      "subLevel": "中",
+      "contentType": "scenario",
+      "tags": ["留学行政", "生活"],
+      "title": "银行柜台开户与网银转账开通",
+      "summary": "掌握日本银行开户审查提问、印章/签名确认以及跨境汇款限额相关词汇。",
+      "durationSeconds": 66,
+      "accentColorValue": 4278751666,
+      "sentences": [
+        {
+          "id": "ext_n2_bank_1",
+          "speaker": "アンナ",
+          "tokens": [
+            {"text": "普通預金口座", "kana": "ふつうよきんこうざ", "romaji": "futsuu yokin kouza", "isKey": true},
+            {"text": "を", "kana": "", "romaji": "o", "isKey": false},
+            {"text": "新規で", "kana": "しんきで", "romaji": "shinki de", "isKey": false},
+            {"text": "開設したい", "kana": "かいせつしたい", "romaji": "kaisetsu shitai", "isKey": true},
+            {"text": "のですが。", "kana": "", "romaji": "no desu ga.", "isKey": false}
+          ],
+          "cn": "我想新开一个活期储蓄账户。",
+          "note": "日本日常存取与收工资用的都是「普通預金口座」，开户动词用「開設する」。",
+          "blankIndices": [0, 3]
+        },
+        {
+          "id": "ext_n2_bank_2",
+          "speaker": "担当者",
+          "tokens": [
+            {"text": "恐れ入りますが、", "kana": "おそれいりますが、", "romaji": "osoreirimasu ga,", "isKey": true},
+            {"text": "口座の", "kana": "こうざの", "romaji": "kouza no", "isKey": false},
+            {"text": "ご利用目的", "kana": "ごりようもくてき", "romaji": "goriyou mokuteki", "isKey": true},
+            {"text": "を", "kana": "", "romaji": "o", "isKey": false},
+            {"text": "お聞かせください。", "kana": "おきかせください。", "romaji": "okikase kudasai.", "isKey": false}
+          ],
+          "cn": "不好意思打扰，请告知一下您开设账户的用途。",
+          "note": "「恐れ入りますが」是比「すみませんが」更高一级的礼貌缓冲语。",
+          "blankIndices": [0, 2]
+        },
+        {
+          "id": "ext_n2_bank_3",
+          "speaker": "アンナ",
+          "tokens": [
+            {"text": "学費の", "kana": "がくひの", "romaji": "gakuhi no", "isKey": false},
+            {"text": "引き落とし", "kana": "ひきおとし", "romaji": "hikiotoshi", "isKey": true},
+            {"text": "と、", "kana": "", "romaji": "to,", "isKey": false},
+            {"text": "アルバイト代の", "kana": "あるばいとだいの", "romaji": "arubaitodai no", "isKey": false},
+            {"text": "受け取り", "kana": "うけとり", "romaji": "uketori", "isKey": true},
+            {"text": "に", "kana": "", "romaji": "ni", "isKey": false},
+            {"text": "使います。", "kana": "つかいます。", "romaji": "tsukaimasu.", "isKey": false}
+          ],
+          "cn": "用于学费自动扣款以及接收兼职薪水。",
+          "note": "「引き落とし」专指水电费、房租、学费等银行自动代扣。",
+          "blankIndices": [1, 4]
+        },
+        {
+          "id": "ext_n2_bank_4",
+          "speaker": "担当者",
+          "tokens": [
+            {"text": "承知いたしました。", "kana": "しょうちいたしました。", "romaji": "shouchi itashimashita.", "isKey": false},
+            {"text": "キャッシュカード", "kana": "", "romaji": "kyasshu kaado", "isKey": true},
+            {"text": "は", "kana": "", "romaji": "wa", "isKey": false},
+            {"text": "一週間ほどで", "kana": "いっしゅうかんほどで", "romaji": "isshuukan hodo de", "isKey": false},
+            {"text": "ご自宅に", "kana": "ごじたくに", "romaji": "gojitaku ni", "isKey": false},
+            {"text": "郵送されます。", "kana": "ゆうそうされます。", "romaji": "yuusou saremasu.", "isKey": true}
+          ],
+          "cn": "明白了。银行卡大约会在一周内邮寄到您的住处。",
+          "note": "日本银行开户当天一般先拿存折或回执，实体「キャッシュカード」随后挂号邮寄。",
+          "blankIndices": [1, 5]
+        }
+      ]
+    },
+    {
+      "id": "ext_n2_washoku",
+      "level": "N2",
+      "subLevel": "下",
+      "contentType": "lecture",
+      "tags": ["文化"],
+      "title": "和食里的「旬」与四季感",
+      "summary": "文化讲座：探讨日本料理为何重视应季食材、器皿配色与自然和谐。",
+      "durationSeconds": 70,
+      "accentColorValue": 4292552567,
+      "sentences": [
+        {
+          "id": "ext_n2_washoku_1",
+          "speaker": "司会",
+          "tokens": [
+            {"text": "和食の", "kana": "わしょくの", "romaji": "washoku no", "isKey": false},
+            {"text": "魅力を語る", "kana": "みりょくをかたる", "romaji": "miryoku o kataru", "isKey": false},
+            {"text": "うえで、", "kana": "", "romaji": "ue de,", "isKey": true},
+            {"text": "「旬」という", "kana": "「しゅん」という", "romaji": "'shun' to iu", "isKey": true},
+            {"text": "言葉が", "kana": "ことばが", "romaji": "kotoba ga", "isKey": false},
+            {"text": "欠かせません。", "kana": "かかせません。", "romaji": "kakasemasen.", "isKey": false}
+          ],
+          "cn": "在谈论和食的魅力时，“旬（应季）”这个词不可或缺。",
+          "note": "「～うえで（在……方面/做……时）」和「欠かせない（不可或缺）」是 N2 阅读高频组合。",
+          "blankIndices": [2, 3]
+        },
+        {
+          "id": "ext_n2_washoku_2",
+          "speaker": "教授",
+          "tokens": [
+            {"text": "その季節に", "kana": "そのきせつに", "romaji": "sono kisetsu ni", "isKey": false},
+            {"text": "最も", "kana": "もっとも", "romaji": "mottomo", "isKey": false},
+            {"text": "栄養価", "kana": "えいようか", "romaji": "eiyouka", "isKey": true},
+            {"text": "が高く、", "kana": "がたかく、", "romaji": "ga takaku,", "isKey": false},
+            {"text": "味が乗った", "kana": "あじがのった", "romaji": "aji ga notta", "isKey": true},
+            {"text": "食材を", "kana": "しょくざいを", "romaji": "shokuzai o", "isKey": false},
+            {"text": "指します。", "kana": "さします。", "romaji": "sashimasu.", "isKey": false}
+          ],
+          "cn": "它指的是在那个季节营养价值最高、风味最足的食材。",
+          "note": "「味が乗る」形象地表示食材成熟入味、恰到好处。",
+          "blankIndices": [2, 4]
+        },
+        {
+          "id": "ext_n2_washoku_3",
+          "speaker": "教授",
+          "tokens": [
+            {"text": "味付け", "kana": "あじつけ", "romaji": "ajitsuke", "isKey": true},
+            {"text": "を", "kana": "", "romaji": "o", "isKey": false},
+            {"text": "控えめにして、", "kana": "ひかえめにして、", "romaji": "hikaeme ni shite,", "isKey": true},
+            {"text": "素材本来の", "kana": "そざいほんらいの", "romaji": "sozai honrai no", "isKey": false},
+            {"text": "旨みを", "kana": "うまみを", "romaji": "umami o", "isKey": false},
+            {"text": "引き出します。", "kana": "ひきだします。", "romaji": "hikidashimasu.", "isKey": false}
+          ],
+          "cn": "通过克制调味，将食材原本的鲜味激发出来。",
+          "note": "「控えめにする（适度克制）」与「旨みを引き出す（引出鲜味）」是美食节目高频句。",
+          "blankIndices": [0, 2]
+        },
+        {
+          "id": "ext_n2_washoku_4",
+          "speaker": "司会",
+          "tokens": [
+            {"text": "料理だけでなく、", "kana": "りょうりだけでなく、", "romaji": "ryouri dake de naku,", "isKey": false},
+            {"text": "器や", "kana": "うつわや", "romaji": "utsuwa ya", "isKey": true},
+            {"text": "盛り付け", "kana": "もりつけ", "romaji": "moritsuke", "isKey": true},
+            {"text": "からも", "kana": "", "romaji": "kara mo", "isKey": false},
+            {"text": "季節を感じられる", "kana": "きせつをかんじられる", "romaji": "kisetsu o kanjirareru", "isKey": false},
+            {"text": "わけですね。", "kana": "", "romaji": "wake desu ne.", "isKey": false}
+          ],
+          "cn": "也就是说不仅从菜品，连器皿和摆盘中都能感受到季节变化呢。",
+          "note": "「～わけですね」表示听完解释后恍然大悟、总结对方观点。",
+          "blankIndices": [1, 2]
+        }
+      ]
+    },
+    {
+      "id": "ext_n1_negotiation",
+      "level": "N1",
+      "subLevel": "上",
+      "contentType": "scenario",
+      "tags": ["职场"],
+      "title": "商务合作报价与条件斡旋",
+      "summary": "高阶商务日语交锋：既守住成本底线，又以分阶段方案达成双赢妥协。",
+      "durationSeconds": 75,
+      "accentColorValue": 4280640491,
+      "sentences": [
+        {
+          "id": "ext_n1_nego_1",
+          "speaker": "ミナ",
+          "tokens": [
+            {"text": "ご提示いただいた", "kana": "ごていじいただいた", "romaji": "goteiji itadaita", "isKey": true},
+            {"text": "お見積もり", "kana": "おみつもり", "romaji": "omitsumori", "isKey": true},
+            {"text": "ですが、", "kana": "", "romaji": "desu ga,", "isKey": false},
+            {"text": "社内予算を", "kana": "しゃないよさんを", "romaji": "shanai yosan o", "isKey": false},
+            {"text": "やや上回っております。", "kana": "ややうわまわっております。", "romaji": "yaya uwamawatte orimasu.", "isKey": false}
+          ],
+          "cn": "关于贵方提供的报价单，略微超出了我司的内部预算。",
+          "note": "商务谈判中用「やや上回る（略微超出）」比直接说“太贵了”专业得多。",
+          "blankIndices": [0, 1]
+        },
+        {
+          "id": "ext_n1_nego_2",
+          "speaker": "部長",
+          "tokens": [
+            {"text": "品質を", "kana": "ひんしつを", "romaji": "hinshitsu o", "isKey": false},
+            {"text": "担保する", "kana": "たんぽする", "romaji": "tanpo suru", "isKey": true},
+            {"text": "以上、", "kana": "いじょう、", "romaji": "ijou,", "isKey": true},
+            {"text": "単価の大幅な", "kana": "たんかのおおはばな", "romaji": "tanka no oohaba na", "isKey": false},
+            {"text": "引き下げは", "kana": "ひきさげは", "romaji": "hikisage wa", "isKey": false},
+            {"text": "致しかねます。", "kana": "いたしかねます。", "romaji": "itashikanemasu.", "isKey": false}
+          ],
+          "cn": "既然要保证质量，单价方面我们实在难以大幅下调。",
+          "note": "「～かねます（难以做到）」是 N1 商务委婉拒绝的核心文法，「担保する」意为保障。",
+          "blankIndices": [1, 2]
+        },
+        {
+          "id": "ext_n1_nego_3",
+          "speaker": "ミナ",
+          "tokens": [
+            {"text": "承知しました。", "kana": "しょうちしました。", "romaji": "shouchi shimashita.", "isKey": false},
+            {"text": "それでは", "kana": "", "romaji": "sore dewa", "isKey": false},
+            {"text": "年間契約を", "kana": "ねんかんけいやくを", "romaji": "nenkan keiyaku o", "isKey": true},
+            {"text": "前提に、", "kana": "ぜんていに、", "romaji": "zentei ni,", "isKey": true},
+            {"text": "初期費用を", "kana": "しょきひようを", "romaji": "shoki hiyou o", "isKey": false},
+            {"text": "調整いただけませんか。", "kana": "ちょうせいいただけませんか。", "romaji": "chousei itadakemasen ka.", "isKey": false}
+          ],
+          "cn": "明白了。那么以签订年度合同为前提，能否请贵方调整一下初期费用？",
+          "note": "「～を前提に（以……为前提）」用于抛出交换条件，推动僵局破冰。",
+          "blankIndices": [2, 3]
+        },
+        {
+          "id": "ext_n1_nego_4",
+          "speaker": "部長",
+          "tokens": [
+            {"text": "その条件", "kana": "そのじょうけん", "romaji": "sono jouken", "isKey": false},
+            {"text": "であれば、", "kana": "", "romaji": "de areba,", "isKey": false},
+            {"text": "前向きに", "kana": "まえむきに", "romaji": "maemuki ni", "isKey": true},
+            {"text": "検討させて", "kana": "けんとうさせて", "romaji": "kentou sasete", "isKey": true},
+            {"text": "いただきます。", "kana": "", "romaji": "itadakimasu.", "isKey": false}
+          ],
+          "cn": "如果是这个条件的话，我们会积极进行内部评估。",
+          "note": "「前向きに検討する」在日语商务中表示实质上大概率愿意推进，但需走内部审批。",
+          "blankIndices": [2, 3]
+        }
+      ]
+    },
+    {
+      "id": "ext_n1_ai_podcast",
+      "level": "N1",
+      "subLevel": "中",
+      "contentType": "podcast",
+      "tags": ["职场", "文化"],
+      "title": "AI 时代的人类创造力对谈",
+      "summary": "深度日语访谈播客：探讨生成式 AI 普及后，「提出好问题」为何成为核心竞争力。",
+      "durationSeconds": 78,
+      "accentColorValue": 4284369635,
+      "sentences": [
+        {
+          "id": "ext_n1_ai_1",
+          "speaker": "司会",
+          "tokens": [
+            {"text": "生成AIの", "kana": "せいせいえーあいの", "romaji": "seisei AI no", "isKey": true},
+            {"text": "普及により、", "kana": "ふきゅうにより、", "romaji": "fukyuu ni yori,", "isKey": false},
+            {"text": "人間の仕事は", "kana": "にんげんのしごとは", "romaji": "ningen no shigoto wa", "isKey": false},
+            {"text": "根底から", "kana": "こんていから", "romaji": "kontei kara", "isKey": true},
+            {"text": "覆されつつあります。", "kana": "くつがえされつつあります。", "romaji": "kutsugaesaretsutsu arimasu.", "isKey": false}
+          ],
+          "cn": "随着生成式 AI 的普及，人类的工作正在被从根本上颠覆。",
+          "note": "「～つつある」表示变化正在持续推进；「根底から覆す」意为彻底颠覆。",
+          "blankIndices": [0, 3]
+        },
+        {
+          "id": "ext_n1_ai_2",
+          "speaker": "教授",
+          "tokens": [
+            {"text": "確かに", "kana": "たしかに", "romaji": "tashika ni", "isKey": false},
+            {"text": "効率面では", "kana": "こうりつめんでは", "romaji": "kouritsumen dewa", "isKey": true},
+            {"text": "太刀打ちできませんが、", "kana": "たちうちできませんが、", "romaji": "tachiuchi dekimasen ga,", "isKey": true},
+            {"text": "問いを立てる力", "kana": "といをたてるちから", "romaji": "toi o tateru chikara", "isKey": false},
+            {"text": "は", "kana": "", "romaji": "wa", "isKey": false},
+            {"text": "人間に残ります。", "kana": "にんげんにのこります。", "romaji": "ningen ni nokorimasu.", "isKey": false}
+          ],
+          "cn": "诚然在效率层面人类无法匹敌，但“提出问题的能力”仍属于人类。",
+          "note": "「太刀打ちできない（无法抗衡/望尘莫及）」与「問いを立てる（提出命题）」是高阶论述常用表达。",
+          "blankIndices": [1, 2]
+        },
+        {
+          "id": "ext_n1_ai_3",
+          "speaker": "司会",
+          "tokens": [
+            {"text": "答えを", "kana": "こたえを", "romaji": "kotae o", "isKey": false},
+            {"text": "暗記する", "kana": "あんきする", "romaji": "anki suru", "isKey": true},
+            {"text": "学びから、", "kana": "まなびから、", "romaji": "manabi kara,", "isKey": false},
+            {"text": "仮説を検証する", "kana": "かせつをけんしょうする", "romaji": "kasetsu o kenshou suru", "isKey": true},
+            {"text": "姿勢への", "kana": "しせいへの", "romaji": "shisei e no", "isKey": false},
+            {"text": "転換ですね。", "kana": "てんかんですね。", "romaji": "tenkan desu ne.", "isKey": false}
+          ],
+          "cn": "也就是说要从死记硬背答案的学习，转向不断验证假设的姿态呢。",
+          "note": "「仮説を検証する（验证假设）」与「転換（转型/转变）」是 N1 评论文章高频词。",
+          "blankIndices": [1, 3]
+        },
+        {
+          "id": "ext_n1_ai_4",
+          "speaker": "教授",
+          "tokens": [
+            {"text": "道具に", "kana": "どうぐに", "romaji": "dougu ni", "isKey": false},
+            {"text": "振り回される", "kana": "ふりまわされる", "romaji": "furimawasareru", "isKey": true},
+            {"text": "のではなく、", "kana": "", "romaji": "no dewa naku,", "isKey": false},
+            {"text": "使いこなす", "kana": "つかいこなす", "romaji": "tsukaikonasu", "isKey": true},
+            {"text": "主体性が", "kana": "しゅたいせいが", "romaji": "shutaisei ga", "isKey": false},
+            {"text": "問われています。", "kana": "とわれています。", "romaji": "towarete imasu.", "isKey": false}
+          ],
+          "cn": "不是被工具牵着鼻子走，而是驾驭工具的主体性正受到考验。",
+          "note": "「振り回される（被摆布）」与「使いこなす（熟练驾驭）」构成极具张力的对比。",
+          "blankIndices": [1, 3]
+        }
+      ]
+    },
+    {
+      "id": "ext_n1_ma_lecture",
+      "level": "N1",
+      "subLevel": "下",
+      "contentType": "lecture",
+      "tags": ["文化"],
+      "title": "日本美学中的「間（ま）」与留白",
+      "summary": "高阶文化讲座：从建筑、音乐与日常谈话，读懂“无声胜有声”的日本留白哲学。",
+      "durationSeconds": 80,
+      "accentColorValue": 4292552567,
+      "sentences": [
+        {
+          "id": "ext_n1_ma_1",
+          "speaker": "教授",
+          "tokens": [
+            {"text": "日本文化の", "kana": "にほんぶんかの", "romaji": "Nihon bunka no", "isKey": false},
+            {"text": "根幹に", "kana": "こんかんに", "romaji": "konkan ni", "isKey": true},
+            {"text": "流れるのが、", "kana": "ながれるのが、", "romaji": "nagareru no ga,", "isKey": false},
+            {"text": "余白を愛でる", "kana": "よはくをめでる", "romaji": "yohaku o mederu", "isKey": true},
+            {"text": "「間」の美意識です。", "kana": "「ま」のびいしきです。", "romaji": "'ma' no biishiki desu.", "isKey": false}
+          ],
+          "cn": "流淌在日本文化根基之中的，是懂得欣赏留白的“间”的审美意识。",
+          "note": "「愛でる（めでる）」意为由衷地欣赏、珍爱，常见于文学与艺术评论。",
+          "blankIndices": [1, 3]
+        },
+        {
+          "id": "ext_n1_ma_2",
+          "speaker": "ケン",
+          "tokens": [
+            {"text": "何もない", "kana": "なにもない", "romaji": "nani mo nai", "isKey": false},
+            {"text": "単なる", "kana": "たんなる", "romaji": "tannaru", "isKey": true},
+            {"text": "空白とは", "kana": "くうはくとは", "romaji": "kuuhaku towa", "isKey": true},
+            {"text": "どう異なるの", "kana": "どうことなるの", "romaji": "dou kotonaru no", "isKey": false},
+            {"text": "でしょうか。", "kana": "", "romaji": "deshou ka.", "isKey": false}
+          ],
+          "cn": "那它和一无所有的单纯空白有什么不同呢？",
+          "note": "「単なる（单纯的、仅仅是）」+ 名词；「異なる」是「違う」的书面语。",
+          "blankIndices": [1, 2]
+        },
+        {
+          "id": "ext_n1_ma_3",
+          "speaker": "教授",
+          "tokens": [
+            {"text": "音と音との", "kana": "おととおととの", "romaji": "oto to oto to no", "isKey": false},
+            {"text": "わずかな沈黙が、", "kana": "わずかなちんもくが、", "romaji": "wazuka na chinmoku ga,", "isKey": true},
+            {"text": "かえって", "kana": "", "romaji": "kaette", "isKey": true},
+            {"text": "深い余韻を", "kana": "ふかいよいんを", "romaji": "fukai yoin o", "isKey": false},
+            {"text": "生み出すのです。", "kana": "うみだすのです。", "romaji": "umidasu no desu.", "isKey": false}
+          ],
+          "cn": "音符与音符之间微小的沉默，反而生发出深远的余韵。",
+          "note": "「かえって（反而）」用于强调与常规预期相反的效果；「余韻（よいん）」指余韵。",
+          "blankIndices": [1, 2]
+        },
+        {
+          "id": "ext_n1_ma_4",
+          "speaker": "ケン",
+          "tokens": [
+            {"text": "語り尽くさない", "kana": "かたりつくさない", "romaji": "kataritsukusanai", "isKey": true},
+            {"text": "からこそ、", "kana": "", "romaji": "kara koso,", "isKey": true},
+            {"text": "受け手の想像力が", "kana": "うけてのそうぞうりょくが", "romaji": "ukete no souzouryoku ga", "isKey": false},
+            {"text": "広がるわけですね。", "kana": "ひろがるわけですね。", "romaji": "hirogaru wake desu ne.", "isKey": false}
+          ],
+          "cn": "正因为没有把话说尽，接收者的想象空间才得以展开呢。",
+          "note": "「～尽くす（彻底做完）」与「～からこそ（正因为……才……）」都是 N1 必考语法。",
+          "blankIndices": [0, 1]
+        }
+      ]
+    }
+  ]
+}

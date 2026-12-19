@@ -4,7 +4,7 @@ import 'package:go_router/go_router.dart';
 import 'package:nihongo_evolution/features/vocab/vocab_page.dart';
 import 'package:nihongo_evolution/features/home/home_page.dart';
 import 'package:nihongo_evolution/features/jlpt/jlpt_page.dart';
-
+import 'package:nihongo_evolution/features/reading/reading_page.dart';
 /// 全局路由 Provider
 final appRouterProvider = Provider<GoRouter>((ref) {
   return GoRouter(
@@ -35,11 +35,7 @@ final appRouterProvider = Provider<GoRouter>((ref) {
             routes: [
               GoRoute(
                 path: '/reading',
-                builder: (context, state) => const _PlaceholderPage(
-                  title: '精读跟读',
-                  subtitle: '文章精读与影子跟读模块',
-                  icon: Icons.menu_book_rounded,
-                ),
+                builder: (context, state) => const ReadingPage(),
               ),
             ],
           ),
