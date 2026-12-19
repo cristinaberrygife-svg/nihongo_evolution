@@ -1,8 +1,9 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:nihongo_evolution/core/services/tts_service.dart';
+import 'package:nihongo_evolution/features/home/home_page.dart';
 import 'package:nihongo_evolution/features/vocab/srs_calculator.dart';
 import 'package:nihongo_evolution/features/vocab/vocab_repository.dart';
-import 'package:nihongo_evolution/features/home/home_page.dart';
 
 class VocabPage extends ConsumerStatefulWidget {
   const VocabPage({super.key});
@@ -42,16 +43,28 @@ class _VocabPageState extends ConsumerState<VocabPage> {
     });
   }
 
+  Future<void> _speak(String text) async {
+    await ref.read(ttsServiceProvider).speak(text);
+  }
+
+  void _revealCard() {
+    if (_isRevealed || _queue.isEmpty) return;
+    setState(() => _isRevealed = true);
+    _speak(_queue.first.item.word);
+  }
+
   Future<void> _handleRating(ReviewRating rating) async {
     if (_queue.isEmpty || _isSubmitting) return;
     setState(() => _isSubmitting = true);
+
+    await ref.read(ttsServiceProvider).stop();
 
     final currentCard = _queue.first;
     final repo = ref.read(vocabRepositoryProvider);
     final updatedProgress = await repo.submitReview(currentCard, rating);
     final updatedStats = await repo.getTodayStats();
     ref.invalidate(homeDashboardProvider);
-    
+
     if (!mounted) return;
     setState(() {
       _queue.removeAt(0);
@@ -131,11 +144,7 @@ class _VocabPageState extends ConsumerState<VocabPage> {
     final item = card.item;
 
     return GestureDetector(
-      onTap: () {
-        if (!_isRevealed) {
-          setState(() => _isRevealed = true);
-        }
-      },
+      onTap: _revealCard,
       child: Card(
         elevation: 1,
         shape: RoundedRectangleBorder(
@@ -160,7 +169,7 @@ class _VocabPageState extends ConsumerState<VocabPage> {
                   ),
                 ],
               ),
-              const SizedBox(height: 28),
+              const SizedBox(height: 24),
               Text(
                 item.word,
                 style: Theme.of(context).textTheme.displayMedium?.copyWith(
@@ -168,7 +177,13 @@ class _VocabPageState extends ConsumerState<VocabPage> {
                     ),
                 textAlign: TextAlign.center,
               ),
-              const SizedBox(height: 20),
+              const SizedBox(height: 12),
+              TextButton.icon(
+                onPressed: () => _speak(item.word),
+                icon: const Icon(Icons.volume_up_rounded),
+                label: const Text('朗读单词'),
+              ),
+              const SizedBox(height: 16),
               if (!_isRevealed)
                 Text(
                   '点击卡片或下方按钮查看读音与释义',
@@ -190,16 +205,31 @@ class _VocabPageState extends ConsumerState<VocabPage> {
                   textAlign: TextAlign.center,
                 ),
                 if (item.exampleJp != null && item.exampleJp!.isNotEmpty) ...[
-                  const SizedBox(height: 24),
+                  const SizedBox(height: 20),
                   const Divider(),
-                  const SizedBox(height: 12),
-                  Text(
-                    item.exampleJp!,
-                    style: Theme.of(context).textTheme.bodyLarge,
-                    textAlign: TextAlign.center,
+                  const SizedBox(height: 10),
+                  Row(
+                    mainAxisAlignment: MainAxisAlignment.center,
+                    children: [
+                      Flexible(
+                        child: Text(
+                          item.exampleJp!,
+                          style: Theme.of(context).textTheme.bodyLarge,
+                          textAlign: TextAlign.center,
+                        ),
+                      ),
+                      IconButton(
+                        tooltip: '朗读例句',
+                        onPressed: () => _speak(item.exampleJp!),
+                        icon: Icon(
+                          Icons.volume_up_rounded,
+                          color: colorScheme.primary,
+                        ),
+                      ),
+                    ],
                   ),
                   if (item.exampleCn != null && item.exampleCn!.isNotEmpty) ...[
-                    const SizedBox(height: 6),
+                    const SizedBox(height: 4),
                     Text(
                       item.exampleCn!,
                       style: Theme.of(context).textTheme.bodyMedium?.copyWith(
@@ -223,7 +253,7 @@ class _VocabPageState extends ConsumerState<VocabPage> {
         width: double.infinity,
         height: 52,
         child: FilledButton(
-          onPressed: () => setState(() => _isRevealed = true),
+          onPressed: _revealCard,
           child: const Text('显示答案'),
         ),
       );
