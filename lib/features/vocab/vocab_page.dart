@@ -6,6 +6,7 @@ import 'package:nihongo_evolution/features/home/home_page.dart';
 import 'package:nihongo_evolution/features/vocab/deck_list_page.dart';
 import 'package:nihongo_evolution/features/vocab/srs_calculator.dart';
 import 'package:nihongo_evolution/features/vocab/vocab_repository.dart';
+import 'vocab_ai_section.dart';
 
 class VocabPage extends ConsumerStatefulWidget {
   const VocabPage({super.key});
@@ -325,7 +326,18 @@ class _VocabPageState extends ConsumerState<VocabPage> {
                 ),
               ],
 
-              const SizedBox(height: 26),
+            const SizedBox(height: 26),
+            VocabAiSection(
+                vocabId: item.id,
+                word: item.word,
+                reading: item.reading,
+                meaning: item.meaning,
+                partOfSpeech: item.partOfSpeech,
+                initialExampleJp: item.exampleJp,
+                initialExampleCn: item.exampleCn,
+                initialMemoryTip: item.memoryTip,
+              ),
+              const SizedBox(height: 20),
 
               // 参考例句区
               _SectionTitle(
