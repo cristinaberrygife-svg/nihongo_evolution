@@ -1,4 +1,6 @@
+import 'dart:convert';
 import 'package:flutter/foundation.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:nihongo_evolution/core/database/app_database.dart';
 import 'package:nihongo_evolution/features/vocab/srs_calculator.dart';
@@ -35,74 +37,75 @@ class TodayStudyStats {
   final int reviewCount;
 }
 
-/// 单词数据仓库：统一封装双 SQLite 读写与 Web 内存预览回退
+/// 单词数据仓库：统一从外置 JSON 加载 N5-N1 词库，并维护 SRS 进度
 class VocabRepository {
   VocabRepository(this._db);
 
   final AppDatabase _db;
 
-  // Web 预览专用内存数据（仅在 kIsWeb 为 true 时使用）
-  static const List<VocabItem> _webSampleVocab = [
-    VocabItem(
-      id: 1,
-      word: '食べる',
-      reading: 'たべる',
-      meaning: '吃',
-      jlptLevel: 'N5',
-      exampleJp: '朝ごはんを食べる。',
-      exampleCn: '吃早饭。',
-    ),
-    VocabItem(
-      id: 2,
-      word: '進化',
-      reading: 'しんか',
-      meaning: '进化',
-      jlptLevel: 'N2',
-      exampleJp: '毎日少しずつ進化する。',
-      exampleCn: '每天进步一点点。',
-    ),
-    VocabItem(
-      id: 3,
-      word: '習慣',
-      reading: 'しゅうかん',
-      meaning: '习惯',
-      jlptLevel: 'N4',
-      exampleJp: '日本語を勉強する習慣をつける。',
-      exampleCn: '养成学习日语的习惯。',
-    ),
-  ];
-
+  List<VocabItem>? _cachedVocab;
   final Map<int, VocabProgress> _webProgressMap = {};
   int _webNewCount = 0;
   int _webReviewCount = 0;
 
-  /// 获取今日待学卡片（优先推送到期复习词，其次推送新词）
-  Future<List<VocabStudyCard>> getTodayStudyCards({int limit = 20}) async {
+  /// 从 assets/data/jlpt_vocab.json 加载并缓存词库
+  Future<List<VocabItem>> _loadAllVocab() async {
+    if (_cachedVocab != null) return _cachedVocab!;
+
+    final rawJson = await rootBundle.loadString('assets/data/jlpt_vocab.json');
+    final decoded = jsonDecode(rawJson) as List<dynamic>;
+
+    final List<VocabItem> items = [];
+    for (final entry in decoded) {
+      if (entry is Map) {
+        items.add(
+          VocabItem(
+            id: entry['id'] as int,
+            word: entry['word'] as String,
+            reading: entry['reading'] as String,
+            meaning: entry['meaning'] as String,
+            jlptLevel: entry['jlptLevel'] as String,
+            exampleJp: entry['exampleJp'] as String?,
+            exampleCn: entry['exampleCn'] as String?,
+          ),
+        );
+      }
+    }
+
+    _cachedVocab = items;
+    return items;
+  }
+
+  /// 获取今日待学卡片（支持按 JLPT 等级筛选：全部 / N5 / N4 / N3 / N2 / N1）
+  Future<List<VocabStudyCard>> getTodayStudyCards({
+    int limit = 20,
+    String? jlptLevel,
+  }) async {
     final nowMs = DateTime.now().millisecondsSinceEpoch;
+    final allItems = await _loadAllVocab();
+    final filteredItems = (jlptLevel == null || jlptLevel == '全部')
+        ? allItems
+        : allItems.where((item) => item.jlptLevel == jlptLevel).toList();
 
     if (kIsWeb) {
       return _buildStudyQueue(
-        items: _webSampleVocab,
+        items: filteredItems,
         progressMap: _webProgressMap,
         nowMs: nowMs,
         limit: limit,
       );
     }
 
-    final contentDb = await _db.contentDb;
     final userDb = await _db.userDb;
-
-    final vocabRows = await contentDb.query('vocab', orderBy: 'id ASC');
     final progressRows = await userDb.query('vocab_progress');
 
-    final items = vocabRows.map(VocabItem.fromMap).toList();
-    final progressMap = <int, VocabProgress>{
+    final Map<int, VocabProgress> progressMap = {
       for (final row in progressRows)
         row['vocab_id'] as int: VocabProgress.fromMap(row),
     };
 
     return _buildStudyQueue(
-      items: items,
+      items: filteredItems,
       progressMap: progressMap,
       nowMs: nowMs,
       limit: limit,
@@ -186,8 +189,8 @@ class VocabRepository {
     required int nowMs,
     required int limit,
   }) {
-    final dueCards = <VocabStudyCard>[];
-    final newCards = <VocabStudyCard>[];
+    final List<VocabStudyCard> dueCards = [];
+    final List<VocabStudyCard> newCards = [];
 
     for (final item in items) {
       final progress = progressMap[item.id];

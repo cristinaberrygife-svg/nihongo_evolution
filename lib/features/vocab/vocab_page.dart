@@ -1,5 +1,5 @@
-import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:nihongo_evolution/core/services/tts_service.dart';
 import 'package:nihongo_evolution/features/home/home_page.dart';
 import 'package:nihongo_evolution/features/vocab/srs_calculator.dart';
@@ -13,6 +13,9 @@ class VocabPage extends ConsumerStatefulWidget {
 }
 
 class _VocabPageState extends ConsumerState<VocabPage> {
+  static const List<String> _levels = ['全部', 'N5', 'N4', 'N3', 'N2', 'N1'];
+
+  String _selectedLevel = '全部';
   List<VocabStudyCard> _queue = [];
   TodayStudyStats _stats = const TodayStudyStats(
     newWordsCount: 0,
@@ -31,7 +34,7 @@ class _VocabPageState extends ConsumerState<VocabPage> {
   Future<void> _loadData() async {
     setState(() => _isLoading = true);
     final repo = ref.read(vocabRepositoryProvider);
-    final cards = await repo.getTodayStudyCards();
+    final cards = await repo.getTodayStudyCards(jlptLevel: _selectedLevel);
     final stats = await repo.getTodayStats();
 
     if (!mounted) return;
@@ -41,6 +44,13 @@ class _VocabPageState extends ConsumerState<VocabPage> {
       _isRevealed = false;
       _isLoading = false;
     });
+  }
+
+  Future<void> _selectLevel(String level) async {
+    if (_selectedLevel == level) return;
+    await ref.read(ttsServiceProvider).stop();
+    setState(() => _selectedLevel = level);
+    await _loadData();
   }
 
   Future<void> _speak(String text) async {
@@ -98,26 +108,50 @@ class _VocabPageState extends ConsumerState<VocabPage> {
           ),
         ],
       ),
-      body: _isLoading
-          ? const Center(child: CircularProgressIndicator())
-          : SafeArea(
-              child: Padding(
-                padding: const EdgeInsets.all(16),
-                child: Column(
-                  children: [
-                    _buildStatsBar(colorScheme),
-                    const SizedBox(height: 16),
-                    Expanded(
-                      child: _queue.isEmpty
-                          ? _buildCompletedView(colorScheme)
-                          : _buildFlashcard(_queue.first, colorScheme),
-                    ),
-                    const SizedBox(height: 16),
-                    if (_queue.isNotEmpty) _buildActionArea(colorScheme),
-                  ],
-                ),
+      body: SafeArea(
+        child: Padding(
+          padding: const EdgeInsets.all(16),
+          child: Column(
+            children: [
+              _buildLevelFilter(colorScheme),
+              const SizedBox(height: 12),
+              _buildStatsBar(colorScheme),
+              const SizedBox(height: 16),
+              Expanded(
+                child: _isLoading
+                    ? const Center(child: CircularProgressIndicator())
+                    : _queue.isEmpty
+                        ? _buildCompletedView(colorScheme)
+                        : _buildFlashcard(_queue.first, colorScheme),
               ),
-            ),
+              const SizedBox(height: 16),
+              if (!_isLoading && _queue.isNotEmpty)
+                _buildActionArea(colorScheme),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+
+  Widget _buildLevelFilter(ColorScheme colorScheme) {
+    return SizedBox(
+      height: 40,
+      child: ListView.separated(
+        scrollDirection: Axis.horizontal,
+        itemCount: _levels.length,
+        separatorBuilder: (_, _) => const SizedBox(width: 8),
+        itemBuilder: (context, index) {
+          final level = _levels[index];
+          final isSelected = level == _selectedLevel;
+          return ChoiceChip(
+            label: Text(level),
+            selected: isSelected,
+            selectedColor: colorScheme.primaryContainer,
+            onSelected: (_) => _selectLevel(level),
+          );
+        },
+      ),
     );
   }
 
@@ -293,6 +327,10 @@ class _VocabPageState extends ConsumerState<VocabPage> {
   }
 
   Widget _buildCompletedView(ColorScheme colorScheme) {
+    final title = _selectedLevel == '全部'
+        ? '今日词卡已全部完成！'
+        : '$_selectedLevel 今日词卡已全部完成！';
+
     return Center(
       child: Column(
         mainAxisSize: MainAxisSize.min,
@@ -304,8 +342,9 @@ class _VocabPageState extends ConsumerState<VocabPage> {
           ),
           const SizedBox(height: 16),
           Text(
-            '今日词卡已全部完成！',
+            title,
             style: Theme.of(context).textTheme.headlineSmall,
+            textAlign: TextAlign.center,
           ),
           const SizedBox(height: 8),
           Text(
