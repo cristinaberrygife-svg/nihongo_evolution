@@ -8,8 +8,9 @@ import 'package:nihongo_evolution/features/vocab/vocab_model.dart';
 import 'package:sqflite/sqflite.dart';
 
 typedef VocabList = List<VocabItem>;
+typedef ProgressMap = Map<int, VocabProgress>;
 
-/// 全局当前锁定的目标词书等级（默认 N5，可在 N5–N1 间切换）
+/// 全局当前锁定的目标词书等级（默认 N5，可在词单页切换固定）
 class TargetLevelNotifier extends Notifier<String> {
   @override
   String build() => 'N5';
@@ -55,22 +56,53 @@ class TodayStudyStats {
   final int reviewCount;
 }
 
+/// 单本词书的进度摘要（供首页词书卡片与词单切换页使用）
+class VocabDeckSummary {
+  const VocabDeckSummary({
+    required this.level,
+    required this.title,
+    required this.totalCount,
+    required this.learnedCount,
+    required this.dueReviewCount,
+  });
+
+  final String level;
+  final String title;
+  final int totalCount;
+  final int learnedCount;
+  final int dueReviewCount;
+
+  double get progress =>
+      totalCount == 0 ? 0.0 : (learnedCount / totalCount).clamp(0.0, 1.0);
+
+  int get percent => (progress * 100).floor();
+}
+
 /// 单词数据仓库：按目标等级按需加载 n5.json ~ n1.json，并维护 SRS 进度
 class VocabRepository {
   VocabRepository(this._db);
 
   final AppDatabase _db;
 
+  static const List<String> allLevels = ['N5', 'N4', 'N3', 'N2', 'N1'];
+
+  static const Map<String, String> deckTitles = {
+    'N5': 'JLPT 历年 N5 词单',
+    'N4': 'JLPT 历年 N4 词单',
+    'N3': 'JLPT 历年 N3 词单',
+    'N2': 'JLPT 历年 N2 词单',
+    'N1': 'JLPT 历年 N1 词单',
+  };
+
   final Map<String, VocabList> _levelCache = {};
-  final Map<int, VocabProgress> _webProgressMap = {};
+  final ProgressMap _webProgressMap = {};
   int _webNewCount = 0;
   int _webReviewCount = 0;
 
   String _normalizeLevel(String? jlptLevel) {
-    const validLevels = ['N5', 'N4', 'N3', 'N2', 'N1'];
     if (jlptLevel != null) {
       final upper = jlptLevel.toUpperCase();
-      if (validLevels.contains(upper)) {
+      if (allLevels.contains(upper)) {
         return upper;
       }
     }
@@ -108,10 +140,89 @@ class VocabRepository {
     return items;
   }
 
+  /// 统一读取用户全部词条的记忆进度
+  Future<ProgressMap> _loadProgressMap() async {
+    if (kIsWeb) {
+      return _webProgressMap;
+    }
+
+    final userDb = await _db.userDb;
+    final progressRows = await userDb.query('vocab_progress');
+    return {
+      for (final row in progressRows)
+        row['vocab_id'] as int: VocabProgress.fromMap(row),
+    };
+  }
+
   /// 获取当前目标等级词书的总词数
   Future<int> getTotalWordCount(String jlptLevel) async {
     final items = await _loadVocabByLevel(jlptLevel);
     return items.length;
+  }
+
+  /// 获取单本词书的进度摘要（已学 / 总数 / 等待复习）
+  Future<VocabDeckSummary> getDeckSummary(String jlptLevel) async {
+    final levelKey = _normalizeLevel(jlptLevel);
+    final items = await _loadVocabByLevel(levelKey);
+    final progressMap = await _loadProgressMap();
+    final nowMs = DateTime.now().millisecondsSinceEpoch;
+
+    int learnedCount = 0;
+    int dueReviewCount = 0;
+
+    for (final item in items) {
+      final progress = progressMap[item.id];
+      if (progress != null) {
+        learnedCount++;
+        if (progress.nextReviewAt == null || progress.nextReviewAt! <= nowMs) {
+          dueReviewCount++;
+        }
+      }
+    }
+
+    return VocabDeckSummary(
+      level: levelKey,
+      title: deckTitles[levelKey] ?? 'JLPT $levelKey 词单',
+      totalCount: items.length,
+      learnedCount: learnedCount,
+      dueReviewCount: dueReviewCount,
+    );
+  }
+
+  /// 获取全部 N5–N1 词书的进度列表（供词单切换页展示）
+  Future<List<VocabDeckSummary>> getAllDeckSummaries() async {
+    final progressMap = await _loadProgressMap();
+    final nowMs = DateTime.now().millisecondsSinceEpoch;
+    final List<VocabDeckSummary> summaries = [];
+
+    for (final levelKey in allLevels) {
+      final items = await _loadVocabByLevel(levelKey);
+      int learnedCount = 0;
+      int dueReviewCount = 0;
+
+      for (final item in items) {
+        final progress = progressMap[item.id];
+        if (progress != null) {
+          learnedCount++;
+          if (progress.nextReviewAt == null ||
+              progress.nextReviewAt! <= nowMs) {
+            dueReviewCount++;
+          }
+        }
+      }
+
+      summaries.add(
+        VocabDeckSummary(
+          level: levelKey,
+          title: deckTitles[levelKey] ?? 'JLPT $levelKey 词单',
+          totalCount: items.length,
+          learnedCount: learnedCount,
+          dueReviewCount: dueReviewCount,
+        ),
+      );
+    }
+
+    return summaries;
   }
 
   /// 获取指定等级今日待学卡片（优先推送到期复习词，其次推送新词）
@@ -121,23 +232,7 @@ class VocabRepository {
   }) async {
     final nowMs = DateTime.now().millisecondsSinceEpoch;
     final items = await _loadVocabByLevel(jlptLevel);
-
-    if (kIsWeb) {
-      return _buildStudyQueue(
-        items: items,
-        progressMap: _webProgressMap,
-        nowMs: nowMs,
-        limit: limit,
-      );
-    }
-
-    final userDb = await _db.userDb;
-    final progressRows = await userDb.query('vocab_progress');
-
-    final Map<int, VocabProgress> progressMap = {
-      for (final row in progressRows)
-        row['vocab_id'] as int: VocabProgress.fromMap(row),
-    };
+    final progressMap = await _loadProgressMap();
 
     return _buildStudyQueue(
       items: items,
@@ -220,7 +315,7 @@ class VocabRepository {
 
   List<VocabStudyCard> _buildStudyQueue({
     required VocabList items,
-    required Map<int, VocabProgress> progressMap,
+    required ProgressMap progressMap,
     required int nowMs,
     required int limit,
   }) {

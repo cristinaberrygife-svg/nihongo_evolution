@@ -1,7 +1,8 @@
-import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:nihongo_evolution/core/services/tts_service.dart';
 import 'package:nihongo_evolution/features/home/home_page.dart';
+import 'package:nihongo_evolution/features/vocab/deck_list_page.dart';
 import 'package:nihongo_evolution/features/vocab/srs_calculator.dart';
 import 'package:nihongo_evolution/features/vocab/vocab_repository.dart';
 
@@ -13,14 +14,12 @@ class VocabPage extends ConsumerStatefulWidget {
 }
 
 class _VocabPageState extends ConsumerState<VocabPage> {
-  static const List<String> _levels = ['全部', 'N5', 'N4', 'N3', 'N2', 'N1'];
-
-  String _selectedLevel = '全部';
   List<VocabStudyCard> _queue = [];
   TodayStudyStats _stats = const TodayStudyStats(
     newWordsCount: 0,
     reviewCount: 0,
   );
+  int _totalBookWords = 0;
   bool _isLoading = true;
   bool _isRevealed = false;
   bool _isSubmitting = false;
@@ -33,24 +32,21 @@ class _VocabPageState extends ConsumerState<VocabPage> {
 
   Future<void> _loadData() async {
     setState(() => _isLoading = true);
+    final currentLevel = ref.read(targetLevelProvider);
     final repo = ref.read(vocabRepositoryProvider);
-    final cards = await repo.getTodayStudyCards(jlptLevel: _selectedLevel);
+
+    final cards = await repo.getTodayStudyCards(jlptLevel: currentLevel);
     final stats = await repo.getTodayStats();
+    final totalWords = await repo.getTotalWordCount(currentLevel);
 
     if (!mounted) return;
     setState(() {
       _queue = cards;
       _stats = stats;
+      _totalBookWords = totalWords;
       _isRevealed = false;
       _isLoading = false;
     });
-  }
-
-  Future<void> _selectLevel(String level) async {
-    if (_selectedLevel == level) return;
-    await ref.read(ttsServiceProvider).stop();
-    setState(() => _selectedLevel = level);
-    await _loadData();
   }
 
   Future<void> _speak(String text) async {
@@ -74,6 +70,7 @@ class _VocabPageState extends ConsumerState<VocabPage> {
     final updatedProgress = await repo.submitReview(currentCard, rating);
     final updatedStats = await repo.getTodayStats();
     ref.invalidate(homeDashboardProvider);
+    ref.invalidate(allDeckSummariesProvider);
 
     if (!mounted) return;
     setState(() {
@@ -96,10 +93,23 @@ class _VocabPageState extends ConsumerState<VocabPage> {
   @override
   Widget build(BuildContext context) {
     final colorScheme = Theme.of(context).colorScheme;
+    final currentLevel = ref.watch(targetLevelProvider);
+
+    // 当用户在首页切换词单后，自动重置并加载新词书队列
+    ref.listen<String>(targetLevelProvider, (previous, next) {
+      if (previous != next) {
+        ref.read(ttsServiceProvider).stop();
+        _loadData();
+      }
+    });
 
     return Scaffold(
       appBar: AppBar(
-        title: const Text('背单词'),
+        title: Text(
+          _totalBookWords > 0
+              ? '$currentLevel 词单 · 共 $_totalBookWords 词'
+              : '$currentLevel 词单',
+        ),
         actions: [
           IconButton(
             tooltip: '刷新队列',
@@ -113,15 +123,13 @@ class _VocabPageState extends ConsumerState<VocabPage> {
           padding: const EdgeInsets.all(16),
           child: Column(
             children: [
-              _buildLevelFilter(colorScheme),
-              const SizedBox(height: 12),
               _buildStatsBar(colorScheme),
               const SizedBox(height: 16),
               Expanded(
                 child: _isLoading
                     ? const Center(child: CircularProgressIndicator())
                     : _queue.isEmpty
-                        ? _buildCompletedView(colorScheme)
+                        ? _buildCompletedView(colorScheme, currentLevel)
                         : _buildFlashcard(_queue.first, colorScheme),
               ),
               const SizedBox(height: 16),
@@ -130,27 +138,6 @@ class _VocabPageState extends ConsumerState<VocabPage> {
             ],
           ),
         ),
-      ),
-    );
-  }
-
-  Widget _buildLevelFilter(ColorScheme colorScheme) {
-    return SizedBox(
-      height: 40,
-      child: ListView.separated(
-        scrollDirection: Axis.horizontal,
-        itemCount: _levels.length,
-        separatorBuilder: (_, _) => const SizedBox(width: 8),
-        itemBuilder: (context, index) {
-          final level = _levels[index];
-          final isSelected = level == _selectedLevel;
-          return ChoiceChip(
-            label: Text(level),
-            selected: isSelected,
-            selectedColor: colorScheme.primaryContainer,
-            onSelected: (_) => _selectLevel(level),
-          );
-        },
       ),
     );
   }
@@ -166,7 +153,7 @@ class _VocabPageState extends ConsumerState<VocabPage> {
       child: Row(
         mainAxisAlignment: MainAxisAlignment.spaceAround,
         children: [
-          _StatItem(label: '剩余待学', value: '${_queue.length}'),
+          _StatItem(label: '本轮待学', value: '${_queue.length}'),
           _StatItem(label: '今日新学', value: '${_stats.newWordsCount}'),
           _StatItem(label: '今日复习', value: '${_stats.reviewCount}'),
         ],
@@ -326,11 +313,7 @@ class _VocabPageState extends ConsumerState<VocabPage> {
     );
   }
 
-  Widget _buildCompletedView(ColorScheme colorScheme) {
-    final title = _selectedLevel == '全部'
-        ? '今日词卡已全部完成！'
-        : '$_selectedLevel 今日词卡已全部完成！';
-
+  Widget _buildCompletedView(ColorScheme colorScheme, String currentLevel) {
     return Center(
       child: Column(
         mainAxisSize: MainAxisSize.min,
@@ -342,7 +325,7 @@ class _VocabPageState extends ConsumerState<VocabPage> {
           ),
           const SizedBox(height: 16),
           Text(
-            title,
+            '$currentLevel 本轮词卡已全部完成！',
             style: Theme.of(context).textTheme.headlineSmall,
             textAlign: TextAlign.center,
           ),
@@ -357,7 +340,7 @@ class _VocabPageState extends ConsumerState<VocabPage> {
           OutlinedButton.icon(
             onPressed: _loadData,
             icon: const Icon(Icons.refresh_rounded),
-            label: const Text('检查新的复习任务'),
+            label: const Text('再来一组 20 词'),
           ),
         ],
       ),

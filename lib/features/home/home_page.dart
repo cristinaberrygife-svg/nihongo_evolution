@@ -1,42 +1,47 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:nihongo_evolution/features/vocab/deck_list_page.dart';
 import 'package:nihongo_evolution/features/vocab/vocab_repository.dart';
 
-/// 首页仪表盘数据模型
+/// 首页仪表盘数据模型（绑定当前锁定的目标词书）
 class HomeDashboardData {
   const HomeDashboardData({
-    required this.remainingCount,
-    required this.newWordsCount,
-    required this.reviewCount,
-    this.dailyGoal = 10,
+    required this.deck,
+    required this.todayStats,
   });
 
-  final int remainingCount;
-  final int newWordsCount;
-  final int reviewCount;
-  final int dailyGoal;
+  final VocabDeckSummary deck;
+  final TodayStudyStats todayStats;
 
-  int get completedCount => newWordsCount + reviewCount;
-
-  double get progress => (completedCount / dailyGoal).clamp(0.0, 1.0);
+  int get todayTotalCount =>
+      todayStats.newWordsCount + todayStats.reviewCount;
 }
 
-/// 首页数据 Provider（背词提交后会自动刷新）
+/// 首页数据 Provider（切换词单或提交背词后自动刷新）
 final homeDashboardProvider = FutureProvider<HomeDashboardData>((ref) async {
+  final currentLevel = ref.watch(targetLevelProvider);
   final repo = ref.watch(vocabRepositoryProvider);
-  final cards = await repo.getTodayStudyCards();
+  final deck = await repo.getDeckSummary(currentLevel);
   final stats = await repo.getTodayStats();
 
   return HomeDashboardData(
-    remainingCount: cards.length,
-    newWordsCount: stats.newWordsCount,
-    reviewCount: stats.reviewCount,
+    deck: deck,
+    todayStats: stats,
   );
 });
 
 class HomePage extends ConsumerWidget {
   const HomePage({super.key});
+
+  Future<void> _openDeckSwitcher(BuildContext context, WidgetRef ref) async {
+    ref.invalidate(allDeckSummariesProvider);
+    await Navigator.of(context).push<String>(
+      MaterialPageRoute(
+        builder: (_) => const DeckListPage(),
+      ),
+    );
+  }
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -65,15 +70,23 @@ class HomePage extends ConsumerWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
-                _buildHeroCard(context, data, colorScheme),
+                _buildLockedDeckCard(context, ref, data, colorScheme),
                 const SizedBox(height: 16),
-                _buildStatsRow(context, data, colorScheme),
+                _buildTodayBreakdownRow(context, data, colorScheme),
                 const SizedBox(height: 20),
                 Text(
                   '快捷入口',
                   style: Theme.of(context).textTheme.titleMedium?.copyWith(
                         fontWeight: FontWeight.bold,
                       ),
+                ),
+                const SizedBox(height: 10),
+                _buildQuickEntryCard(
+                  context,
+                  icon: Icons.library_books_rounded,
+                  title: '在学词单',
+                  subtitle: '查看 N5–N1 全部考纲词书与学习进度',
+                  onTap: () => _openDeckSwitcher(context, ref),
                 ),
                 const SizedBox(height: 10),
                 _buildQuickEntryCard(
@@ -99,12 +112,13 @@ class HomePage extends ConsumerWidget {
     );
   }
 
-  Widget _buildHeroCard(
+  Widget _buildLockedDeckCard(
     BuildContext context,
+    WidgetRef ref,
     HomeDashboardData data,
     ColorScheme colorScheme,
   ) {
-    final isAllDone = data.remainingCount == 0;
+    final deck = data.deck;
 
     return Card(
       elevation: 1,
@@ -112,52 +126,142 @@ class HomePage extends ConsumerWidget {
         borderRadius: BorderRadius.circular(20),
       ),
       child: Padding(
-        padding: const EdgeInsets.all(20),
+        padding: const EdgeInsets.all(18),
         child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
           children: [
+            // 上半区：词书封面 + 名称进度 + 切换入口
             Row(
-              mainAxisAlignment: MainAxisAlignment.spaceBetween,
+              crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text(
-                  '每日学习目标',
-                  style: Theme.of(context).textTheme.titleMedium?.copyWith(
-                        fontWeight: FontWeight.bold,
+                Container(
+                  width: 50,
+                  height: 62,
+                  decoration: BoxDecoration(
+                    color: colorScheme.primaryContainer,
+                    borderRadius: BorderRadius.circular(12),
+                  ),
+                  child: Column(
+                    mainAxisAlignment: MainAxisAlignment.center,
+                    children: [
+                      Icon(
+                        Icons.menu_book_rounded,
+                        size: 20,
+                        color: colorScheme.onPrimaryContainer,
                       ),
+                      const SizedBox(height: 2),
+                      Text(
+                        deck.level,
+                        style: TextStyle(
+                          fontSize: 12,
+                          fontWeight: FontWeight.bold,
+                          color: colorScheme.onPrimaryContainer,
+                        ),
+                      ),
+                    ],
+                  ),
                 ),
-                Text(
-                  '${data.completedCount} / ${data.dailyGoal} 次',
-                  style: Theme.of(context).textTheme.titleMedium?.copyWith(
-                        color: colorScheme.primary,
-                        fontWeight: FontWeight.bold,
+                const SizedBox(width: 14),
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Row(
+                        children: [
+                          Expanded(
+                            child: Text(
+                              deck.title,
+                              style: Theme.of(context)
+                                  .textTheme
+                                  .titleMedium
+                                  ?.copyWith(fontWeight: FontWeight.bold),
+                              maxLines: 1,
+                              overflow: TextOverflow.ellipsis,
+                            ),
+                          ),
+                          TextButton(
+                            onPressed: () => _openDeckSwitcher(context, ref),
+                            style: TextButton.styleFrom(
+                              padding: const EdgeInsets.symmetric(
+                                horizontal: 8,
+                                vertical: 4,
+                              ),
+                              minimumSize: Size.zero,
+                              tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+                            ),
+                            child: const Text('切换'),
+                          ),
+                        ],
                       ),
+                      const SizedBox(height: 6),
+                      Row(
+                        children: [
+                          Text(
+                            '${deck.learnedCount}',
+                            style: Theme.of(context)
+                                .textTheme
+                                .titleMedium
+                                ?.copyWith(fontWeight: FontWeight.bold),
+                          ),
+                          Text(
+                            ' / ${deck.totalCount}',
+                            style: Theme.of(context)
+                                .textTheme
+                                .bodyMedium
+                                ?.copyWith(color: colorScheme.onSurfaceVariant),
+                          ),
+                          const SizedBox(width: 14),
+                          Expanded(
+                            child: LinearProgressIndicator(
+                              value: deck.progress,
+                              minHeight: 7,
+                              borderRadius: BorderRadius.circular(6),
+                            ),
+                          ),
+                        ],
+                      ),
+                    ],
+                  ),
                 ),
               ],
             ),
-            const SizedBox(height: 12),
-            LinearProgressIndicator(
-              value: data.progress,
-              minHeight: 10,
-              borderRadius: BorderRadius.circular(8),
-            ),
-            const SizedBox(height: 12),
-            Text(
-              isAllDone
-                  ? '今日待学词卡已全部清空，保持节奏！'
-                  : '当前还有 ${data.remainingCount} 张词卡等待学习或复习。',
-              style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-                    color: colorScheme.onSurfaceVariant,
+            const SizedBox(height: 16),
+            const Divider(height: 1),
+            const SizedBox(height: 16),
+            // 下半区：等待复习 / 今日学习 + 开始背词主按钮
+            Row(
+              children: [
+                Expanded(
+                  child: Row(
+                    children: [
+                      _DeckCounter(
+                        value: '${deck.dueReviewCount}',
+                        label: '等待复习',
+                      ),
+                      const SizedBox(width: 28),
+                      _DeckCounter(
+                        value: '${data.todayTotalCount}',
+                        label: '今日学习',
+                      ),
+                    ],
                   ),
-            ),
-            const SizedBox(height: 18),
-            SizedBox(
-              width: double.infinity,
-              height: 48,
-              child: FilledButton.icon(
-                onPressed: () => context.go('/vocab'),
-                icon: const Icon(Icons.play_arrow_rounded),
-                label: Text(isAllDone ? '进入背词页复盘' : '开始今日背词'),
-              ),
+                ),
+                FilledButton(
+                  onPressed: () => context.go('/vocab'),
+                  style: FilledButton.styleFrom(
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: 24,
+                      vertical: 14,
+                    ),
+                    shape: RoundedRectangleBorder(
+                      borderRadius: BorderRadius.circular(24),
+                    ),
+                  ),
+                  child: const Text(
+                    '开始背词',
+                    style: TextStyle(fontWeight: FontWeight.bold),
+                  ),
+                ),
+              ],
             ),
           ],
         ),
@@ -165,7 +269,7 @@ class HomePage extends ConsumerWidget {
     );
   }
 
-  Widget _buildStatsRow(
+  Widget _buildTodayBreakdownRow(
     BuildContext context,
     HomeDashboardData data,
     ColorScheme colorScheme,
@@ -174,8 +278,8 @@ class HomePage extends ConsumerWidget {
       children: [
         Expanded(
           child: _MetricTile(
-            label: '待学词卡',
-            value: '${data.remainingCount}',
+            label: '词书进度',
+            value: '${data.deck.percent}%',
             colorScheme: colorScheme,
           ),
         ),
@@ -183,7 +287,7 @@ class HomePage extends ConsumerWidget {
         Expanded(
           child: _MetricTile(
             label: '今日新学',
-            value: '${data.newWordsCount}',
+            value: '${data.todayStats.newWordsCount}',
             colorScheme: colorScheme,
           ),
         ),
@@ -191,7 +295,7 @@ class HomePage extends ConsumerWidget {
         Expanded(
           child: _MetricTile(
             label: '今日复习',
-            value: '${data.reviewCount}',
+            value: '${data.todayStats.reviewCount}',
             colorScheme: colorScheme,
           ),
         ),
@@ -221,6 +325,40 @@ class HomePage extends ConsumerWidget {
         trailing: const Icon(Icons.chevron_right_rounded),
         onTap: onTap,
       ),
+    );
+  }
+}
+
+class _DeckCounter extends StatelessWidget {
+  const _DeckCounter({
+    required this.value,
+    required this.label,
+  });
+
+  final String value;
+  final String label;
+
+  @override
+  Widget build(BuildContext context) {
+    final colorScheme = Theme.of(context).colorScheme;
+
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Text(
+          value,
+          style: Theme.of(context).textTheme.headlineSmall?.copyWith(
+                fontWeight: FontWeight.bold,
+              ),
+        ),
+        const SizedBox(height: 2),
+        Text(
+          label,
+          style: Theme.of(context).textTheme.bodySmall?.copyWith(
+                color: colorScheme.onSurfaceVariant,
+              ),
+        ),
+      ],
     );
   }
 }
