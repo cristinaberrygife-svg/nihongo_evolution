@@ -1,0 +1,6014 @@
+[
+  {
+    "id": 20001,
+    "word": "踏む",
+    "reading": "ふむ",
+    "meaning": "to step on, to tread on",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20002,
+    "word": "～区",
+    "reading": "～く",
+    "meaning": "~ district, ~ ward, ~ borough",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20003,
+    "word": "すっと",
+    "reading": "すっと",
+    "meaning": "straight, quickly",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20004,
+    "word": "盗む",
+    "reading": "ぬすむ",
+    "meaning": "to steal; to rob",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20005,
+    "word": "大抵",
+    "reading": "たいてい",
+    "meaning": "generally, usually",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20006,
+    "word": "とうとう",
+    "reading": "とうとう",
+    "meaning": "finally, at last",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20007,
+    "word": "ガソリン",
+    "reading": "ガソリン",
+    "meaning": "gasoline, petrol",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20008,
+    "word": "鳴る",
+    "reading": "なる",
+    "meaning": "to sound, to ring (v.i.)",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20009,
+    "word": "しっかり",
+    "reading": "しっかり",
+    "meaning": "firmly, steady",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20010,
+    "word": "生きる",
+    "reading": "いきる",
+    "meaning": "to live",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20011,
+    "word": "苦い",
+    "reading": "にがい",
+    "meaning": "bitter",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20012,
+    "word": "沸く",
+    "reading": "わく",
+    "meaning": "to boil, to grow hot",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20013,
+    "word": "意見",
+    "reading": "いけん",
+    "meaning": "opinion, view, idea",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20014,
+    "word": "やはり; やっぱり",
+    "reading": "やはり; やっぱり",
+    "meaning": "as I thought, absolutely",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20015,
+    "word": "漫画",
+    "reading": "まんが",
+    "meaning": "comic (book), cartoon",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20016,
+    "word": "ステレオ",
+    "reading": "ステレオ",
+    "meaning": "stereo",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20017,
+    "word": "医学",
+    "reading": "いがく",
+    "meaning": "medical science",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20018,
+    "word": "テキスト",
+    "reading": "テキスト",
+    "meaning": "text; text book",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20019,
+    "word": "～月",
+    "reading": "～つき",
+    "meaning": "month",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20020,
+    "word": "折る",
+    "reading": "おる",
+    "meaning": "to snap, to break; to bend",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20021,
+    "word": "～会",
+    "reading": "～かい",
+    "meaning": "~ meeting",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20022,
+    "word": "うかがう",
+    "reading": "うかがう",
+    "meaning": "to ask",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20023,
+    "word": "聞こえる",
+    "reading": "きこえる",
+    "meaning": "to be heard, to be audible",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20024,
+    "word": "僕",
+    "reading": "ぼく",
+    "meaning": "I (used by men towards those of equal or lower status)",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20025,
+    "word": "必ず",
+    "reading": "かならず",
+    "meaning": "surely, certainly",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20026,
+    "word": "壊す",
+    "reading": "こわす",
+    "meaning": "to break, to break down",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20027,
+    "word": "怒る",
+    "reading": "おこる",
+    "meaning": "to get angry; to scold angrily",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20028,
+    "word": "床屋",
+    "reading": "とこや",
+    "meaning": "barber's (shop)",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20029,
+    "word": "オートバイ",
+    "reading": "オートバイ",
+    "meaning": "motorcycle (lit: auto-bi(ke))",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20030,
+    "word": "運動",
+    "reading": "うんどうする",
+    "meaning": "exercise",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20031,
+    "word": "止む",
+    "reading": "やむ",
+    "meaning": "to cease, to stop",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20032,
+    "word": "もし",
+    "reading": "もし",
+    "meaning": "if",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20033,
+    "word": "表",
+    "reading": "おもて",
+    "meaning": "surface; front; outside",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20034,
+    "word": "大学生",
+    "reading": "だいがくせい",
+    "meaning": "college student, university student",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20035,
+    "word": "運転手",
+    "reading": "うんてんしゅ",
+    "meaning": "driver (by occupation)",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20036,
+    "word": "予習",
+    "reading": "よしゅう",
+    "meaning": "preparation of lessons (for class)",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20037,
+    "word": "心配",
+    "reading": "しんぱいする",
+    "meaning": "worry, concern",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20038,
+    "word": "別",
+    "reading": "べつ",
+    "meaning": "distinction, different",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20039,
+    "word": "非常に",
+    "reading": "ひじょうに",
+    "meaning": "extremely; very",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20040,
+    "word": "お宅",
+    "reading": "おたく",
+    "meaning": "(someone else's) house; home -- polite word for 家 (いえ) --",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20041,
+    "word": "柔らかい",
+    "reading": "やわらかい",
+    "meaning": "soft (in reference to texture), tender",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20042,
+    "word": "拾う",
+    "reading": "ひろう",
+    "meaning": "to pick up (something), to find",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20043,
+    "word": "～ございます",
+    "reading": "～ございます",
+    "meaning": "to be (polite), to exist",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20044,
+    "word": "気",
+    "reading": "き",
+    "meaning": "spirit, mood",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20045,
+    "word": "比べる",
+    "reading": "くらべる",
+    "meaning": "to compare",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20046,
+    "word": "ほとんど",
+    "reading": "ほとんど",
+    "meaning": "mostly, almost",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20047,
+    "word": "つもり",
+    "reading": "つもり",
+    "meaning": "intention, plan",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20048,
+    "word": "郊外",
+    "reading": "こうがい",
+    "meaning": "suburb, outskirts",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20049,
+    "word": "だめ",
+    "reading": "だめ",
+    "meaning": "useless, no good, hopeless",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20050,
+    "word": "売り場",
+    "reading": "うりば",
+    "meaning": "place where things are sold",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20051,
+    "word": "正月",
+    "reading": "しょうがつ",
+    "meaning": "New Year, New Year's Day",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20052,
+    "word": "規則",
+    "reading": "きそく",
+    "meaning": "rule, regulation",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20053,
+    "word": "うん",
+    "reading": "うん",
+    "meaning": "yes (informal), all right (ok)",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20054,
+    "word": "発音",
+    "reading": "はつおん",
+    "meaning": "pronunciation",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20055,
+    "word": "焼く",
+    "reading": "やく",
+    "meaning": "to bake, to grill",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20056,
+    "word": "屋上",
+    "reading": "おくじょう",
+    "meaning": "rooftop",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20057,
+    "word": "失礼",
+    "reading": "しつれい",
+    "meaning": "discourtesy, impoliteness; Excuse me",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20058,
+    "word": "ごみ",
+    "reading": "ごみ",
+    "meaning": "trash, garbage",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20059,
+    "word": "アフリカ",
+    "reading": "アフリカ",
+    "meaning": "Africa",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20060,
+    "word": "点",
+    "reading": "てん",
+    "meaning": "mark, score, grade; point, dot",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20061,
+    "word": "一生懸命",
+    "reading": "いっしょうけんめい",
+    "meaning": "very hard (as in \"to work hard\"), with utmost effort",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20062,
+    "word": "今度",
+    "reading": "こんど",
+    "meaning": "now, this time, near future, one of these days, next time",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20063,
+    "word": "機会",
+    "reading": "きかい",
+    "meaning": "chance, opportunity",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20064,
+    "word": "建てる",
+    "reading": "たてる",
+    "meaning": "to build",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20065,
+    "word": "複雑",
+    "reading": "ふくざつ",
+    "meaning": "complexity, complication",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20066,
+    "word": "彼",
+    "reading": "かれ",
+    "meaning": "he, boyfriend",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20067,
+    "word": "いらっしゃる",
+    "reading": "いらっしゃる",
+    "meaning": "-- honorific expression for いく, くる, and いる --",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20068,
+    "word": "布団",
+    "reading": "ふとん",
+    "meaning": "futon",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20069,
+    "word": "大事",
+    "reading": "だいじ",
+    "meaning": "important, valuable, serious matter",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20070,
+    "word": "贈り物",
+    "reading": "おくりもの",
+    "meaning": "a gift; a present",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20071,
+    "word": "泥棒",
+    "reading": "どろぼう",
+    "meaning": "thief; burglar",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20072,
+    "word": "～製",
+    "reading": "～せい",
+    "meaning": "made in ~",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20073,
+    "word": "注意",
+    "reading": "ちゅうい",
+    "meaning": "caution, attention",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20074,
+    "word": "台風",
+    "reading": "たいふう",
+    "meaning": "typhoon",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20075,
+    "word": "日",
+    "reading": "ひ",
+    "meaning": "sun, sunshine, day",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20076,
+    "word": "～軒",
+    "reading": "～けん",
+    "meaning": "counter for houses",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20077,
+    "word": "そう",
+    "reading": "そう",
+    "meaning": "really, (is that) so; yes, right",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20078,
+    "word": "通る",
+    "reading": "とおる",
+    "meaning": "to pass (by), to go through",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20079,
+    "word": "過ぎる",
+    "reading": "すぎる",
+    "meaning": "to exceed, to go beyond",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20080,
+    "word": "レポート; リポート",
+    "reading": "レポート; リポート",
+    "meaning": "report",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20081,
+    "word": "葉",
+    "reading": "は",
+    "meaning": "leaf",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20082,
+    "word": "必要",
+    "reading": "ひつよう",
+    "meaning": "necessary",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20083,
+    "word": "課長",
+    "reading": "かちょう",
+    "meaning": "section manager",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20084,
+    "word": "地震",
+    "reading": "じしん",
+    "meaning": "earthquake",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20085,
+    "word": "すると",
+    "reading": "すると",
+    "meaning": "and, then",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20086,
+    "word": "止める",
+    "reading": "やめる",
+    "meaning": "to end, to stop",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20087,
+    "word": "ガラス",
+    "reading": "ガラス",
+    "meaning": "glass, pane",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20088,
+    "word": "～学部",
+    "reading": "～がくぶ",
+    "meaning": "department of a university",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20089,
+    "word": "厳しい",
+    "reading": "きびしい",
+    "meaning": "hard; rigorous; strict",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20090,
+    "word": "エスカレーター",
+    "reading": "エスカレーター",
+    "meaning": "escalator",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20091,
+    "word": "人口",
+    "reading": "じんこう",
+    "meaning": "population",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20092,
+    "word": "月",
+    "reading": "つき",
+    "meaning": "moon",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20093,
+    "word": "絹",
+    "reading": "きぬ",
+    "meaning": "silk",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20094,
+    "word": "ちっとも",
+    "reading": "ちっとも",
+    "meaning": "not at all (neg. verb)",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20095,
+    "word": "深い",
+    "reading": "ふかい",
+    "meaning": "deep, profound",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20096,
+    "word": "壊れる",
+    "reading": "こわれる",
+    "meaning": "to be broken, to break",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20097,
+    "word": "揺れる",
+    "reading": "ゆれる",
+    "meaning": "to shake, to sway",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20098,
+    "word": "落る",
+    "reading": "おちる",
+    "meaning": "to fall, to drop",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20099,
+    "word": "できるだけ",
+    "reading": "できるだけ",
+    "meaning": "if at all possible, as much as possible",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20100,
+    "word": "悲しい",
+    "reading": "かなしい",
+    "meaning": "sad, sorrowful",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20101,
+    "word": "中学校",
+    "reading": "ちゅうがっこう",
+    "meaning": "junior high school pupil",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20102,
+    "word": "ガス",
+    "reading": "ガス",
+    "meaning": "gas",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20103,
+    "word": "祈る",
+    "reading": "いのる",
+    "meaning": "to pray; to wish",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20104,
+    "word": "盛ん",
+    "reading": "さかん",
+    "meaning": "prosperous, active, thriving",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20105,
+    "word": "アルバイト",
+    "reading": "アルバイト",
+    "meaning": "part-time job",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20106,
+    "word": "起こす",
+    "reading": "おこす",
+    "meaning": "to wake (someone) up",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20107,
+    "word": "致す",
+    "reading": "いたす",
+    "meaning": "-- extra-modest expression for する --",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20108,
+    "word": "噛む",
+    "reading": "かむ",
+    "meaning": "to bite, to chew",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20109,
+    "word": "赤ちゃん",
+    "reading": "あかちゃん",
+    "meaning": "baby, infant",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20110,
+    "word": "浅い",
+    "reading": "あさい",
+    "meaning": "shallow, superficial",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20111,
+    "word": "嘘",
+    "reading": "うそ",
+    "meaning": "lie",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20112,
+    "word": "小説",
+    "reading": "しょうせつ",
+    "meaning": "novel",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20113,
+    "word": "親",
+    "reading": "おや",
+    "meaning": "a parent",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20114,
+    "word": "それに",
+    "reading": "それに",
+    "meaning": "moreover; besides",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20115,
+    "word": "西洋",
+    "reading": "せいよう",
+    "meaning": "the West, Western countries",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20116,
+    "word": "思う",
+    "reading": "おもう",
+    "meaning": "to think, to feel",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20117,
+    "word": "パート (タイム)",
+    "reading": "パート (タイム)",
+    "meaning": "part time (esp. female part time employees)",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20118,
+    "word": "時代",
+    "reading": "じだい",
+    "meaning": "age, period, epoch, era",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20119,
+    "word": "申し上げる",
+    "reading": "もうしあげる",
+    "meaning": "(humble)to say, to tell",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20120,
+    "word": "～式",
+    "reading": "～しき",
+    "meaning": "~ ceremony; ~ style",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20121,
+    "word": "出席",
+    "reading": "しゅっせきする",
+    "meaning": "attendance",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20122,
+    "word": "～家",
+    "reading": "～か",
+    "meaning": "person who is specialized in ~",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20123,
+    "word": "迎える",
+    "reading": "むかえる",
+    "meaning": "to welcome; to meet; to greet",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20124,
+    "word": "触る",
+    "reading": "さわる",
+    "meaning": "to touch, to feel",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20125,
+    "word": "建て",
+    "reading": "～だて",
+    "meaning": "~ storied, separate housing",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20126,
+    "word": "社長",
+    "reading": "しゃちょう",
+    "meaning": "president of a company",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20127,
+    "word": "動物園",
+    "reading": "どうぶつえん",
+    "meaning": "zoo",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20128,
+    "word": "捕まえる",
+    "reading": "つかまえる",
+    "meaning": "to catch, to arrest",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20129,
+    "word": "季節",
+    "reading": "きせつ",
+    "meaning": "season (in reference to weather)",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20130,
+    "word": "寄る",
+    "reading": "よる",
+    "meaning": "to stop by",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20131,
+    "word": "決まる",
+    "reading": "きまる",
+    "meaning": "to be set; fixed (v.i.)",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20132,
+    "word": "開く",
+    "reading": "ひらく",
+    "meaning": "to open; to hold (an event)",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20133,
+    "word": "逃げる",
+    "reading": "にげる",
+    "meaning": "to escape, to run away",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20134,
+    "word": "だから",
+    "reading": "だから",
+    "meaning": "so; therefore",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20135,
+    "word": "残念",
+    "reading": "ざんねん",
+    "meaning": "regret; regrettable",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20136,
+    "word": "畳",
+    "reading": "たたみ",
+    "meaning": "tatami mat (Japanese straw mat)",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20137,
+    "word": "丁寧",
+    "reading": "ていねい",
+    "meaning": "polite, courteous, careful",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20138,
+    "word": "地理",
+    "reading": "ちり",
+    "meaning": "geography",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20139,
+    "word": "さっき",
+    "reading": "さっき",
+    "meaning": "a little while ago",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20140,
+    "word": "怖い",
+    "reading": "こわい",
+    "meaning": "scary, frightening",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20141,
+    "word": "包む",
+    "reading": "つつむ",
+    "meaning": "to wrap, to cover",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20142,
+    "word": "なるべく",
+    "reading": "なるべく",
+    "meaning": "if possible, as much as possible",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20143,
+    "word": "無理",
+    "reading": "むり",
+    "meaning": "unreasonable, impossible",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20144,
+    "word": "サンドイッチ",
+    "reading": "サンドイッチ",
+    "meaning": "sandwich",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20145,
+    "word": "会議室",
+    "reading": "かいぎしつ",
+    "meaning": "conference room",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20146,
+    "word": "品物",
+    "reading": "しなもの",
+    "meaning": "goods",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20147,
+    "word": "人形",
+    "reading": "にんぎょう",
+    "meaning": "doll, figure",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20148,
+    "word": "利用",
+    "reading": "りよう",
+    "meaning": "use, utilization",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20149,
+    "word": "飾る",
+    "reading": "かざる",
+    "meaning": "to decorate, to adorn",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20150,
+    "word": "止める",
+    "reading": "とめる",
+    "meaning": "to stop (something)",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20151,
+    "word": "恥ずかしい",
+    "reading": "はずかしい",
+    "meaning": "ashamed, embarrassed",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20152,
+    "word": "いくら～ても",
+    "reading": "いくら～ても",
+    "meaning": "however much one may ~",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20153,
+    "word": "用事",
+    "reading": "ようじ",
+    "meaning": "business to take care of; tasks; errands",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20154,
+    "word": "ビル",
+    "reading": "ビル",
+    "meaning": "(abbr.) building",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20155,
+    "word": "けんかする",
+    "reading": "けんかする",
+    "meaning": "quarrel",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20156,
+    "word": "頑張る",
+    "reading": "がんばる",
+    "meaning": "to try one's best, to try hard, to persist",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20157,
+    "word": "投げる",
+    "reading": "なげる",
+    "meaning": "to pitch, to cast away",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20158,
+    "word": "故障",
+    "reading": "こしょうする",
+    "meaning": "breakdown",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20159,
+    "word": "力",
+    "reading": "ちから",
+    "meaning": "strength, power",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20160,
+    "word": "受ける",
+    "reading": "うける",
+    "meaning": "to take (an examination, interview, etc.); to receive",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20161,
+    "word": "気分",
+    "reading": "きぶん",
+    "meaning": "feeling, mood",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20162,
+    "word": "間違える",
+    "reading": "まちがえる",
+    "meaning": "to make a mistake",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20163,
+    "word": "そんな",
+    "reading": "そんな",
+    "meaning": "such, like that, that sort of",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20164,
+    "word": "星",
+    "reading": "ほし",
+    "meaning": "star",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20165,
+    "word": "場合",
+    "reading": "ばあい",
+    "meaning": "case, situation",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20166,
+    "word": "やっと",
+    "reading": "やっと",
+    "meaning": "at last, finally",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20167,
+    "word": "足りる",
+    "reading": "たりる",
+    "meaning": "to be sufficient; to be enough",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20168,
+    "word": "行う",
+    "reading": "おこなう",
+    "meaning": "to carry out; to conduct (typically used in written language)",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20169,
+    "word": "ぶどう",
+    "reading": "ぶどう",
+    "meaning": "grapes",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20170,
+    "word": "無くなる",
+    "reading": "なくなる",
+    "meaning": "to disappear, to get lost",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20171,
+    "word": "準備",
+    "reading": "じゅんびする",
+    "meaning": "prepare",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20172,
+    "word": "世界",
+    "reading": "せかい",
+    "meaning": "world",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20173,
+    "word": "住所",
+    "reading": "じゅうしょ",
+    "meaning": "address; place of residence",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20174,
+    "word": "再来月",
+    "reading": "さらいげつ",
+    "meaning": "the month after next",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20175,
+    "word": "林",
+    "reading": "はやし",
+    "meaning": "woods, forest",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20176,
+    "word": "倍",
+    "reading": "ばい",
+    "meaning": "double",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20177,
+    "word": "痩せる",
+    "reading": "やせる",
+    "meaning": "to lose weight",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20178,
+    "word": "線",
+    "reading": "せん",
+    "meaning": "line, wire",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20179,
+    "word": "戦争",
+    "reading": "せんそう",
+    "meaning": "war",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20180,
+    "word": "決める",
+    "reading": "きめる",
+    "meaning": "to decide (v.t.)",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20181,
+    "word": "調べる",
+    "reading": "しらべる",
+    "meaning": "to check; to look up; to inquire; to search",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20182,
+    "word": "寝坊",
+    "reading": "ねぼう",
+    "meaning": "sleeping in late",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20183,
+    "word": "パパ",
+    "reading": "パパ",
+    "meaning": "papa, daddy",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20184,
+    "word": "光る",
+    "reading": "ひかる",
+    "meaning": "to shine, to glitter",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20185,
+    "word": "夫",
+    "reading": "おっと",
+    "meaning": "husband",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20186,
+    "word": "雲",
+    "reading": "くも",
+    "meaning": "cloud",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20187,
+    "word": "坂",
+    "reading": "さか",
+    "meaning": "slope, hill",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20188,
+    "word": "～(て) しまう",
+    "reading": "～(て) しまう",
+    "meaning": "to end up ~",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20189,
+    "word": "飛行場",
+    "reading": "ひこうじょう",
+    "meaning": "airport",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20190,
+    "word": "柔道",
+    "reading": "じゅうどう",
+    "meaning": "judo",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20191,
+    "word": "決して",
+    "reading": "けっして",
+    "meaning": "never",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20192,
+    "word": "事務所",
+    "reading": "じむしょ",
+    "meaning": "office",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20193,
+    "word": "連絡",
+    "reading": "れんらく",
+    "meaning": "communication, contact, connection",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20194,
+    "word": "小学校",
+    "reading": "しょうがっこう",
+    "meaning": "elementary school",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20195,
+    "word": "客",
+    "reading": "きゃく",
+    "meaning": "guest, customer",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20196,
+    "word": "昔",
+    "reading": "むかし",
+    "meaning": "old days; past",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20197,
+    "word": "美しい",
+    "reading": "うつくしい",
+    "meaning": "beautiful, lovely",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20198,
+    "word": "捨てる",
+    "reading": "すてる",
+    "meaning": "throw away (trash), dump, discard",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20199,
+    "word": "なさる",
+    "reading": "なさる",
+    "meaning": "-- honorific expression for する --",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20200,
+    "word": "事",
+    "reading": "こと",
+    "meaning": "thing(s), matter(s), fact",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20201,
+    "word": "どんどん",
+    "reading": "どんどん",
+    "meaning": "quickly and steadily; at a rapid pace",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20202,
+    "word": "試合",
+    "reading": "しあい",
+    "meaning": "match, game, competition",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20203,
+    "word": "適当",
+    "reading": "てきとう",
+    "meaning": "fitness, suitability",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20204,
+    "word": "素晴らしい",
+    "reading": "すばらしい",
+    "meaning": "wonderful; terrific",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20205,
+    "word": "美術館",
+    "reading": "びじゅつかん",
+    "meaning": "art gallery, art museum",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20206,
+    "word": "文法",
+    "reading": "ぶんぽう",
+    "meaning": "grammar",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20207,
+    "word": "終わり",
+    "reading": "おわり",
+    "meaning": "end",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20208,
+    "word": "壁",
+    "reading": "かべ",
+    "meaning": "wall",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20209,
+    "word": "一度",
+    "reading": "いちど",
+    "meaning": "once, one time",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20210,
+    "word": "お礼",
+    "reading": "おれい",
+    "meaning": "expression of gratitude; thanking; gift of appreciation; bow",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20211,
+    "word": "親切",
+    "reading": "しんせつ",
+    "meaning": "kindness",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20212,
+    "word": "知らせる",
+    "reading": "しらせる",
+    "meaning": "to notify",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20213,
+    "word": "歯医者",
+    "reading": "はいしゃ",
+    "meaning": "dentist",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20214,
+    "word": "熱心",
+    "reading": "ねっしん",
+    "meaning": "enthusiasm",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20215,
+    "word": "始める",
+    "reading": "はじめる",
+    "meaning": "to start, to begin",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20216,
+    "word": "もらう",
+    "reading": "もらう",
+    "meaning": "to receive",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20217,
+    "word": "泣く",
+    "reading": "なく",
+    "meaning": "to cry",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20218,
+    "word": "治る",
+    "reading": "なおる",
+    "meaning": "to get better; to recover from illness (v.i.)",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20219,
+    "word": "熱",
+    "reading": "ねつ",
+    "meaning": "fever, temperature",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20220,
+    "word": "お祭り",
+    "reading": "おまつり",
+    "meaning": "festival",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20221,
+    "word": "水道",
+    "reading": "すいどう",
+    "meaning": "water service, water line",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20222,
+    "word": "匂い",
+    "reading": "におい",
+    "meaning": "odor, smell",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20223,
+    "word": "ベル",
+    "reading": "ベル",
+    "meaning": "bell",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20224,
+    "word": "赤ん坊",
+    "reading": "あかんぼう",
+    "meaning": "baby",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20225,
+    "word": "おかしい",
+    "reading": "おかしい",
+    "meaning": "strange; odd; funny",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20226,
+    "word": "事故",
+    "reading": "じこ",
+    "meaning": "accident",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20227,
+    "word": "変",
+    "reading": "へん",
+    "meaning": "strange, odd",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20228,
+    "word": "辞典",
+    "reading": "じてん",
+    "meaning": "encyclopedia, reference book",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20229,
+    "word": "残る",
+    "reading": "のこる",
+    "meaning": "to remain (v.i.), to be left",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20230,
+    "word": "立てる",
+    "reading": "たてる",
+    "meaning": "to stand (something) up, to erect (something)",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20231,
+    "word": "くれる",
+    "reading": "くれる",
+    "meaning": "to give, to do for",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20232,
+    "word": "～員",
+    "reading": "～いん",
+    "meaning": "member of ~",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20233,
+    "word": "原因",
+    "reading": "げんいん",
+    "meaning": "cause, origin, source",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20234,
+    "word": "驚く",
+    "reading": "おどろく",
+    "meaning": "to be surprised, to be astonished",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20235,
+    "word": "いただく",
+    "reading": "頂く",
+    "meaning": "-- extra-modest expression for たべる and のむ; humble expression for もらう --",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20236,
+    "word": "祖母",
+    "reading": "そぼ",
+    "meaning": "grandmother",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20237,
+    "word": "場所",
+    "reading": "ばしょ",
+    "meaning": "place, location",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20238,
+    "word": "答",
+    "reading": "こたえ",
+    "meaning": "answer, response",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20239,
+    "word": "もちろん",
+    "reading": "もちろん",
+    "meaning": "certainly, of course",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20240,
+    "word": "漬ける",
+    "reading": "つける",
+    "meaning": "to soak, to moisten, to pickle",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20241,
+    "word": "受付",
+    "reading": "うけつけ",
+    "meaning": "reception(ist) desk",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20242,
+    "word": "内",
+    "reading": "うち",
+    "meaning": "within, inside",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20243,
+    "word": "スクリーン",
+    "reading": "スクリーン",
+    "meaning": "screen",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20244,
+    "word": "増える",
+    "reading": "ふえる",
+    "meaning": "to increase, to multiply",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20245,
+    "word": "または",
+    "reading": "または",
+    "meaning": "or, otherwise",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20246,
+    "word": "けがする",
+    "reading": "けがする",
+    "meaning": "injury (to animate object), hurt",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20247,
+    "word": "以下",
+    "reading": "いか",
+    "meaning": "less than, below",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20248,
+    "word": "選ぶ",
+    "reading": "えらぶ",
+    "meaning": "to choose; to select",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20249,
+    "word": "～ばかり",
+    "reading": "～ばかり",
+    "meaning": "just did ~, only",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20250,
+    "word": "心",
+    "reading": "こころ",
+    "meaning": "heart, mind",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20251,
+    "word": "～だす",
+    "reading": "～だす",
+    "meaning": "to start doing ~",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20252,
+    "word": "サラダ",
+    "reading": "サラダ",
+    "meaning": "salad",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20253,
+    "word": "届ける",
+    "reading": "とどける",
+    "meaning": "to deliver (v.t.)",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20254,
+    "word": "挨拶",
+    "reading": "あいさつする",
+    "meaning": "greet(ing)",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20255,
+    "word": "景色",
+    "reading": "けしき",
+    "meaning": "scenery, landscape",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20256,
+    "word": "確か",
+    "reading": "たしか",
+    "meaning": "if I remember correctly; certain, definite",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20257,
+    "word": "ステーキ",
+    "reading": "ステーキ",
+    "meaning": "steak",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20258,
+    "word": "食料品",
+    "reading": "しょくりょうひん",
+    "meaning": "foodstuff, groceries",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20259,
+    "word": "森",
+    "reading": "もり",
+    "meaning": "forest",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20260,
+    "word": "以内",
+    "reading": "いない",
+    "meaning": "within, less (no more) than",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20261,
+    "word": "予定",
+    "reading": "よてい",
+    "meaning": "plans, arrangement, schedule",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20262,
+    "word": "オーバー",
+    "reading": "オーバー",
+    "meaning": "overcoat; over, exceeding, exaggeration",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20263,
+    "word": "乾く",
+    "reading": "かわく",
+    "meaning": "to get dry",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20264,
+    "word": "石",
+    "reading": "いし",
+    "meaning": "stone",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20265,
+    "word": "思い出す",
+    "reading": "おもいだす",
+    "meaning": "to recall, to remember",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20266,
+    "word": "踊る",
+    "reading": "おどる",
+    "meaning": "to dance",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20267,
+    "word": "細かい",
+    "reading": "こまかい",
+    "meaning": "small; fine, minute",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20268,
+    "word": "塗る",
+    "reading": "ぬる",
+    "meaning": "to paint, to plaster",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20269,
+    "word": "ご主人",
+    "reading": "ごしゅじん",
+    "meaning": "(your, her) husband",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20270,
+    "word": "珍しい",
+    "reading": "めずらしい",
+    "meaning": "unusual, rare",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20271,
+    "word": "用",
+    "reading": "よう",
+    "meaning": "errand, task, business (to take care of)",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20272,
+    "word": "公務員",
+    "reading": "こうむいん",
+    "meaning": "government worker, public servant",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20273,
+    "word": "お嬢さん",
+    "reading": "おじょうさん",
+    "meaning": "(someone's) daughter (polite)",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20274,
+    "word": "用意",
+    "reading": "ようい",
+    "meaning": "preparation",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20275,
+    "word": "探す",
+    "reading": "さがす",
+    "meaning": "to search, to seek, to look for",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20276,
+    "word": "形",
+    "reading": "かたち",
+    "meaning": "shape",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20277,
+    "word": "運転",
+    "reading": "うんてんする",
+    "meaning": "driving",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20278,
+    "word": "すっかり",
+    "reading": "すっかり",
+    "meaning": "all, completely",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20279,
+    "word": "アナウンサー",
+    "reading": "アナウンサー",
+    "meaning": "announcer",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20280,
+    "word": "お土産",
+    "reading": "おみやげ",
+    "meaning": "souvenir",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20281,
+    "word": "消しゴム",
+    "reading": "けしゴム",
+    "meaning": "eraser",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20282,
+    "word": "旅館",
+    "reading": "りょかん",
+    "meaning": "a Japanese inn",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20283,
+    "word": "海岸",
+    "reading": "かいがん",
+    "meaning": "coast, seashore",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20284,
+    "word": "寂しい",
+    "reading": "さびしい",
+    "meaning": "lonely, lonesome",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20285,
+    "word": "火",
+    "reading": "ひ",
+    "meaning": "fire",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20286,
+    "word": "育てる",
+    "reading": "そだてる",
+    "meaning": "to raise (v.t.); to bring up",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20287,
+    "word": "味噌",
+    "reading": "みそ",
+    "meaning": "miso, bean paste",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20288,
+    "word": "お祝い",
+    "reading": "おいわい",
+    "meaning": "congratulation, celebration",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20289,
+    "word": "乗り物",
+    "reading": "のりもの",
+    "meaning": "vehicle",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20290,
+    "word": "案内",
+    "reading": "あんないする",
+    "meaning": "information, guidance",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20291,
+    "word": "通う",
+    "reading": "かよう",
+    "meaning": "to go back and forth; to commute",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20292,
+    "word": "連れる",
+    "reading": "つれる",
+    "meaning": "to lead, to take (a person)",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20293,
+    "word": "技術",
+    "reading": "ぎじゅつ",
+    "meaning": "technique, technology, skill",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20294,
+    "word": "小鳥",
+    "reading": "ことり",
+    "meaning": "small bird",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20295,
+    "word": "下宿",
+    "reading": "げしゅく",
+    "meaning": "lodging, boarding house",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20296,
+    "word": "ジャム",
+    "reading": "ジャム",
+    "meaning": "jam",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20297,
+    "word": "招待",
+    "reading": "しょうたいする",
+    "meaning": "invitation",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20298,
+    "word": "鏡",
+    "reading": "かがみ",
+    "meaning": "mirror",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20299,
+    "word": "はず",
+    "reading": "はず",
+    "meaning": "it should be so",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20300,
+    "word": "法律",
+    "reading": "ほうりつ",
+    "meaning": "law",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20301,
+    "word": "進む",
+    "reading": "すすむ",
+    "meaning": "to advance, to proceed",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20302,
+    "word": "楽む",
+    "reading": "たのしむ",
+    "meaning": "to enjoy",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20303,
+    "word": "貿易",
+    "reading": "ぼうえき",
+    "meaning": "trade",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20304,
+    "word": "反対",
+    "reading": "はんたい",
+    "meaning": "oppose, opposition, resistance",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20305,
+    "word": "おる",
+    "reading": "おる",
+    "meaning": "-- extra-modest expression for いる --",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20306,
+    "word": "申す",
+    "reading": "もうす",
+    "meaning": "-- extra-modest (humble) expression for 言う (いう) --",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20307,
+    "word": "試験",
+    "reading": "しけん",
+    "meaning": "an exam",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20308,
+    "word": "真面目",
+    "reading": "まじめ",
+    "meaning": "diligent, serious",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20309,
+    "word": "ごらんになる",
+    "reading": "ごらんになる",
+    "meaning": "-- honorific expression for みる --",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20310,
+    "word": "店員",
+    "reading": "てんいん",
+    "meaning": "clerk; shop-employee",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20311,
+    "word": "泊まる",
+    "reading": "とまる",
+    "meaning": "to stay (over night) (v.i.)",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20312,
+    "word": "よろしい",
+    "reading": "よろしい",
+    "meaning": "(hon.) good, OK, all right",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20313,
+    "word": "今夜",
+    "reading": "こんや",
+    "meaning": "this evening, tonight",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20314,
+    "word": "おつり",
+    "reading": "おつり",
+    "meaning": "change; balance of money returned to the purchaser",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20315,
+    "word": "チェックする",
+    "reading": "チェックする",
+    "meaning": "check",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20316,
+    "word": "会話",
+    "reading": "かいわ",
+    "meaning": "conversation",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20317,
+    "word": "空気",
+    "reading": "くうき",
+    "meaning": "air, atmosphere",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20318,
+    "word": "交通",
+    "reading": "こうつう",
+    "meaning": "traffic, transportation",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20319,
+    "word": "ワープロ",
+    "reading": "ワープロ",
+    "meaning": "word processor",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20320,
+    "word": "喜ぶ",
+    "reading": "よろこぶ",
+    "meaning": "to rejoice, to be delighted, to be glad",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20321,
+    "word": "急行",
+    "reading": "きゅうこう",
+    "meaning": "express train or bus",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20322,
+    "word": "皆",
+    "reading": "みな",
+    "meaning": "everyone",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20323,
+    "word": "味",
+    "reading": "あじ",
+    "meaning": "flavor, taste",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20324,
+    "word": "空港",
+    "reading": "くうこう",
+    "meaning": "airport",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20325,
+    "word": "手袋",
+    "reading": "てぶくろ",
+    "meaning": "glove(s)",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20326,
+    "word": "校長",
+    "reading": "こうちょう",
+    "meaning": "principal, headmaster",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20327,
+    "word": "ごちそう",
+    "reading": "ごちそう",
+    "meaning": "feast, treating (someone)",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20328,
+    "word": "踊り",
+    "reading": "おどり",
+    "meaning": "dance",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20329,
+    "word": "興味",
+    "reading": "きょうみ",
+    "meaning": "interest (in something)",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20330,
+    "word": "引っ越す",
+    "reading": "ひっこす",
+    "meaning": "to move to a new place of residence",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20331,
+    "word": "冷房",
+    "reading": "れいぼう",
+    "meaning": "cooling, air conditioning",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20332,
+    "word": "都合",
+    "reading": "つごう",
+    "meaning": "circumstances, convenience",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20333,
+    "word": "遠慮",
+    "reading": "えんりょする",
+    "meaning": "restraint, reserve, hesitate",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20334,
+    "word": "亡くなる",
+    "reading": "なくなる",
+    "meaning": "to pass away",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20335,
+    "word": "科学",
+    "reading": "かがく",
+    "meaning": "science",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20336,
+    "word": "はっきり",
+    "reading": "はっきり",
+    "meaning": "clearly, distinctly",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20337,
+    "word": "差し上げる",
+    "reading": "さしあげる",
+    "meaning": "-- humble expression for あげる --",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20338,
+    "word": "気持ち",
+    "reading": "きもち",
+    "meaning": "feeling, sensation, mood",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20339,
+    "word": "祖父",
+    "reading": "そふ",
+    "meaning": "grandfather",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20340,
+    "word": "港",
+    "reading": "みなと",
+    "meaning": "harbor, port",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20341,
+    "word": "予約",
+    "reading": "よやく",
+    "meaning": "reservation",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20342,
+    "word": "凄い",
+    "reading": "すごい",
+    "meaning": "terrific, great",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20343,
+    "word": "入学",
+    "reading": "にゅうがくする",
+    "meaning": "entry to school or university",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20344,
+    "word": "片付ける",
+    "reading": "かたづける",
+    "meaning": "to (clean) tidy up (v.t.), to put away",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20345,
+    "word": "写す",
+    "reading": "うつす",
+    "meaning": "to copy (v.t.); to photograph",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20346,
+    "word": "パソコン",
+    "reading": "パソコン",
+    "meaning": "(personal) computer",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20347,
+    "word": "部長",
+    "reading": "ぶちょう",
+    "meaning": "department (division) manager",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20348,
+    "word": "火事",
+    "reading": "かじ",
+    "meaning": "fire",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20349,
+    "word": "足す",
+    "reading": "たす",
+    "meaning": "to add (numbers)",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20350,
+    "word": "教会",
+    "reading": "きょうかい",
+    "meaning": "church",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20351,
+    "word": "彼ら",
+    "reading": "かれら",
+    "meaning": "they (usually male)",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20352,
+    "word": "一杯",
+    "reading": "いっぱい",
+    "meaning": "full, to the utmost",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20353,
+    "word": "アメリカ",
+    "reading": "アメリカ",
+    "meaning": "America, U.S.A.",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20354,
+    "word": "男性",
+    "reading": "だんせい",
+    "meaning": "man; male",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20355,
+    "word": "理由",
+    "reading": "りゆう",
+    "meaning": "reason",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20356,
+    "word": "生産",
+    "reading": "せいさんする",
+    "meaning": "production; to produce",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20357,
+    "word": "着物",
+    "reading": "きもの",
+    "meaning": "kimono; Japanese traditional dress",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20358,
+    "word": "おもちゃ",
+    "reading": "おもちゃ",
+    "meaning": "a toy",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20359,
+    "word": "暮れる",
+    "reading": "くれる",
+    "meaning": "to get dark, to come to an end",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20360,
+    "word": "釣る",
+    "reading": "つる",
+    "meaning": "to fish",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20361,
+    "word": "～ちゃん",
+    "reading": "～ちゃん",
+    "meaning": "suffix for familiar (female) person",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20362,
+    "word": "打つ",
+    "reading": "うつ",
+    "meaning": "to hit, to strike",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20363,
+    "word": "あんな",
+    "reading": "あんな",
+    "meaning": "such, like that",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20364,
+    "word": "謝る",
+    "reading": "あやまる",
+    "meaning": "to apologize",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20365,
+    "word": "昼間",
+    "reading": "ひるま",
+    "meaning": "daytime, during the day",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20366,
+    "word": "教育",
+    "reading": "きょういく",
+    "meaning": "education",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20367,
+    "word": "女性",
+    "reading": "じょせい",
+    "meaning": "woman",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20368,
+    "word": "米",
+    "reading": "こめ",
+    "meaning": "uncooked rice",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20369,
+    "word": "邪魔",
+    "reading": "じゃま",
+    "meaning": "hindrance, intrusion",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20370,
+    "word": "国際",
+    "reading": "こくさい",
+    "meaning": "international",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20371,
+    "word": "隅",
+    "reading": "すみ",
+    "meaning": "corner",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20372,
+    "word": "伺う",
+    "reading": "うかがう",
+    "meaning": "humble form of 行く (いく), 聞く (きく) and 来る (くる)",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20373,
+    "word": "再来週",
+    "reading": "さらいしゅう",
+    "meaning": "the week after next",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20374,
+    "word": "夢",
+    "reading": "ゆめ",
+    "meaning": "a dream",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20375,
+    "word": "喉",
+    "reading": "のど",
+    "meaning": "throat",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20376,
+    "word": "最近",
+    "reading": "さいきん",
+    "meaning": "recently, nowadays, in recent years, most recent, latest",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20377,
+    "word": "周り",
+    "reading": "まわり",
+    "meaning": "surroundings",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20378,
+    "word": "歴史",
+    "reading": "れきし",
+    "meaning": "history",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20379,
+    "word": "不便",
+    "reading": "ふべん",
+    "meaning": "inconvenience",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20380,
+    "word": "血",
+    "reading": "ち",
+    "meaning": "blood",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20381,
+    "word": "～続ける",
+    "reading": "～つづける",
+    "meaning": "to continue doing ~",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20382,
+    "word": "毛",
+    "reading": "け",
+    "meaning": "hair, fur",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20383,
+    "word": "ひどい",
+    "reading": "ひどい",
+    "meaning": "terrible, awful, unfair, cruel",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20384,
+    "word": "例えば",
+    "reading": "たとえば",
+    "meaning": "for example, e.g.",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20385,
+    "word": "中々",
+    "reading": "なかなか",
+    "meaning": "very, considerably, quite",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20386,
+    "word": "随分",
+    "reading": "ずいぶん",
+    "meaning": "extremely",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20387,
+    "word": "～やすい",
+    "reading": "～やすい",
+    "meaning": "easy to do ~",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20388,
+    "word": "押し入れ",
+    "reading": "おしいれ",
+    "meaning": "closet",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20389,
+    "word": "電灯",
+    "reading": "でんとう",
+    "meaning": "electric light",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20390,
+    "word": "叱る",
+    "reading": "しかる",
+    "meaning": "to scold",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20391,
+    "word": "サンダル",
+    "reading": "サンダル",
+    "meaning": "sandal",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20392,
+    "word": "びっくりする",
+    "reading": "びっくりする",
+    "meaning": "to be surprised",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20393,
+    "word": "うまい",
+    "reading": "うまい",
+    "meaning": "delicious; skillful; fortunate",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20394,
+    "word": "変える",
+    "reading": "かえる",
+    "meaning": "to change, to alter, to vary",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20395,
+    "word": "講堂",
+    "reading": "こうどう",
+    "meaning": "auditorium",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20396,
+    "word": "子",
+    "reading": "こ",
+    "meaning": "child",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20397,
+    "word": "沸かす",
+    "reading": "わかす",
+    "meaning": "to boil",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20398,
+    "word": "レジ",
+    "reading": "レジ",
+    "meaning": "register",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20399,
+    "word": "しばらく",
+    "reading": "しばらく",
+    "meaning": "little while",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20400,
+    "word": "特に",
+    "reading": "とくに",
+    "meaning": "particularly",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20401,
+    "word": "空く",
+    "reading": "あく",
+    "meaning": "to open, to become empty (vacant)",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20402,
+    "word": "計画",
+    "reading": "けいかくする",
+    "meaning": "plan, project, schedule",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20403,
+    "word": "通り",
+    "reading": "とおり",
+    "meaning": "~ Street, ~ Avenue",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20404,
+    "word": "下着",
+    "reading": "したぎ",
+    "meaning": "underwear",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20405,
+    "word": "経済",
+    "reading": "けいざい",
+    "meaning": "economics, finance, economy",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20406,
+    "word": "こう",
+    "reading": "こう",
+    "meaning": "like this, this way",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20407,
+    "word": "是非",
+    "reading": "ぜひ",
+    "meaning": "certainly, by all means; without fail",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20408,
+    "word": "裏",
+    "reading": "うら",
+    "meaning": "reverse side, back",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20409,
+    "word": "為",
+    "reading": "ため",
+    "meaning": "good, advantage, in order to",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20410,
+    "word": "おいでになる",
+    "reading": "おいでになる",
+    "meaning": "(hon.) to be",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20411,
+    "word": "変わる",
+    "reading": "かわる",
+    "meaning": "to change (v.i.), to be transformed, to vary",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20412,
+    "word": "以外",
+    "reading": "いがい",
+    "meaning": "other than, with the exception of, excepting",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20413,
+    "word": "済む",
+    "reading": "すむ",
+    "meaning": "to finish, to end",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20414,
+    "word": "ハンバーグ",
+    "reading": "ハンバーグ",
+    "meaning": "hamburger steak",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20415,
+    "word": "市",
+    "reading": "し",
+    "meaning": "city",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20416,
+    "word": "引き出し",
+    "reading": "ひきだし",
+    "meaning": "drawer",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20417,
+    "word": "遊び",
+    "reading": "あそび",
+    "meaning": "play",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20418,
+    "word": "支度",
+    "reading": "したくする",
+    "meaning": "preparation",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20419,
+    "word": "～始める",
+    "reading": "～はじめる",
+    "meaning": "to start doing ~",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20420,
+    "word": "見える",
+    "reading": "みえる",
+    "meaning": "to be visible; -- polite verb meaning 来る (くる) --",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20421,
+    "word": "十分",
+    "reading": "じゅうぶん",
+    "meaning": "enough",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20422,
+    "word": "音",
+    "reading": "おと",
+    "meaning": "sound, note",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20423,
+    "word": "きっと",
+    "reading": "きっと",
+    "meaning": "surely, definitely, undoubtedly, certainly",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20424,
+    "word": "まず",
+    "reading": "まず",
+    "meaning": "first (of all), to start with",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20425,
+    "word": "遠く",
+    "reading": "とおく",
+    "meaning": "far away, distant",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20426,
+    "word": "大体",
+    "reading": "だいたい",
+    "meaning": "approximately; in most cases; in general; to begin with (same as もともと)",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20427,
+    "word": "折れる",
+    "reading": "おれる",
+    "meaning": "to break, to be folded, to give in; to turn (a corner)",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20428,
+    "word": "正しい",
+    "reading": "ただしい",
+    "meaning": "correct",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20429,
+    "word": "輸入",
+    "reading": "ゆにゅう",
+    "meaning": "import",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20430,
+    "word": "返事",
+    "reading": "へんじ",
+    "meaning": "reply, answer",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20431,
+    "word": "都",
+    "reading": "と",
+    "meaning": "metropolitan",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20432,
+    "word": "産業",
+    "reading": "さんぎょう",
+    "meaning": "industry",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20433,
+    "word": "伝える",
+    "reading": "つたえる",
+    "meaning": "to convey (a message); to tell, to report",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20434,
+    "word": "お金持ち",
+    "reading": "かねもち; おかねもち",
+    "meaning": "rich person",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20435,
+    "word": "説明",
+    "reading": "せつめい",
+    "meaning": "explanation",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20436,
+    "word": "島",
+    "reading": "しま",
+    "meaning": "island",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20437,
+    "word": "道具",
+    "reading": "どうぐ",
+    "meaning": "tool",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20438,
+    "word": "滑る",
+    "reading": "すべる",
+    "meaning": "to slide, to slip",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20439,
+    "word": "それほど",
+    "reading": "それほど",
+    "meaning": "to that degree; extent",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20440,
+    "word": "以上",
+    "reading": "いじょう",
+    "meaning": "more than; this is all",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20441,
+    "word": "～まま",
+    "reading": "～まま",
+    "meaning": "as it is",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20442,
+    "word": "特急",
+    "reading": "とっきゅう",
+    "meaning": "limited express (train faster than an express)",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20443,
+    "word": "プレゼント",
+    "reading": "プレゼント",
+    "meaning": "present, gift",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20444,
+    "word": "～(に) よると",
+    "reading": "～(に) よると",
+    "meaning": "according to ~",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20445,
+    "word": "妻",
+    "reading": "つま",
+    "meaning": "wife (humble)",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20446,
+    "word": "帰り",
+    "reading": "かえり",
+    "meaning": "return, coming back",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20447,
+    "word": "具合",
+    "reading": "ぐあい",
+    "meaning": "condition, state, health",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20448,
+    "word": "堅; 硬; 固い",
+    "reading": "かたい",
+    "meaning": "solid, hard, firm",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20449,
+    "word": "駐車場",
+    "reading": "ちゅうしゃじょう",
+    "meaning": "parking lot",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20450,
+    "word": "スーツ",
+    "reading": "スーツ",
+    "meaning": "suit",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20451,
+    "word": "危険",
+    "reading": "きけん",
+    "meaning": "danger, risk, hazard",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20452,
+    "word": "髪",
+    "reading": "かみ",
+    "meaning": "hair",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20453,
+    "word": "天気予報",
+    "reading": "てんきよほう",
+    "meaning": "weather forecast",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20454,
+    "word": "彼女",
+    "reading": "かのじょ",
+    "meaning": "girlfriend; she",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20455,
+    "word": "間",
+    "reading": "あいだ",
+    "meaning": "space, interval",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20456,
+    "word": "卒業",
+    "reading": "そつぎょう",
+    "meaning": "graduation",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20457,
+    "word": "それで",
+    "reading": "それで",
+    "meaning": "and (conj.), thereupon, because of that",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20458,
+    "word": "枝",
+    "reading": "えだ",
+    "meaning": "branch, twig",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20459,
+    "word": "専門",
+    "reading": "せんもん",
+    "meaning": "major; speciality",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20460,
+    "word": "そろそろ",
+    "reading": "そろそろ",
+    "meaning": "gradually, soon",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20461,
+    "word": "送る",
+    "reading": "おくる",
+    "meaning": "to send, to dispatch",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20462,
+    "word": "あげる",
+    "reading": "あげる",
+    "meaning": "to give",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20463,
+    "word": "騒ぐ",
+    "reading": "さわぐ",
+    "meaning": "to make noise, to clamor",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20464,
+    "word": "尋ねる",
+    "reading": "たずねる",
+    "meaning": "to inquire (same as 質問する)",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20465,
+    "word": "放送",
+    "reading": "ほうそうする",
+    "meaning": "broadcasting",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20466,
+    "word": "政治",
+    "reading": "せいじ",
+    "meaning": "politics",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20467,
+    "word": "市民",
+    "reading": "しみん",
+    "meaning": "citizen",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20468,
+    "word": "ファックス",
+    "reading": "ファックス",
+    "meaning": "fax",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20469,
+    "word": "負ける",
+    "reading": "まける",
+    "meaning": "to lose (a game) (v.i.), to be defeated",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20470,
+    "word": "指輪",
+    "reading": "ゆびわ",
+    "meaning": "(finger) ring",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20471,
+    "word": "田舎",
+    "reading": "いなか",
+    "meaning": "rural, countryside",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20472,
+    "word": "見つける",
+    "reading": "みつける",
+    "meaning": "to discover, to find (v.t.)",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20473,
+    "word": "高校生",
+    "reading": "こうこうせい",
+    "meaning": "high school student",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20474,
+    "word": "講義",
+    "reading": "こうぎ",
+    "meaning": "a lecture",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20475,
+    "word": "そんなに",
+    "reading": "そんなに",
+    "meaning": "so much, like that",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20476,
+    "word": "昼休み",
+    "reading": "ひるやすみ",
+    "meaning": "lunch break, noon recess",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20477,
+    "word": "忘れ物",
+    "reading": "わすれもの",
+    "meaning": "lost article, something forgotten",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20478,
+    "word": "下りる",
+    "reading": "おりる",
+    "meaning": "to get down, to go; come down",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20479,
+    "word": "腕",
+    "reading": "うで",
+    "meaning": "arm (in reference to body)",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20480,
+    "word": "訳",
+    "reading": "わけ",
+    "meaning": "reason; explanation",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20481,
+    "word": "承知",
+    "reading": "しょうちする",
+    "meaning": "consent, acceptance",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20482,
+    "word": "日記",
+    "reading": "にっき",
+    "meaning": "diary, journal",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20483,
+    "word": "高校; 高等学校",
+    "reading": "こうこう; こうとうがっこう",
+    "meaning": "high school; senior high school",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20484,
+    "word": "似る",
+    "reading": "にる",
+    "meaning": "to resemble, to be similar",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20485,
+    "word": "～おわる",
+    "reading": "～おわる",
+    "meaning": "to finish doing ~",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20486,
+    "word": "暖房",
+    "reading": "だんぼう",
+    "meaning": "heating",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20487,
+    "word": "留守",
+    "reading": "るす",
+    "meaning": "absence; not at home",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20488,
+    "word": "割合",
+    "reading": "わりあい",
+    "meaning": "rate, ratio, percentage",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20489,
+    "word": "寺",
+    "reading": "てら",
+    "meaning": "Buddhist temple",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20490,
+    "word": "慣れる",
+    "reading": "なれる",
+    "meaning": "to grow accustomed to",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20491,
+    "word": "普通",
+    "reading": "ふつう",
+    "meaning": "common; usual",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20492,
+    "word": "手伝う",
+    "reading": "てつだう",
+    "meaning": "to help",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20493,
+    "word": "なるほど",
+    "reading": "なるほど",
+    "meaning": "I see; I now understand",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20494,
+    "word": "くださる",
+    "reading": "くださる",
+    "meaning": "(hon.) to give, to confer",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20495,
+    "word": "息子",
+    "reading": "むすこ",
+    "meaning": "(humble) son",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20496,
+    "word": "お子さん",
+    "reading": "おこさん",
+    "meaning": "(someone else's) child (polite)",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20497,
+    "word": "会場",
+    "reading": "かいじょう",
+    "meaning": "venue, meeting place",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20498,
+    "word": "笑う",
+    "reading": "わらう",
+    "meaning": "to laugh, to smile",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20499,
+    "word": "運ぶ",
+    "reading": "はこぶ",
+    "meaning": "to transport, to carry",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20500,
+    "word": "文学",
+    "reading": "ぶんがく",
+    "meaning": "literature",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20501,
+    "word": "光",
+    "reading": "ひかり",
+    "meaning": "light",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20502,
+    "word": "お見舞い",
+    "reading": "おみまい",
+    "meaning": "calling on someone who is ill, visit",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20503,
+    "word": "席",
+    "reading": "せき",
+    "meaning": "a seat",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20504,
+    "word": "～様",
+    "reading": "～さま",
+    "meaning": "Mr., Mrs., Ms.",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20505,
+    "word": "ご存じ",
+    "reading": "ごぞんじ",
+    "meaning": "knowing, acquaintance",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20506,
+    "word": "下る",
+    "reading": "さがる",
+    "meaning": "to descend, to drop, to fall",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20507,
+    "word": "字",
+    "reading": "じ",
+    "meaning": "letter; character",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20508,
+    "word": "アジア",
+    "reading": "アジア",
+    "meaning": "Asia",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20509,
+    "word": "褒める",
+    "reading": "ほめる",
+    "meaning": "to praise; to say nice things",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20510,
+    "word": "空く",
+    "reading": "すく",
+    "meaning": "to be empty (in reference to people), to be less crowded",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20511,
+    "word": "あ",
+    "reading": "あ",
+    "meaning": "Ah",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20512,
+    "word": "最も",
+    "reading": "もっとも",
+    "meaning": "most",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20513,
+    "word": "合う",
+    "reading": "あう",
+    "meaning": "to fit, to match",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20514,
+    "word": "～代",
+    "reading": "～だい",
+    "meaning": "~ age; period",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20515,
+    "word": "最後",
+    "reading": "さいご",
+    "meaning": "last, end",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20516,
+    "word": "値段",
+    "reading": "ねだん",
+    "meaning": "price",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20517,
+    "word": "退院",
+    "reading": "たいいんする",
+    "meaning": "leaving hospital",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20518,
+    "word": "展覧会",
+    "reading": "てんらんかい",
+    "meaning": "exhibition",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20519,
+    "word": "久しぶり",
+    "reading": "ひさしぶり",
+    "meaning": "it has been a long time; for the first time in a long time",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20520,
+    "word": "カーテン",
+    "reading": "カーテン",
+    "meaning": "curtain",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20521,
+    "word": "汽車",
+    "reading": "きしゃ",
+    "meaning": "train (steam)",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20522,
+    "word": "遅れる",
+    "reading": "おくれる",
+    "meaning": "to (be) become late",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20523,
+    "word": "見つかる",
+    "reading": "みつかる",
+    "meaning": "to be found (v.i.), to be discovered",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20524,
+    "word": "召し上がる",
+    "reading": "めしあがる",
+    "meaning": "-- honorific form of 食べる (たべる) and 飲む (のむ) --",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20525,
+    "word": "太る",
+    "reading": "ふとる",
+    "meaning": "to gain weight",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20526,
+    "word": "注射",
+    "reading": "ちゅうしゃ",
+    "meaning": "injection",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20527,
+    "word": "様",
+    "reading": "よう",
+    "meaning": "way, manner, kind",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20528,
+    "word": "～おき",
+    "reading": "～おき",
+    "meaning": "after every ~",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20529,
+    "word": "最初",
+    "reading": "さいしょ",
+    "meaning": "beginning, first",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20530,
+    "word": "御～",
+    "reading": "ご～",
+    "meaning": "honorable ~",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20531,
+    "word": "安心",
+    "reading": "あんしん",
+    "meaning": "peace of mind, relief",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20532,
+    "word": "直る",
+    "reading": "なおる",
+    "meaning": "to be fixed",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20533,
+    "word": "集める",
+    "reading": "あつめる",
+    "meaning": "to collect, to gather (v.t.), to assemble",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20534,
+    "word": "直す",
+    "reading": "なおす",
+    "meaning": "to correct (v.t.); to fix",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20535,
+    "word": "続く",
+    "reading": "つづく",
+    "meaning": "to be continued",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20536,
+    "word": "先輩",
+    "reading": "せんぱい",
+    "meaning": "senior members of a group",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20537,
+    "word": "約束",
+    "reading": "やくそく",
+    "meaning": "arrangement, appointment, promise",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20538,
+    "word": "世話",
+    "reading": "せわする",
+    "meaning": "looking after; to look after",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20539,
+    "word": "近所",
+    "reading": "きんじょ",
+    "meaning": "neighborhood",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20540,
+    "word": "将来",
+    "reading": "しょうらい",
+    "meaning": "(in the) future; prospects",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20541,
+    "word": "億",
+    "reading": "おく",
+    "meaning": "hundred million",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20542,
+    "word": "数学",
+    "reading": "すうがく",
+    "meaning": "mathematics",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20543,
+    "word": "文化",
+    "reading": "ぶんか",
+    "meaning": "culture",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20544,
+    "word": "払う",
+    "reading": "はらう",
+    "meaning": "to pay",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20545,
+    "word": "習慣",
+    "reading": "しゅうかん",
+    "meaning": "custom (in reference to culture)",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20546,
+    "word": "焼ける",
+    "reading": "やける",
+    "meaning": "to burn, to be roasted",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20547,
+    "word": "君",
+    "reading": "きみ",
+    "meaning": "you (informal for men)",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20548,
+    "word": "冷える",
+    "reading": "ひえる",
+    "meaning": "to grow cold, to cool down",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20549,
+    "word": "点く",
+    "reading": "つく",
+    "meaning": "to be started, to be switched on",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20550,
+    "word": "この間",
+    "reading": "このあいだ",
+    "meaning": "the other day, recently",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20551,
+    "word": "格好",
+    "reading": "かっこう",
+    "meaning": "appearance, manner, shape, form, posture",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20552,
+    "word": "かまう",
+    "reading": "かまう",
+    "meaning": "to mind, to care about, to be concerned about",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20553,
+    "word": "続ける",
+    "reading": "つづける",
+    "meaning": "to continue, to keep up",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20554,
+    "word": "落す",
+    "reading": "おとす",
+    "meaning": "to drop, to lose",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20555,
+    "word": "明日",
+    "reading": "あす",
+    "meaning": "tomorrow",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20556,
+    "word": "出発",
+    "reading": "しゅっぱつする",
+    "meaning": "departure",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20557,
+    "word": "拝見",
+    "reading": "はいけんする",
+    "meaning": "(humble) (polite) seeing, look at",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20558,
+    "word": "割れる",
+    "reading": "われる",
+    "meaning": "to break",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20559,
+    "word": "背中",
+    "reading": "せなか",
+    "meaning": "back (of body)",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20560,
+    "word": "新聞社",
+    "reading": "しんぶんしゃ",
+    "meaning": "newspaper company",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20561,
+    "word": "いじめる",
+    "reading": "いじめる",
+    "meaning": "to bully, to torment",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20562,
+    "word": "回る、回す",
+    "reading": "まわる、まわす",
+    "meaning": "to go around, to revolve",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20563,
+    "word": "～君",
+    "reading": "～くん",
+    "meaning": "Mr. (junior) ~, master ~",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20564,
+    "word": "おっしゃる",
+    "reading": "おっしゃる",
+    "meaning": "-- honorific expression for いう --",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20565,
+    "word": "眠い",
+    "reading": "ねむい",
+    "meaning": "sleepy, drowsy",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20566,
+    "word": "濡れる",
+    "reading": "ぬれる",
+    "meaning": "to get wet",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20567,
+    "word": "倒れる",
+    "reading": "たおれる",
+    "meaning": "to collapse, to break down",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20568,
+    "word": "スーパー (マーケット)",
+    "reading": "スーパー (マーケット)",
+    "meaning": "supermarket",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20569,
+    "word": "アクセサリー",
+    "reading": "アクセサリー",
+    "meaning": "accessory",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20570,
+    "word": "考える",
+    "reading": "かんがえる",
+    "meaning": "to think (about); to consider",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20571,
+    "word": "向かう",
+    "reading": "むかう",
+    "meaning": "to face, to go towards",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20572,
+    "word": "自由",
+    "reading": "じゆう",
+    "meaning": "freedom",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20573,
+    "word": "仕方",
+    "reading": "しかた",
+    "meaning": "way (of doing something)",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20574,
+    "word": "首",
+    "reading": "くび",
+    "meaning": "neck",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20575,
+    "word": "程",
+    "reading": "ほど",
+    "meaning": "degree, extent",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20576,
+    "word": "代わり",
+    "reading": "かわり",
+    "meaning": "substitute, replacement",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20577,
+    "word": "失敗",
+    "reading": "しっぱい",
+    "meaning": "failure, mistake",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20578,
+    "word": "工業",
+    "reading": "こうぎょう",
+    "meaning": "(manufacturing) industry",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20579,
+    "word": "移る",
+    "reading": "うつる",
+    "meaning": "to move (from a house); to transfer (from a department); to shift",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20580,
+    "word": "スーツケース",
+    "reading": "スーツケース",
+    "meaning": "suitcase",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20581,
+    "word": "ひげ",
+    "reading": "ひげ",
+    "meaning": "beard",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20582,
+    "word": "研究室",
+    "reading": "けんきゅうしつ",
+    "meaning": "the professor's office; laboratory",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20583,
+    "word": "工場",
+    "reading": "こうじょう",
+    "meaning": "factory",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20584,
+    "word": "紹介",
+    "reading": "しょうかい",
+    "meaning": "an introduction",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20585,
+    "word": "けれど; けれども",
+    "reading": "けれど; けれども",
+    "meaning": "but, although",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20586,
+    "word": "舟",
+    "reading": "ふね",
+    "meaning": "ship, boat",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20587,
+    "word": "動く",
+    "reading": "うごく",
+    "meaning": "to move",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20588,
+    "word": "～(に) ついて",
+    "reading": "～(に) ついて",
+    "meaning": "about, concerning",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20589,
+    "word": "コンサート",
+    "reading": "コンサート",
+    "meaning": "concert",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20590,
+    "word": "虫",
+    "reading": "むし",
+    "meaning": "insect",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20591,
+    "word": "優しい",
+    "reading": "やさしい",
+    "meaning": "kind (person), gentle (person), easy (problem)",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20592,
+    "word": "コンピュータ; コンピューター",
+    "reading": "コンピュータ; コンピューター",
+    "meaning": "computer",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20593,
+    "word": "植える",
+    "reading": "うえる",
+    "meaning": "to plant",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20594,
+    "word": "両方",
+    "reading": "りょうほう",
+    "meaning": "both sides, both parties",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20595,
+    "word": "汚れる",
+    "reading": "よごれる",
+    "meaning": "to become dirty",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20596,
+    "word": "水泳",
+    "reading": "すいえい",
+    "meaning": "swimming",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20597,
+    "word": "経験",
+    "reading": "けいけんする",
+    "meaning": "experience",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20598,
+    "word": "勝つ",
+    "reading": "かつ",
+    "meaning": "to win",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20599,
+    "word": "砂",
+    "reading": "すな",
+    "meaning": "sand",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20600,
+    "word": "警察",
+    "reading": "けいさつ",
+    "meaning": "police; police station",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20601,
+    "word": "取り替える",
+    "reading": "とりかえる",
+    "meaning": "to exchange, to replace",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20602,
+    "word": "急ぐ",
+    "reading": "いそぐ",
+    "meaning": "to hurry, to be in a hurry, to rush",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20603,
+    "word": "簡単",
+    "reading": "かんたん",
+    "meaning": "simple",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20604,
+    "word": "参る",
+    "reading": "まいる",
+    "meaning": "humble expression for 行く and 来る",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20605,
+    "word": "全然",
+    "reading": "ぜんぜん",
+    "meaning": "not at all; wholly, entirely",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20606,
+    "word": "特別",
+    "reading": "とくべつ",
+    "meaning": "special",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20607,
+    "word": "復習",
+    "reading": "ふくしゅう",
+    "meaning": "review (of lessons), revision",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20608,
+    "word": "間に合う",
+    "reading": "まにあう",
+    "meaning": "to be in time for",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20609,
+    "word": "役に立つ",
+    "reading": "やくにたつ",
+    "meaning": "to be helpful, to be useful",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20610,
+    "word": "もうすぐ",
+    "reading": "もうすぐ",
+    "meaning": "very soon; in a few moments; days",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20611,
+    "word": "真中",
+    "reading": "まんなか",
+    "meaning": "middle, center",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20612,
+    "word": "戻る",
+    "reading": "もどる",
+    "meaning": "to return (v.i.); to come back",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20613,
+    "word": "研究",
+    "reading": "けんきゅう",
+    "meaning": "study, research, investigation",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20614,
+    "word": "ケーキ",
+    "reading": "ケーキ",
+    "meaning": "cake",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20615,
+    "word": "草",
+    "reading": "くさ",
+    "meaning": "grass",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20616,
+    "word": "込む",
+    "reading": "こむ",
+    "meaning": "to be crowded",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20617,
+    "word": "この頃",
+    "reading": "このごろ",
+    "meaning": "these days, nowadays",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20618,
+    "word": "訪ねる",
+    "reading": "たずねる",
+    "meaning": "to visit",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20619,
+    "word": "下げる",
+    "reading": "さげる",
+    "meaning": "to lower (v.t.); to hang",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20620,
+    "word": "花見",
+    "reading": "はなみ",
+    "meaning": "cherry-blossom viewing",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20621,
+    "word": "途中",
+    "reading": "とちゅう",
+    "meaning": "on the way, midway",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20622,
+    "word": "入院",
+    "reading": "にゅういんする",
+    "meaning": "hospitalization",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20623,
+    "word": "乗り換える",
+    "reading": "のりかえる",
+    "meaning": "to transfer (trains), to change (bus, train, etc.)",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20624,
+    "word": "別れる",
+    "reading": "わかれる",
+    "meaning": "to part from, to separate",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20625,
+    "word": "～町",
+    "reading": "～ちょう",
+    "meaning": "the town of ~",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20626,
+    "word": "安全",
+    "reading": "あんぜん",
+    "meaning": "safety, security",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20627,
+    "word": "看護婦",
+    "reading": "かんごふ",
+    "meaning": "(female) nurse",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20628,
+    "word": "見物",
+    "reading": "けんぶつ",
+    "meaning": "sightseeing",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20629,
+    "word": "相談",
+    "reading": "そうだんする",
+    "meaning": "consultation",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20630,
+    "word": "ガソリンスタンド",
+    "reading": "ガソリンスタンド",
+    "meaning": "gas station, service station",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20631,
+    "word": "テニス",
+    "reading": "テニス",
+    "meaning": "tennis",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20632,
+    "word": "眠る",
+    "reading": "ねむる",
+    "meaning": "to sleep",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20633,
+    "word": "上がる",
+    "reading": "あがる",
+    "meaning": "to rise, to go up",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20634,
+    "word": "翻訳",
+    "reading": "ほんやく",
+    "meaning": "translation",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20635,
+    "word": "食事",
+    "reading": "しょくじする",
+    "meaning": "meal",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20636,
+    "word": "お陰",
+    "reading": "おかげ",
+    "meaning": "thanks or owing to",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20637,
+    "word": "娘",
+    "reading": "むすめ",
+    "meaning": "daughter (humble)",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20638,
+    "word": "湯",
+    "reading": "ゆ",
+    "meaning": "hot water",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20639,
+    "word": "競争",
+    "reading": "きょうそう",
+    "meaning": "competition, contest",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20640,
+    "word": "会議",
+    "reading": "かいぎ",
+    "meaning": "business meeting; conference",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20641,
+    "word": "湖",
+    "reading": "みずうみ",
+    "meaning": "lake",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20642,
+    "word": "集まる",
+    "reading": "あつまる",
+    "meaning": "to gather (v.i.), to collect",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20643,
+    "word": "～にくい",
+    "reading": "～にくい",
+    "meaning": "difficult to do ~",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20644,
+    "word": "生活",
+    "reading": "せいかつする",
+    "meaning": "living, life; to live",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20645,
+    "word": "糸",
+    "reading": "いと",
+    "meaning": "thread",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20646,
+    "word": "関係",
+    "reading": "かんけい",
+    "meaning": "relation(ship), connection",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20647,
+    "word": "ピアノ",
+    "reading": "ピアノ",
+    "meaning": "piano",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20648,
+    "word": "～目",
+    "reading": "～め",
+    "meaning": "number ~ sequence, ~nd; ~th",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20649,
+    "word": "番組",
+    "reading": "ばんぐみ",
+    "meaning": "broadcast program",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20650,
+    "word": "急",
+    "reading": "きゅう",
+    "meaning": "urgent, sudden; steep",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20651,
+    "word": "棚",
+    "reading": "たな",
+    "meaning": "shelves, rack",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20652,
+    "word": "木綿",
+    "reading": "もめん",
+    "meaning": "cotton",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20653,
+    "word": "輸出",
+    "reading": "ゆしゅつする",
+    "meaning": "export",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20654,
+    "word": "タイプ",
+    "reading": "タイプ",
+    "meaning": "type, style",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20655,
+    "word": "すり",
+    "reading": "すり",
+    "meaning": "pickpocket",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20656,
+    "word": "嬉しい",
+    "reading": "うれしい",
+    "meaning": "to be happy; to be glad",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20657,
+    "word": "アルコール",
+    "reading": "アルコール",
+    "meaning": "alcohol",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20658,
+    "word": "ソフト",
+    "reading": "ソフト",
+    "meaning": "soft; soft hat; software",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20659,
+    "word": "神社",
+    "reading": "じんじゃ",
+    "meaning": "Shinto shrine",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20660,
+    "word": "大分",
+    "reading": "だいぶ",
+    "meaning": "fairly well, to a large extent, considerably, pretty much",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20661,
+    "word": "楽しみ",
+    "reading": "たのしみ",
+    "meaning": "pleasure, joy",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20662,
+    "word": "趣味",
+    "reading": "しゅみ",
+    "meaning": "hobby; pastime",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20663,
+    "word": "電報",
+    "reading": "でんぽう",
+    "meaning": "telegram",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20664,
+    "word": "家内",
+    "reading": "かない",
+    "meaning": "(one's own) wife",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20665,
+    "word": "指",
+    "reading": "ゆび",
+    "meaning": "finger",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20666,
+    "word": "これから",
+    "reading": "これから",
+    "meaning": "from now on, after this",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20667,
+    "word": "たまに",
+    "reading": "たまに",
+    "meaning": "occasionally",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 20668,
+    "word": "社会",
+    "reading": "しゃかい",
+    "meaning": "society",
+    "jlptLevel": "N4",
+    "exampleJp": null,
+    "exampleCn": null
+  }
+]

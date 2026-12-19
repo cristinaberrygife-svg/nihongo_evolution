@@ -7,6 +7,24 @@ import 'package:nihongo_evolution/features/vocab/srs_calculator.dart';
 import 'package:nihongo_evolution/features/vocab/vocab_model.dart';
 import 'package:sqflite/sqflite.dart';
 
+typedef VocabList = List<VocabItem>;
+
+/// 全局当前锁定的目标词书等级（默认 N5，可在 N5–N1 间切换）
+class TargetLevelNotifier extends Notifier<String> {
+  @override
+  String build() => 'N5';
+
+  void setLevel(String level) {
+    if (state != level) {
+      state = level;
+    }
+  }
+}
+
+final targetLevelProvider = NotifierProvider<TargetLevelNotifier, String>(
+  TargetLevelNotifier.new,
+);
+
 /// 单词仓库 Provider
 final vocabRepositoryProvider = Provider<VocabRepository>((ref) {
   final db = ref.watch(appDatabaseProvider);
@@ -37,25 +55,39 @@ class TodayStudyStats {
   final int reviewCount;
 }
 
-/// 单词数据仓库：统一从外置 JSON 加载 N5-N1 词库，并维护 SRS 进度
+/// 单词数据仓库：按目标等级按需加载 n5.json ~ n1.json，并维护 SRS 进度
 class VocabRepository {
   VocabRepository(this._db);
 
   final AppDatabase _db;
 
-  List<VocabItem>? _cachedVocab;
+  final Map<String, VocabList> _levelCache = {};
   final Map<int, VocabProgress> _webProgressMap = {};
   int _webNewCount = 0;
   int _webReviewCount = 0;
 
-  /// 从 assets/data/jlpt_vocab.json 加载并缓存词库
-  Future<List<VocabItem>> _loadAllVocab() async {
-    if (_cachedVocab != null) return _cachedVocab!;
+  String _normalizeLevel(String? jlptLevel) {
+    const validLevels = ['N5', 'N4', 'N3', 'N2', 'N1'];
+    if (jlptLevel != null) {
+      final upper = jlptLevel.toUpperCase();
+      if (validLevels.contains(upper)) {
+        return upper;
+      }
+    }
+    return 'N5';
+  }
 
-    final rawJson = await rootBundle.loadString('assets/data/jlpt_vocab.json');
+  /// 按等级按需加载对应 JSON 词书（n5.json ~ n1.json）并缓存
+  Future<VocabList> _loadVocabByLevel(String? jlptLevel) async {
+    final levelKey = _normalizeLevel(jlptLevel);
+    final cached = _levelCache[levelKey];
+    if (cached != null) return cached;
+
+    final fileName = levelKey.toLowerCase();
+    final rawJson = await rootBundle.loadString('assets/data/$fileName.json');
     final decoded = jsonDecode(rawJson) as List<dynamic>;
 
-    final List<VocabItem> items = [];
+    final VocabList items = [];
     for (final entry in decoded) {
       if (entry is Map) {
         items.add(
@@ -72,24 +104,27 @@ class VocabRepository {
       }
     }
 
-    _cachedVocab = items;
+    _levelCache[levelKey] = items;
     return items;
   }
 
-  /// 获取今日待学卡片（支持按 JLPT 等级筛选：全部 / N5 / N4 / N3 / N2 / N1）
+  /// 获取当前目标等级词书的总词数
+  Future<int> getTotalWordCount(String jlptLevel) async {
+    final items = await _loadVocabByLevel(jlptLevel);
+    return items.length;
+  }
+
+  /// 获取指定等级今日待学卡片（优先推送到期复习词，其次推送新词）
   Future<List<VocabStudyCard>> getTodayStudyCards({
     int limit = 20,
     String? jlptLevel,
   }) async {
     final nowMs = DateTime.now().millisecondsSinceEpoch;
-    final allItems = await _loadAllVocab();
-    final filteredItems = (jlptLevel == null || jlptLevel == '全部')
-        ? allItems
-        : allItems.where((item) => item.jlptLevel == jlptLevel).toList();
+    final items = await _loadVocabByLevel(jlptLevel);
 
     if (kIsWeb) {
       return _buildStudyQueue(
-        items: filteredItems,
+        items: items,
         progressMap: _webProgressMap,
         nowMs: nowMs,
         limit: limit,
@@ -105,7 +140,7 @@ class VocabRepository {
     };
 
     return _buildStudyQueue(
-      items: filteredItems,
+      items: items,
       progressMap: progressMap,
       nowMs: nowMs,
       limit: limit,
@@ -184,7 +219,7 @@ class VocabRepository {
   }
 
   List<VocabStudyCard> _buildStudyQueue({
-    required List<VocabItem> items,
+    required VocabList items,
     required Map<int, VocabProgress> progressMap,
     required int nowMs,
     required int limit,

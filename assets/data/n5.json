@@ -1,0 +1,6464 @@
+[
+  {
+    "id": 10001,
+    "word": "ああ",
+    "reading": "ああ",
+    "meaning": "Ah!, Oh!",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10002,
+    "word": "会う",
+    "reading": "あう",
+    "meaning": "to meet, to see",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10003,
+    "word": "青",
+    "reading": "あお",
+    "meaning": "blue",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10004,
+    "word": "青い",
+    "reading": "あおい",
+    "meaning": "blue",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10005,
+    "word": "赤",
+    "reading": "あか",
+    "meaning": "red",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10006,
+    "word": "赤い",
+    "reading": "あかい",
+    "meaning": "red",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10007,
+    "word": "明るい",
+    "reading": "あかるい",
+    "meaning": "bright (in reference to personality or weather); cheerful",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10008,
+    "word": "秋",
+    "reading": "あき",
+    "meaning": "fall (season)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10009,
+    "word": "開く",
+    "reading": "あく",
+    "meaning": "to open, to become open",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10010,
+    "word": "開ける",
+    "reading": "あける",
+    "meaning": "to open (v.t.)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10011,
+    "word": "上げる",
+    "reading": "あげる",
+    "meaning": "to raise, to lift",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10012,
+    "word": "朝",
+    "reading": "あさ",
+    "meaning": "morning",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10013,
+    "word": "朝御飯",
+    "reading": "あさごはん",
+    "meaning": "breakfast",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10014,
+    "word": "明後日",
+    "reading": "あさって",
+    "meaning": "day after tomorrow",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10015,
+    "word": "足; 脚",
+    "reading": "あし",
+    "meaning": "foot; leg",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10016,
+    "word": "明日",
+    "reading": "あした",
+    "meaning": "tomorrow",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10017,
+    "word": "あそこ",
+    "reading": "あそこ",
+    "meaning": "there, over there, that place",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10018,
+    "word": "遊ぶ",
+    "reading": "あそぶ",
+    "meaning": "to play; to spend time pleasantly; to hang out",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10019,
+    "word": "暖かい",
+    "reading": "あたたかい",
+    "meaning": "warm",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10020,
+    "word": "頭",
+    "reading": "あたま",
+    "meaning": "head",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10021,
+    "word": "新しい",
+    "reading": "あたらしい",
+    "meaning": "new",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10022,
+    "word": "あちら",
+    "reading": "あちら",
+    "meaning": "this way (polite)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10023,
+    "word": "暑い",
+    "reading": "あつい",
+    "meaning": "hot (in reference to weather), warm",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10024,
+    "word": "熱い",
+    "reading": "あつい",
+    "meaning": "hot (objects)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10025,
+    "word": "厚い",
+    "reading": "あつい",
+    "meaning": "kind, warm(hearted), thick, deep",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10026,
+    "word": "あっち",
+    "reading": "あっち",
+    "meaning": "over there",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10027,
+    "word": "後",
+    "reading": "あと",
+    "meaning": "afterwards (later); in the future; the rest; since then",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10028,
+    "word": "あなた",
+    "reading": "あなた",
+    "meaning": "you",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10029,
+    "word": "兄",
+    "reading": "あに",
+    "meaning": "(my) older brother (humble)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10030,
+    "word": "姉",
+    "reading": "あね",
+    "meaning": "(my) older sister (humble)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10031,
+    "word": "アパート",
+    "reading": "アパート",
+    "meaning": "apartment (abbr.)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10032,
+    "word": "あの",
+    "reading": "あの",
+    "meaning": "that over there; like that, that way; um...",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10033,
+    "word": "浴びる",
+    "reading": "あびる",
+    "meaning": "to bathe, to shower",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10034,
+    "word": "危ない",
+    "reading": "あぶない",
+    "meaning": "dangerous, critical",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10035,
+    "word": "甘い",
+    "reading": "あまい",
+    "meaning": "generous, sweet",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10036,
+    "word": "余り",
+    "reading": "あまり",
+    "meaning": "not very; surplus",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10037,
+    "word": "雨",
+    "reading": "あめ",
+    "meaning": "rain",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10038,
+    "word": "飴",
+    "reading": "あめ",
+    "meaning": "(hard) candy",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10039,
+    "word": "洗う",
+    "reading": "あらう",
+    "meaning": "to wash",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10040,
+    "word": "在る",
+    "reading": "ある",
+    "meaning": "to be, to have",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10041,
+    "word": "有る",
+    "reading": "ある",
+    "meaning": "to be, to have",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10042,
+    "word": "歩く",
+    "reading": "あるく",
+    "meaning": "to walk",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10043,
+    "word": "あれ",
+    "reading": "あれ",
+    "meaning": "that one (over there)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10044,
+    "word": "いい; よい",
+    "reading": "いい; よい",
+    "meaning": "good",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10045,
+    "word": "いいえ",
+    "reading": "いいえ",
+    "meaning": "no, not at all",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10046,
+    "word": "言う",
+    "reading": "いう",
+    "meaning": "to say",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10047,
+    "word": "家",
+    "reading": "いえ",
+    "meaning": "house, home",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10048,
+    "word": "いかが",
+    "reading": "いかが",
+    "meaning": "how, in what way",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10049,
+    "word": "行く",
+    "reading": "いく; ゆく",
+    "meaning": "to go",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10050,
+    "word": "いくつ",
+    "reading": "いくつ",
+    "meaning": "how many, how old",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10051,
+    "word": "いくら",
+    "reading": "いくら",
+    "meaning": "how much, how many",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10052,
+    "word": "池",
+    "reading": "いけ",
+    "meaning": "pond",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10053,
+    "word": "医者",
+    "reading": "いしゃ",
+    "meaning": "doctor; physician",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10054,
+    "word": "椅子",
+    "reading": "いす",
+    "meaning": "chair",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10055,
+    "word": "忙しい",
+    "reading": "いそがしい",
+    "meaning": "busy (people, days)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10056,
+    "word": "痛い",
+    "reading": "いたい",
+    "meaning": "hurt; painful; sore",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10057,
+    "word": "一",
+    "reading": "いち",
+    "meaning": "one",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10058,
+    "word": "一日",
+    "reading": "いちにち",
+    "meaning": "one day (duration)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10059,
+    "word": "一番",
+    "reading": "いちばん",
+    "meaning": "best (most), first, number one",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10060,
+    "word": "いつ",
+    "reading": "いつ",
+    "meaning": "when",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10061,
+    "word": "五日",
+    "reading": "いつか",
+    "meaning": "five days; fifth day of the month",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10062,
+    "word": "一緒",
+    "reading": "いっしょ",
+    "meaning": "together",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10063,
+    "word": "五つ",
+    "reading": "いつつ",
+    "meaning": "five things",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10064,
+    "word": "いつも",
+    "reading": "いつも",
+    "meaning": "always, usually, every time, never (with neg. verb)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10065,
+    "word": "犬",
+    "reading": "いぬ",
+    "meaning": "dog",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10066,
+    "word": "今",
+    "reading": "いま",
+    "meaning": "now",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10067,
+    "word": "意味",
+    "reading": "いみ",
+    "meaning": "meaning, significance",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10068,
+    "word": "妹",
+    "reading": "いもうと",
+    "meaning": "younger sister (humble)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10069,
+    "word": "嫌",
+    "reading": "いや",
+    "meaning": "disagreeable, detestable, unpleasant",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10070,
+    "word": "入口",
+    "reading": "いりぐち",
+    "meaning": "entrance",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10071,
+    "word": "居る",
+    "reading": "いる",
+    "meaning": "(humble) to be (animate), to exist",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10072,
+    "word": "要る",
+    "reading": "いる",
+    "meaning": "to need",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10073,
+    "word": "入れる",
+    "reading": "いれる",
+    "meaning": "to put in",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10074,
+    "word": "色",
+    "reading": "いろ",
+    "meaning": "color",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10075,
+    "word": "色々",
+    "reading": "いろいろ",
+    "meaning": "various",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10076,
+    "word": "上",
+    "reading": "うえ",
+    "meaning": "above (up, top, etc.), over, on top of",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10077,
+    "word": "後ろ",
+    "reading": "うしろ",
+    "meaning": "back, behind, rear",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10078,
+    "word": "薄い",
+    "reading": "うすい",
+    "meaning": "thin, weak",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10079,
+    "word": "歌",
+    "reading": "うた",
+    "meaning": "a song",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10080,
+    "word": "歌う",
+    "reading": "うたう",
+    "meaning": "to sing",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10081,
+    "word": "うち",
+    "reading": "うち",
+    "meaning": "home; house; my place",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10082,
+    "word": "生まれる",
+    "reading": "うまれる",
+    "meaning": "to be born",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10083,
+    "word": "海",
+    "reading": "うみ",
+    "meaning": "sea, beach",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10084,
+    "word": "売る",
+    "reading": "うる",
+    "meaning": "to sell (v.t.)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10085,
+    "word": "うるさい",
+    "reading": "うるさい",
+    "meaning": "noisy; annoying",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10086,
+    "word": "上着",
+    "reading": "うわぎ",
+    "meaning": "coat, jacket",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10087,
+    "word": "絵",
+    "reading": "え",
+    "meaning": "a painting; a picture; a drawing",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10088,
+    "word": "映画",
+    "reading": "えいが",
+    "meaning": "movie, film",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10089,
+    "word": "映画館",
+    "reading": "えいがかん",
+    "meaning": "movie theater, cinema",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10090,
+    "word": "英語",
+    "reading": "えいご",
+    "meaning": "English (language)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10091,
+    "word": "ええ",
+    "reading": "ええ",
+    "meaning": "yes",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10092,
+    "word": "駅",
+    "reading": "えき",
+    "meaning": "station",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10093,
+    "word": "エレベーター",
+    "reading": "エレベーター",
+    "meaning": "elevator",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10094,
+    "word": "～円",
+    "reading": "～えん",
+    "meaning": "Yen",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10095,
+    "word": "鉛筆",
+    "reading": "えんぴつ",
+    "meaning": "pencil",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10096,
+    "word": "お～",
+    "reading": "お～",
+    "meaning": "honorable ~ (honorific)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10097,
+    "word": "美味しい",
+    "reading": "おいしい",
+    "meaning": "delicious, tasty",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10098,
+    "word": "多い",
+    "reading": "おおい",
+    "meaning": "many; there are a lot",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10099,
+    "word": "大きい",
+    "reading": "おおきい",
+    "meaning": "big, large",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10100,
+    "word": "大きな",
+    "reading": "おおきな",
+    "meaning": "big",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10101,
+    "word": "大勢",
+    "reading": "おおぜい",
+    "meaning": "great number of people",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10102,
+    "word": "お母さん",
+    "reading": "おかあさん",
+    "meaning": "mother (formal)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10103,
+    "word": "お菓子",
+    "reading": "おかし",
+    "meaning": "confections, sweets, snack",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10104,
+    "word": "お金",
+    "reading": "おかね",
+    "meaning": "money",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10105,
+    "word": "起きる",
+    "reading": "おきる",
+    "meaning": "to get up (e.g., from sleeping); to happen",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10106,
+    "word": "置く",
+    "reading": "おく",
+    "meaning": "to put; to lay; to place",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10107,
+    "word": "奥さん",
+    "reading": "おくさん",
+    "meaning": "(someone else's) wife (hon.)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10108,
+    "word": "お酒",
+    "reading": "おさけ",
+    "meaning": "sake; alcohol",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10109,
+    "word": "お皿",
+    "reading": "おさら",
+    "meaning": "plate, dish",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10110,
+    "word": "伯父; 叔父さん",
+    "reading": "おじさん",
+    "meaning": "uncle, middle-aged man",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10111,
+    "word": "おじいさん",
+    "reading": "おじいさん",
+    "meaning": "grandfather, male senior citizen",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10112,
+    "word": "教える",
+    "reading": "おしえる",
+    "meaning": "to teach, to inform, to instruct",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10113,
+    "word": "押す",
+    "reading": "おす",
+    "meaning": "to push, to press, to stamp (e.g., a passport)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10114,
+    "word": "遅い",
+    "reading": "おそい",
+    "meaning": "slow; (to be) late",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10115,
+    "word": "お茶",
+    "reading": "おちゃ",
+    "meaning": "(green) tea",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10116,
+    "word": "お手洗い",
+    "reading": "おてあらい",
+    "meaning": "toilet, restroom, bathroom (lit., a place to wash one's hands)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10117,
+    "word": "お父さん",
+    "reading": "おとうさん",
+    "meaning": "father (formal)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10118,
+    "word": "弟",
+    "reading": "おとうと",
+    "meaning": "younger brother",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10119,
+    "word": "男",
+    "reading": "おとこ",
+    "meaning": "man, male",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10120,
+    "word": "男の子",
+    "reading": "おとこのこ",
+    "meaning": "boy",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10121,
+    "word": "一昨日",
+    "reading": "おととい",
+    "meaning": "the day before yesterday",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10122,
+    "word": "おととし",
+    "reading": "おととし",
+    "meaning": "year before last",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10123,
+    "word": "大人",
+    "reading": "おとな",
+    "meaning": "adult",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10124,
+    "word": "お腹",
+    "reading": "おなか",
+    "meaning": "stomach",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10125,
+    "word": "同じ",
+    "reading": "おなじ",
+    "meaning": "same, identical",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10126,
+    "word": "お兄さん",
+    "reading": "おにいさん",
+    "meaning": "(someone else's) older brother (formal)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10127,
+    "word": "お姉さん",
+    "reading": "おねえさん",
+    "meaning": "older sister (formal)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10128,
+    "word": "伯母さん; 叔母さん",
+    "reading": "おばさん",
+    "meaning": "aunt",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10129,
+    "word": "おばあさん",
+    "reading": "おばあさん",
+    "meaning": "grandmother, female senior-citizen",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10130,
+    "word": "お風呂",
+    "reading": "おふろ",
+    "meaning": "a bath",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10131,
+    "word": "お弁当",
+    "reading": "おべんとう",
+    "meaning": "a boxed lunch",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10132,
+    "word": "覚える",
+    "reading": "おぼえる",
+    "meaning": "to learn, to commit to memory, to remember, to memorize",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10133,
+    "word": "おまわりさん",
+    "reading": "おまわりさん",
+    "meaning": "policeman (friendly term)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10134,
+    "word": "重い",
+    "reading": "おもい",
+    "meaning": "heavy; serious",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10135,
+    "word": "面白い",
+    "reading": "おもしろい",
+    "meaning": "interesting, amusing",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10136,
+    "word": "泳ぐ",
+    "reading": "およぐ",
+    "meaning": "to swim",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10137,
+    "word": "降りる",
+    "reading": "おりる",
+    "meaning": "to get off",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10138,
+    "word": "終る",
+    "reading": "おわる",
+    "meaning": "to finish, to close",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10139,
+    "word": "音楽",
+    "reading": "おんがく",
+    "meaning": "Music",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10140,
+    "word": "女",
+    "reading": "おんな",
+    "meaning": "woman, female",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10141,
+    "word": "女の子",
+    "reading": "おんなのこ",
+    "meaning": "girl",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10142,
+    "word": "～回",
+    "reading": "～かい",
+    "meaning": "counter for occurrences (~ times)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10143,
+    "word": "～階",
+    "reading": "～かい",
+    "meaning": "counter for stories (floors) of a building",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10144,
+    "word": "外国",
+    "reading": "がいこく",
+    "meaning": "foreign country; abroad",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10145,
+    "word": "外国人",
+    "reading": "がいこくじん",
+    "meaning": "foreigner",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10146,
+    "word": "会社",
+    "reading": "かいしゃ",
+    "meaning": "company, corporation",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10147,
+    "word": "階段",
+    "reading": "かいだん",
+    "meaning": "stairs",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10148,
+    "word": "買い物",
+    "reading": "かいもの",
+    "meaning": "shopping",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10149,
+    "word": "買う",
+    "reading": "かう",
+    "meaning": "to buy",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10150,
+    "word": "返す",
+    "reading": "かえす",
+    "meaning": "to return something",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10151,
+    "word": "帰る",
+    "reading": "かえる",
+    "meaning": "to go back, to go home, to return",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10152,
+    "word": "顔",
+    "reading": "かお",
+    "meaning": "face (body part)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10153,
+    "word": "かかる",
+    "reading": "かかる",
+    "meaning": "it takes (amount of time, money) (v.i.)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10154,
+    "word": "鍵",
+    "reading": "かぎ",
+    "meaning": "a lock; a key",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10155,
+    "word": "書く",
+    "reading": "かく",
+    "meaning": "to write",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10156,
+    "word": "学生",
+    "reading": "がくせい",
+    "meaning": "student",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10157,
+    "word": "～か月",
+    "reading": "～かげつ",
+    "meaning": "(number of) months",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10158,
+    "word": "掛ける",
+    "reading": "かける",
+    "meaning": "to put on (e.g., glasses); to hang (e.g., on a wall)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10159,
+    "word": "かける",
+    "reading": "かける",
+    "meaning": "to dial/call (e.g., phone); to sit down",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10160,
+    "word": "傘",
+    "reading": "かさ",
+    "meaning": "umbrella, parasol",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10161,
+    "word": "貸す",
+    "reading": "かす",
+    "meaning": "to lend",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10162,
+    "word": "風",
+    "reading": "かぜ",
+    "meaning": "wind, breeze",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10163,
+    "word": "風邪",
+    "reading": "かぜ",
+    "meaning": "cold, flu",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10164,
+    "word": "方",
+    "reading": "かた",
+    "meaning": "-- honorific form for 人 (ひと) --; way of doing",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10165,
+    "word": "家族",
+    "reading": "かぞく",
+    "meaning": "family, members of a family",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10166,
+    "word": "片仮名",
+    "reading": "かたかな",
+    "meaning": "katakana",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10167,
+    "word": "～月",
+    "reading": "～がつ",
+    "meaning": "month of year",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10168,
+    "word": "学校",
+    "reading": "がっこう",
+    "meaning": "a school",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10169,
+    "word": "カップ",
+    "reading": "カップ",
+    "meaning": "cup",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10170,
+    "word": "家庭",
+    "reading": "かてい",
+    "meaning": "home; family",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10171,
+    "word": "角",
+    "reading": "かど",
+    "meaning": "corner (e.g., desk, pavement)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10172,
+    "word": "かばん",
+    "reading": "かばん",
+    "meaning": "bag, basket",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10173,
+    "word": "花瓶",
+    "reading": "かびん",
+    "meaning": "(flower) vase",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10174,
+    "word": "かぶる",
+    "reading": "かぶる",
+    "meaning": "to wear, to put on (e.g., a hat on the head)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10175,
+    "word": "紙",
+    "reading": "かみ",
+    "meaning": "paper",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10176,
+    "word": "カメラ",
+    "reading": "カメラ",
+    "meaning": "camera",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10177,
+    "word": "火曜日",
+    "reading": "かようび",
+    "meaning": "Tuesday",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10178,
+    "word": "辛い",
+    "reading": "からい",
+    "meaning": "hot and spicy; salty",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10179,
+    "word": "体",
+    "reading": "からだ",
+    "meaning": "body; health",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10180,
+    "word": "借りる",
+    "reading": "かりる",
+    "meaning": "to borrow, to owe",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10181,
+    "word": "～がる",
+    "reading": "～がる",
+    "meaning": "feel",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10182,
+    "word": "軽い",
+    "reading": "かるい",
+    "meaning": "light, non-serious, minor",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10183,
+    "word": "カレー",
+    "reading": "カレー",
+    "meaning": "curry (abbr. for curry and rice)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10184,
+    "word": "カレンダー",
+    "reading": "カレンダー",
+    "meaning": "calendar",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10185,
+    "word": "川; 河",
+    "reading": "かわ",
+    "meaning": "river",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10186,
+    "word": "～側",
+    "reading": "～がわ",
+    "meaning": "~ side",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10187,
+    "word": "可愛い",
+    "reading": "かわいい",
+    "meaning": "cute, adorable",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10188,
+    "word": "漢字",
+    "reading": "かんじ",
+    "meaning": "kanji; Chinese character",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10189,
+    "word": "木",
+    "reading": "き",
+    "meaning": "tree, wood, timber",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10190,
+    "word": "黄色",
+    "reading": "きいろ",
+    "meaning": "yellow",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10191,
+    "word": "黄色い",
+    "reading": "きいろい",
+    "meaning": "yellow",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10192,
+    "word": "消える",
+    "reading": "きえる",
+    "meaning": "to vanish, to disappear",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10193,
+    "word": "聞く",
+    "reading": "きく",
+    "meaning": "to hear, to listen, to ask",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10194,
+    "word": "北",
+    "reading": "きた",
+    "meaning": "north",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10195,
+    "word": "ギター",
+    "reading": "ギター",
+    "meaning": "guitar",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10196,
+    "word": "汚い",
+    "reading": "きたない",
+    "meaning": "dirty, unclean, filthy",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10197,
+    "word": "喫茶店",
+    "reading": "きっさてん",
+    "meaning": "café",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10198,
+    "word": "切手",
+    "reading": "きって",
+    "meaning": "postal (postage) stamps",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10199,
+    "word": "切符",
+    "reading": "きっぷ",
+    "meaning": "a ticket",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10200,
+    "word": "昨日",
+    "reading": "きのう",
+    "meaning": "yesterday",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10201,
+    "word": "九",
+    "reading": "きゅう",
+    "meaning": "nine",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10202,
+    "word": "牛肉",
+    "reading": "ぎゅうにく",
+    "meaning": "beef",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10203,
+    "word": "牛乳",
+    "reading": "ぎゅうにゅう",
+    "meaning": "milk",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10204,
+    "word": "今日",
+    "reading": "きょう",
+    "meaning": "today, this day",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10205,
+    "word": "教室",
+    "reading": "きょうしつ",
+    "meaning": "classroom",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10206,
+    "word": "兄弟",
+    "reading": "きょうだい",
+    "meaning": "siblings (humble), brothers and sisters",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10207,
+    "word": "去年",
+    "reading": "きょねん",
+    "meaning": "last year",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10208,
+    "word": "嫌い",
+    "reading": "きらい",
+    "meaning": "dislike",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10209,
+    "word": "切る",
+    "reading": "きる",
+    "meaning": "to cut; to hang up (a phone)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10210,
+    "word": "着る",
+    "reading": "きる",
+    "meaning": "to put on (clothes above your waist); to wear",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10211,
+    "word": "綺麗",
+    "reading": "きれい",
+    "meaning": "pretty, clean, tidy",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10212,
+    "word": "キロ; キログラム",
+    "reading": "キロ; キログラム",
+    "meaning": "(abbr.) kilo (kilogram)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10213,
+    "word": "キロ; キロメートル",
+    "reading": "キロ; キロメートル",
+    "meaning": "(abbr.) kilo (kilometer)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10214,
+    "word": "銀行",
+    "reading": "ぎんこう",
+    "meaning": "bank",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10215,
+    "word": "金曜日",
+    "reading": "きんようび",
+    "meaning": "Friday",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10216,
+    "word": "九",
+    "reading": "く",
+    "meaning": "nine",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10217,
+    "word": "薬",
+    "reading": "くすり",
+    "meaning": "medicine",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10218,
+    "word": "下さい",
+    "reading": "ください",
+    "meaning": "(with te-form verb) please do for me",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10219,
+    "word": "果物",
+    "reading": "くだもの",
+    "meaning": "fruit",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10220,
+    "word": "口",
+    "reading": "くち",
+    "meaning": "job opening; mouth",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10221,
+    "word": "靴",
+    "reading": "くつ",
+    "meaning": "shoes, footwear",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10222,
+    "word": "靴下",
+    "reading": "くつした",
+    "meaning": "socks",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10223,
+    "word": "国",
+    "reading": "くに",
+    "meaning": "country; place of origin",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10224,
+    "word": "曇り",
+    "reading": "くもり",
+    "meaning": "cloudiness, cloudy weather",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10225,
+    "word": "曇る",
+    "reading": "くもる",
+    "meaning": "to become cloudy, to become dim",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10226,
+    "word": "暗い",
+    "reading": "くらい",
+    "meaning": "dark, gloomy",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10227,
+    "word": "～くらい; ぐらい",
+    "reading": "～くらい; ぐらい",
+    "meaning": "approximate (quantity)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10228,
+    "word": "クラス",
+    "reading": "クラス",
+    "meaning": "a class",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10229,
+    "word": "グラム",
+    "reading": "グラム",
+    "meaning": "gram",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10230,
+    "word": "来る",
+    "reading": "くる",
+    "meaning": "to come",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10231,
+    "word": "車",
+    "reading": "くるま",
+    "meaning": "car, vehicle",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10232,
+    "word": "黒",
+    "reading": "くろ",
+    "meaning": "black",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10233,
+    "word": "黒い",
+    "reading": "くろい",
+    "meaning": "black; dark",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10234,
+    "word": "警官",
+    "reading": "けいかん",
+    "meaning": "police officer",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10235,
+    "word": "今朝",
+    "reading": "けさ",
+    "meaning": "this morning",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10236,
+    "word": "消す",
+    "reading": "けす",
+    "meaning": "to erase, to delete, to turn off power",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10237,
+    "word": "結構",
+    "reading": "けっこう",
+    "meaning": "splendid; enough, tolerably",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10238,
+    "word": "結婚",
+    "reading": "けっこん (する)",
+    "meaning": "marriage (get married)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10239,
+    "word": "月曜日",
+    "reading": "げつようび",
+    "meaning": "Monday",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10240,
+    "word": "玄関",
+    "reading": "げんかん",
+    "meaning": "entrance (to a house or a building)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10241,
+    "word": "元気",
+    "reading": "げんき",
+    "meaning": "health(y), energetic",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10242,
+    "word": "～個",
+    "reading": "～こ",
+    "meaning": "counter for small items (e.g., fruits, cups)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10243,
+    "word": "五",
+    "reading": "ご",
+    "meaning": "five",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10244,
+    "word": "～語",
+    "reading": "～ご",
+    "meaning": "word, language",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10245,
+    "word": "公園",
+    "reading": "こうえん",
+    "meaning": "a park",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10246,
+    "word": "交差点",
+    "reading": "こうさてん",
+    "meaning": "intersection",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10247,
+    "word": "紅茶",
+    "reading": "こうちゃ",
+    "meaning": "black tea",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10248,
+    "word": "交番",
+    "reading": "こうばん",
+    "meaning": "police box",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10249,
+    "word": "声",
+    "reading": "こえ",
+    "meaning": "voice",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10250,
+    "word": "コート",
+    "reading": "コート",
+    "meaning": "coat; court (e.g., tennis)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10251,
+    "word": "コーヒー",
+    "reading": "コーヒー",
+    "meaning": "coffee",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10252,
+    "word": "ここ",
+    "reading": "ここ",
+    "meaning": "here, this place",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10253,
+    "word": "午後",
+    "reading": "ごご",
+    "meaning": "afternoon, P.M.",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10254,
+    "word": "九日",
+    "reading": "ここのか",
+    "meaning": "nine days; ninth day of the month",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10255,
+    "word": "九つ",
+    "reading": "ここのつ",
+    "meaning": "nine things",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10256,
+    "word": "午前",
+    "reading": "ごぜん",
+    "meaning": "morning, A.M.",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10257,
+    "word": "答える",
+    "reading": "こたえる",
+    "meaning": "to answer, to reply",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10258,
+    "word": "こちら",
+    "reading": "こちら",
+    "meaning": "this person (polite); this way (polite)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10259,
+    "word": "こっち",
+    "reading": "こっち",
+    "meaning": "this person; this direction; this side",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10260,
+    "word": "コップ",
+    "reading": "コップ",
+    "meaning": "a tumbler; a glass",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10261,
+    "word": "今年",
+    "reading": "ことし",
+    "meaning": "this year",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10262,
+    "word": "言葉",
+    "reading": "ことば",
+    "meaning": "language; word(s); expression(s)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10263,
+    "word": "子供",
+    "reading": "こども",
+    "meaning": "child(ren)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10264,
+    "word": "この",
+    "reading": "この",
+    "meaning": "this",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10265,
+    "word": "御飯",
+    "reading": "ごはん",
+    "meaning": "rice (cooked); meal",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10266,
+    "word": "コピーする",
+    "reading": "コピーする",
+    "meaning": "to copy",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10267,
+    "word": "困る",
+    "reading": "こまる",
+    "meaning": "to be bothered, to have difficulty",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10268,
+    "word": "これ",
+    "reading": "これ",
+    "meaning": "this one",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10269,
+    "word": "～ころ; ～ごろ",
+    "reading": "～ころ; ～ごろ",
+    "meaning": "about, toward, approximately (time)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10270,
+    "word": "今月",
+    "reading": "こんげつ",
+    "meaning": "this month",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10271,
+    "word": "今週",
+    "reading": "こんしゅう",
+    "meaning": "this week",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10272,
+    "word": "こんな",
+    "reading": "こんな",
+    "meaning": "such, like this",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10273,
+    "word": "今晩",
+    "reading": "こんばん",
+    "meaning": "tonight, this evening",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10274,
+    "word": "さあ",
+    "reading": "さあ",
+    "meaning": "come now, well",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10275,
+    "word": "～歳",
+    "reading": "～さい",
+    "meaning": "~ years old",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10276,
+    "word": "財布",
+    "reading": "さいふ",
+    "meaning": "wallet",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10277,
+    "word": "魚",
+    "reading": "さかな",
+    "meaning": "fish",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10278,
+    "word": "先",
+    "reading": "さき",
+    "meaning": "future; recent, previous",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10279,
+    "word": "咲く",
+    "reading": "さく",
+    "meaning": "to bloom",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10280,
+    "word": "作文",
+    "reading": "さくぶん",
+    "meaning": "essay; composition",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10281,
+    "word": "差す",
+    "reading": "さす",
+    "meaning": "to raise (stretch out) hands, to raise (e.g., umbrella)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10282,
+    "word": "～冊",
+    "reading": "～さつ",
+    "meaning": "counter for books",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10283,
+    "word": "雑誌",
+    "reading": "ざっし",
+    "meaning": "magazine, journal",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10284,
+    "word": "砂糖",
+    "reading": "さとう",
+    "meaning": "sugar",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10285,
+    "word": "寒い",
+    "reading": "さむい",
+    "meaning": "cold (in reference to weather)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10286,
+    "word": "さ来年",
+    "reading": "さらいねん",
+    "meaning": "year after next",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10287,
+    "word": "～さん",
+    "reading": "～さん",
+    "meaning": "Mr. ~, Ms. ~",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10288,
+    "word": "三",
+    "reading": "さん",
+    "meaning": "three",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10289,
+    "word": "散歩",
+    "reading": "さんぽ (する)",
+    "meaning": "walk, stroll",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10290,
+    "word": "四",
+    "reading": "し",
+    "meaning": "four",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10291,
+    "word": "～時",
+    "reading": "～じ",
+    "meaning": "~ o'clock (time)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10292,
+    "word": "塩",
+    "reading": "しお",
+    "meaning": "salt",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10293,
+    "word": "しかし",
+    "reading": "しかし",
+    "meaning": "however; but",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10294,
+    "word": "時間",
+    "reading": "じかん",
+    "meaning": "time",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10295,
+    "word": "～時間",
+    "reading": "～じかん",
+    "meaning": "~ hours",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10296,
+    "word": "仕事",
+    "reading": "しごと",
+    "meaning": "work, job, occupation, employment",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10297,
+    "word": "辞書",
+    "reading": "じしょ",
+    "meaning": "dictionary",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10298,
+    "word": "静か",
+    "reading": "しずか",
+    "meaning": "quiet, calm",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10299,
+    "word": "下",
+    "reading": "した",
+    "meaning": "under, below, beneath",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10300,
+    "word": "七",
+    "reading": "しち",
+    "meaning": "seven",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10301,
+    "word": "質問",
+    "reading": "しつもん",
+    "meaning": "question, inquiry",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10302,
+    "word": "自転車",
+    "reading": "じてんしゃ",
+    "meaning": "bicycle",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10303,
+    "word": "自動車",
+    "reading": "じどうしゃ",
+    "meaning": "automobile",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10304,
+    "word": "死ぬ",
+    "reading": "しぬ",
+    "meaning": "to die",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10305,
+    "word": "字引",
+    "reading": "じびき",
+    "meaning": "dictionary",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10306,
+    "word": "自分",
+    "reading": "じぶん",
+    "meaning": "myself, oneself",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10307,
+    "word": "閉まる",
+    "reading": "しまる",
+    "meaning": "to close, to be closed",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10308,
+    "word": "閉める",
+    "reading": "しめる",
+    "meaning": "to close, to shut",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10309,
+    "word": "締める",
+    "reading": "しめる",
+    "meaning": "to tie, to fasten, to tighten",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10310,
+    "word": "じゃ; じゃあ",
+    "reading": "じゃ; じゃあ",
+    "meaning": "well, well then",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10311,
+    "word": "写真",
+    "reading": "しゃしん",
+    "meaning": "a picture; a photograph",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10312,
+    "word": "シャツ",
+    "reading": "シャツ",
+    "meaning": "shirt",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10313,
+    "word": "シャワー",
+    "reading": "シャワー",
+    "meaning": "shower",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10314,
+    "word": "十",
+    "reading": "じゅう",
+    "meaning": "ten",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10315,
+    "word": "～中",
+    "reading": "～じゅう",
+    "meaning": "during, while",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10316,
+    "word": "～週間",
+    "reading": "～しゅうかん",
+    "meaning": "~ weeks",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10317,
+    "word": "授業",
+    "reading": "じゅぎょう",
+    "meaning": "a class (of school)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10318,
+    "word": "宿題",
+    "reading": "しゅくだい",
+    "meaning": "homework",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10319,
+    "word": "上手",
+    "reading": "じょうず",
+    "meaning": "be good at, skillful",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10320,
+    "word": "丈夫",
+    "reading": "じょうぶ",
+    "meaning": "strong, solid, durable",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10321,
+    "word": "醤油",
+    "reading": "しょうゆ",
+    "meaning": "soy sauce",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10322,
+    "word": "食堂",
+    "reading": "しょくどう",
+    "meaning": "cafeteria, dining hall",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10323,
+    "word": "知る",
+    "reading": "しる",
+    "meaning": "to know, to understand",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10324,
+    "word": "白",
+    "reading": "しろ",
+    "meaning": "white",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10325,
+    "word": "白い",
+    "reading": "しろい",
+    "meaning": "white",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10326,
+    "word": "～人",
+    "reading": "～じん",
+    "meaning": "counter for people",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10327,
+    "word": "新聞",
+    "reading": "しんぶん",
+    "meaning": "newspaper",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10328,
+    "word": "水曜日",
+    "reading": "すいようび",
+    "meaning": "Wednesday",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10329,
+    "word": "吸う",
+    "reading": "すう",
+    "meaning": "to breathe in, to suck",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10330,
+    "word": "スカート",
+    "reading": "スカート",
+    "meaning": "skirt",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10331,
+    "word": "好き",
+    "reading": "すき",
+    "meaning": "liking, fondness, love",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10332,
+    "word": "～すぎ",
+    "reading": "～すぎ",
+    "meaning": "past; to exceed, ~ too much",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10333,
+    "word": "少ない",
+    "reading": "すくない",
+    "meaning": "a little; a few",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10334,
+    "word": "すぐに",
+    "reading": "すぐに",
+    "meaning": "immediately, soon",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10335,
+    "word": "少し",
+    "reading": "すこし",
+    "meaning": "little, few",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10336,
+    "word": "涼しい",
+    "reading": "すずしい",
+    "meaning": "cool, refreshing (in reference to weather)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10337,
+    "word": "～ずつ",
+    "reading": "～ずつ",
+    "meaning": "at a time",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10338,
+    "word": "ストーブ",
+    "reading": "ストーブ",
+    "meaning": "heater (lit: stove)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10339,
+    "word": "スプーン",
+    "reading": "スプーン",
+    "meaning": "spoon",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10340,
+    "word": "スポーツ",
+    "reading": "スポーツ",
+    "meaning": "sport(s)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10341,
+    "word": "ズボン",
+    "reading": "ズボン",
+    "meaning": "trousers",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10342,
+    "word": "住む",
+    "reading": "すむ",
+    "meaning": "to reside, to live in",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10343,
+    "word": "する",
+    "reading": "する",
+    "meaning": "to do, to try; to wear small items (e.g., necktie, watch, etc.)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10344,
+    "word": "座る",
+    "reading": "すわる",
+    "meaning": "to sit",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10345,
+    "word": "背",
+    "reading": "せい",
+    "meaning": "(one's) height, stature",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10346,
+    "word": "生徒",
+    "reading": "せいと",
+    "meaning": "student; pupil",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10347,
+    "word": "セーター",
+    "reading": "セーター",
+    "meaning": "sweater",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10348,
+    "word": "石鹸",
+    "reading": "せっけん",
+    "meaning": "soap",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10349,
+    "word": "背広",
+    "reading": "せびろ",
+    "meaning": "men's suit",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10350,
+    "word": "狭い",
+    "reading": "せまい",
+    "meaning": "narrow; not spacious",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10351,
+    "word": "ゼロ",
+    "reading": "ゼロ",
+    "meaning": "zero",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10352,
+    "word": "千",
+    "reading": "せん",
+    "meaning": "thousand",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10353,
+    "word": "先月",
+    "reading": "せんげつ",
+    "meaning": "last month",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10354,
+    "word": "先週",
+    "reading": "せんしゅう",
+    "meaning": "last week",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10355,
+    "word": "先生",
+    "reading": "せんせい",
+    "meaning": "teacher, professor; master; doctor",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10356,
+    "word": "洗濯",
+    "reading": "せんたく",
+    "meaning": "washing, laundry",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10357,
+    "word": "全部",
+    "reading": "ぜんぶ",
+    "meaning": "all, entire, whole",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10358,
+    "word": "そう; そうです",
+    "reading": "そう; そうです",
+    "meaning": "yes; appears, to be the case",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10359,
+    "word": "掃除",
+    "reading": "そうじ (する)",
+    "meaning": "cleaning, sweeping",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10360,
+    "word": "そうして; そして",
+    "reading": "そうして; そして",
+    "meaning": "and, like that",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10361,
+    "word": "そこ",
+    "reading": "そこ",
+    "meaning": "that place, there; bottom, sole",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10362,
+    "word": "そちら",
+    "reading": "そちら",
+    "meaning": "over there",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10363,
+    "word": "そっち",
+    "reading": "そっち",
+    "meaning": "over there",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10364,
+    "word": "外",
+    "reading": "そと",
+    "meaning": "outside, exterior",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10365,
+    "word": "その",
+    "reading": "その",
+    "meaning": "that",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10366,
+    "word": "そば",
+    "reading": "そば",
+    "meaning": "near, close, beside; Japanese traditional buckwheat noodle",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10367,
+    "word": "空",
+    "reading": "そら",
+    "meaning": "sky",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10368,
+    "word": "それ",
+    "reading": "それ",
+    "meaning": "that one",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10369,
+    "word": "それから",
+    "reading": "それから",
+    "meaning": "and then, after that",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10370,
+    "word": "それでは",
+    "reading": "それでは",
+    "meaning": "in that situation, well then...",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10371,
+    "word": "～台",
+    "reading": "～だい",
+    "meaning": "counter for vehicles; machines",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10372,
+    "word": "大学",
+    "reading": "だいがく",
+    "meaning": "college; university",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10373,
+    "word": "大使館",
+    "reading": "たいしかん",
+    "meaning": "embassy",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10374,
+    "word": "大丈夫",
+    "reading": "だいじょうぶ",
+    "meaning": "It's ok (all right); No need to worry; Everything is under control",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10375,
+    "word": "大好き",
+    "reading": "だいすき",
+    "meaning": "very like-able, like very much",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10376,
+    "word": "大切",
+    "reading": "たいせつ",
+    "meaning": "important",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10377,
+    "word": "台所",
+    "reading": "だいどころ",
+    "meaning": "kitchen",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10378,
+    "word": "大変",
+    "reading": "たいへん",
+    "meaning": "very; difficult, hard",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10379,
+    "word": "高い",
+    "reading": "たかい",
+    "meaning": "tall, high; expensive",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10380,
+    "word": "～だけ",
+    "reading": "～だけ",
+    "meaning": "only ~, just ~, as ~",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10381,
+    "word": "沢山",
+    "reading": "たくさん",
+    "meaning": "many, much",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10382,
+    "word": "タクシー",
+    "reading": "タクシー",
+    "meaning": "taxi",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10383,
+    "word": "出す",
+    "reading": "だす",
+    "meaning": "to take (something) out; to hand in (something)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10384,
+    "word": "～たち",
+    "reading": "～たち",
+    "meaning": "plural suffix",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10385,
+    "word": "立つ",
+    "reading": "たつ",
+    "meaning": "to stand up",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10386,
+    "word": "たて",
+    "reading": "たて",
+    "meaning": "length, height",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10387,
+    "word": "建物",
+    "reading": "たてもの",
+    "meaning": "building",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10388,
+    "word": "楽しい",
+    "reading": "たのしい",
+    "meaning": "enjoyable, fun",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10389,
+    "word": "頼む",
+    "reading": "たのむ",
+    "meaning": "to request, to ask (a favor)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10390,
+    "word": "たばこ",
+    "reading": "たばこ",
+    "meaning": "tobacco, cigarettes",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10391,
+    "word": "多分",
+    "reading": "たぶん",
+    "meaning": "perhaps, probably, maybe",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10392,
+    "word": "食べ物",
+    "reading": "たべもの",
+    "meaning": "food",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10393,
+    "word": "食べる",
+    "reading": "たべる",
+    "meaning": "to eat",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10394,
+    "word": "卵",
+    "reading": "たまご",
+    "meaning": "egg",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10395,
+    "word": "誰",
+    "reading": "だれ",
+    "meaning": "who",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10396,
+    "word": "誰か",
+    "reading": "だれか",
+    "meaning": "someone",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10397,
+    "word": "誕生日",
+    "reading": "たんじょうび",
+    "meaning": "birthday",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10398,
+    "word": "段々",
+    "reading": "だんだん",
+    "meaning": "gradually, by degrees",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10399,
+    "word": "小さい",
+    "reading": "ちいさい",
+    "meaning": "small, little",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10400,
+    "word": "小さな",
+    "reading": "ちいさな",
+    "meaning": "small, little",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10401,
+    "word": "近い",
+    "reading": "ちかい",
+    "meaning": "near, close by, short",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10402,
+    "word": "違う",
+    "reading": "ちがう",
+    "meaning": "to be different; to differ; wrong",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10403,
+    "word": "近く",
+    "reading": "ちかく",
+    "meaning": "nearby; in the neighborhood",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10404,
+    "word": "地下鉄",
+    "reading": "ちかてつ",
+    "meaning": "underground train, subway",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10405,
+    "word": "地図",
+    "reading": "ちず",
+    "meaning": "a map",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10406,
+    "word": "父",
+    "reading": "ちち",
+    "meaning": "(my) father",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10407,
+    "word": "茶色",
+    "reading": "ちゃいろ",
+    "meaning": "brown",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10408,
+    "word": "茶碗",
+    "reading": "ちゃわん",
+    "meaning": "rice bowl",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10409,
+    "word": "～中",
+    "reading": "～ちゅう",
+    "meaning": "during, while ~ing",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10410,
+    "word": "丁度",
+    "reading": "ちょうど",
+    "meaning": "just, right, exactly",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10411,
+    "word": "ちょっと",
+    "reading": "ちょっと",
+    "meaning": "a little, somewhat; just a little, somewhat",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10412,
+    "word": "一日",
+    "reading": "ついたち",
+    "meaning": "one day; first day of the month",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10413,
+    "word": "使う",
+    "reading": "つかう",
+    "meaning": "to use",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10414,
+    "word": "疲れる",
+    "reading": "つかれる",
+    "meaning": "to get (become) tired; to become fatigued",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10415,
+    "word": "次",
+    "reading": "つぎ",
+    "meaning": "next",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10416,
+    "word": "着く",
+    "reading": "つく",
+    "meaning": "to arrive at, to reach",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10417,
+    "word": "机",
+    "reading": "つくえ",
+    "meaning": "desk",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10418,
+    "word": "作る",
+    "reading": "つくる",
+    "meaning": "to make, to create",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10419,
+    "word": "つける",
+    "reading": "つける",
+    "meaning": "to turn on (e.g., a light); to take",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10420,
+    "word": "勤める",
+    "reading": "つとめる",
+    "meaning": "to work (for)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10421,
+    "word": "つまらない",
+    "reading": "つまらない",
+    "meaning": "boring, dull; insignificant",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10422,
+    "word": "冷たい",
+    "reading": "つめたい",
+    "meaning": "cold (things, people)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10423,
+    "word": "強い",
+    "reading": "つよい",
+    "meaning": "strong, powerful",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10424,
+    "word": "手",
+    "reading": "て",
+    "meaning": "hand",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10425,
+    "word": "テープ",
+    "reading": "テープ",
+    "meaning": "tape",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10426,
+    "word": "テープレコーダー",
+    "reading": "テープレコーダー",
+    "meaning": "tape recorder",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10427,
+    "word": "テーブル",
+    "reading": "テーブル",
+    "meaning": "table",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10428,
+    "word": "出かける",
+    "reading": "でかける",
+    "meaning": "to go out; to depart",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10429,
+    "word": "手紙",
+    "reading": "てがみ",
+    "meaning": "letter",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10430,
+    "word": "できる",
+    "reading": "できる",
+    "meaning": "to be able to (to accomplish)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10431,
+    "word": "出口",
+    "reading": "でぐち",
+    "meaning": "an exit",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10432,
+    "word": "テスト",
+    "reading": "テスト",
+    "meaning": "test",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10433,
+    "word": "では",
+    "reading": "では",
+    "meaning": "then, well, so",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10434,
+    "word": "デパート",
+    "reading": "デパート",
+    "meaning": "(abbr.) department store",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10435,
+    "word": "でも",
+    "reading": "でも",
+    "meaning": "but, however",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10436,
+    "word": "出る",
+    "reading": "でる",
+    "meaning": "to appear, to leave",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10437,
+    "word": "テレビ",
+    "reading": "テレビ",
+    "meaning": "television, TV",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10438,
+    "word": "天気",
+    "reading": "てんき",
+    "meaning": "weather",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10439,
+    "word": "電気",
+    "reading": "でんき",
+    "meaning": "electricity, (electric) light",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10440,
+    "word": "電車",
+    "reading": "でんしゃ",
+    "meaning": "electric train",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10441,
+    "word": "電話",
+    "reading": "でんわ",
+    "meaning": "a telephone",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10442,
+    "word": "戸",
+    "reading": "と",
+    "meaning": "door (Japanese style)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10443,
+    "word": "～度",
+    "reading": "～ど",
+    "meaning": "counter for occurrences; ~ degree; ~ point",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10444,
+    "word": "ドア",
+    "reading": "ドア",
+    "meaning": "door (Western style)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10445,
+    "word": "トイレ",
+    "reading": "トイレ",
+    "meaning": "bathroom; toilet",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10446,
+    "word": "どう",
+    "reading": "どう",
+    "meaning": "how, in what way",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10447,
+    "word": "どうして",
+    "reading": "どうして",
+    "meaning": "why, for what reason",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10448,
+    "word": "どうぞ",
+    "reading": "どうぞ",
+    "meaning": "please, kindly, by all means",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10449,
+    "word": "動物",
+    "reading": "どうぶつ",
+    "meaning": "animal",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10450,
+    "word": "どうも",
+    "reading": "どうも",
+    "meaning": "Thank you; somehow; no matter how hard one may try",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10451,
+    "word": "十",
+    "reading": "(〜を) とお",
+    "meaning": "ten (~)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10452,
+    "word": "遠い",
+    "reading": "とおい",
+    "meaning": "far (away), distant",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10453,
+    "word": "十日",
+    "reading": "とおか",
+    "meaning": "ten days; tenth day of the month",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10454,
+    "word": "～時",
+    "reading": "～とき",
+    "meaning": "at the time of ~",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10455,
+    "word": "時々",
+    "reading": "ときどき",
+    "meaning": "sometimes",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10456,
+    "word": "時計",
+    "reading": "とけい",
+    "meaning": "a watch; a clock",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10457,
+    "word": "どこ",
+    "reading": "どこ",
+    "meaning": "where, what place",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10458,
+    "word": "所",
+    "reading": "ところ",
+    "meaning": "place",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10459,
+    "word": "年",
+    "reading": "とし",
+    "meaning": "year, age",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10460,
+    "word": "図書館",
+    "reading": "としょかん",
+    "meaning": "library",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10461,
+    "word": "どちら",
+    "reading": "どちら",
+    "meaning": "which (one) (way); where (polite)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10462,
+    "word": "どっち",
+    "reading": "どっち",
+    "meaning": "which one, which way",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10463,
+    "word": "とても",
+    "reading": "とても",
+    "meaning": "very (much), greatly, exceedingly",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10464,
+    "word": "どなた",
+    "reading": "どなた",
+    "meaning": "who",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10465,
+    "word": "隣",
+    "reading": "となり",
+    "meaning": "next to, next door to",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10466,
+    "word": "どの",
+    "reading": "どの",
+    "meaning": "which",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10467,
+    "word": "飛ぶ",
+    "reading": "とぶ",
+    "meaning": "to fly, to hop",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10468,
+    "word": "止まる",
+    "reading": "とまる",
+    "meaning": "to come to a halt",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10469,
+    "word": "友達",
+    "reading": "ともだち",
+    "meaning": "friend",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10470,
+    "word": "土曜日",
+    "reading": "どようび",
+    "meaning": "Saturday",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10471,
+    "word": "鳥",
+    "reading": "とり",
+    "meaning": "chicken (lit., bird)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10472,
+    "word": "鶏肉",
+    "reading": "とりにく",
+    "meaning": "chicken meat",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10473,
+    "word": "取る",
+    "reading": "とる",
+    "meaning": "to take (a class); to get (a grade)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10474,
+    "word": "撮る",
+    "reading": "とる",
+    "meaning": "to take (a photo), to make (a film)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10475,
+    "word": "どれ",
+    "reading": "どれ",
+    "meaning": "which one",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10476,
+    "word": "どんな",
+    "reading": "どんな",
+    "meaning": "what, what kind of",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10477,
+    "word": "ない",
+    "reading": "ない",
+    "meaning": "there isn't, doesn't have",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10478,
+    "word": "ナイフ",
+    "reading": "ナイフ",
+    "meaning": "knife",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10479,
+    "word": "中",
+    "reading": "なか",
+    "meaning": "inside, middle, among",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10480,
+    "word": "長い",
+    "reading": "ながい",
+    "meaning": "long, lengthy",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10481,
+    "word": "鳴く",
+    "reading": "なく",
+    "meaning": "to make sound (animal)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10482,
+    "word": "無くす",
+    "reading": "なくす",
+    "meaning": "to lose something",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10483,
+    "word": "なぜ",
+    "reading": "なぜ",
+    "meaning": "why (same as どうして)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10484,
+    "word": "夏",
+    "reading": "なつ",
+    "meaning": "summer",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10485,
+    "word": "夏休み",
+    "reading": "なつやすみ",
+    "meaning": "summer vacation",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10486,
+    "word": "～など",
+    "reading": "～など",
+    "meaning": "et cetera",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10487,
+    "word": "七つ",
+    "reading": "ななつ",
+    "meaning": "seven things",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10488,
+    "word": "何",
+    "reading": "なん; なに",
+    "meaning": "what",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10489,
+    "word": "七日",
+    "reading": "なのか",
+    "meaning": "seven days; seventh day (of the month)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10490,
+    "word": "名前",
+    "reading": "なまえ",
+    "meaning": "name",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10491,
+    "word": "習う",
+    "reading": "ならう",
+    "meaning": "to learn",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10492,
+    "word": "並ぶ",
+    "reading": "ならぶ",
+    "meaning": "to line up, to stand in a line (v.i.)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10493,
+    "word": "並べる",
+    "reading": "ならべる",
+    "meaning": "to put (things) side by side; to line up",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10494,
+    "word": "なる",
+    "reading": "なる",
+    "meaning": "to become",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10495,
+    "word": "何～",
+    "reading": "なん～",
+    "meaning": "what sort of ~",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10496,
+    "word": "二",
+    "reading": "に",
+    "meaning": "two",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10497,
+    "word": "にぎやか",
+    "reading": "にぎやか",
+    "meaning": "bustling, busy",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10498,
+    "word": "肉",
+    "reading": "にく",
+    "meaning": "meat",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10499,
+    "word": "西",
+    "reading": "にし",
+    "meaning": "west",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10500,
+    "word": "～日",
+    "reading": "～にち",
+    "meaning": "~ day of the month, for ~ days",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10501,
+    "word": "日曜日",
+    "reading": "にちようび",
+    "meaning": "Sunday",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10502,
+    "word": "荷物",
+    "reading": "にもつ",
+    "meaning": "luggage; baggage",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10503,
+    "word": "ニュース",
+    "reading": "ニュース",
+    "meaning": "news",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10504,
+    "word": "庭",
+    "reading": "にわ",
+    "meaning": "garden",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10505,
+    "word": "～人",
+    "reading": "～にん",
+    "meaning": "counter for people",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10506,
+    "word": "脱ぐ",
+    "reading": "ぬぐ",
+    "meaning": "to take off (clothes)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10507,
+    "word": "温い",
+    "reading": "ぬるい",
+    "meaning": "lukewarm",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10508,
+    "word": "ネクタイ",
+    "reading": "ネクタイ",
+    "meaning": "tie, necktie",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10509,
+    "word": "猫",
+    "reading": "ねこ",
+    "meaning": "cat",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10510,
+    "word": "寝る",
+    "reading": "ねる",
+    "meaning": "to sleep; to go to sleep; to go to bed",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10511,
+    "word": "～年",
+    "reading": "～ねん",
+    "meaning": "~ years",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10512,
+    "word": "ノート",
+    "reading": "ノート",
+    "meaning": "notebook",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10513,
+    "word": "登る",
+    "reading": "のぼる",
+    "meaning": "to climb",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10514,
+    "word": "飲み物",
+    "reading": "のみもの",
+    "meaning": "drink, beverage",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10515,
+    "word": "飲む",
+    "reading": "のむ",
+    "meaning": "to drink",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10516,
+    "word": "乗る",
+    "reading": "のる",
+    "meaning": "to get on, to ride in, to board",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10517,
+    "word": "歯",
+    "reading": "は",
+    "meaning": "tooth",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10518,
+    "word": "パーティー",
+    "reading": "パーティー",
+    "meaning": "a party",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10519,
+    "word": "はい",
+    "reading": "はい",
+    "meaning": "yes",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10520,
+    "word": "～杯",
+    "reading": "～はい",
+    "meaning": "counter for cupfuls",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10521,
+    "word": "灰皿",
+    "reading": "はいざら",
+    "meaning": "ashtray",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10522,
+    "word": "入る",
+    "reading": "はいる",
+    "meaning": "to enter, to contain, to hold",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10523,
+    "word": "葉書",
+    "reading": "はがき",
+    "meaning": "postcard",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10524,
+    "word": "はく",
+    "reading": "はく",
+    "meaning": "to put on (items below your waist)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10525,
+    "word": "箱",
+    "reading": "はこ",
+    "meaning": "box",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10526,
+    "word": "橋",
+    "reading": "はし",
+    "meaning": "bridge",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10527,
+    "word": "箸",
+    "reading": "はし",
+    "meaning": "chopsticks",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10528,
+    "word": "始まる",
+    "reading": "はじまる",
+    "meaning": "(something) begins",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10529,
+    "word": "初め; 始め",
+    "reading": "はじめ",
+    "meaning": "beginning, start",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10530,
+    "word": "初めて",
+    "reading": "はじめて",
+    "meaning": "for the first time",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10531,
+    "word": "走る",
+    "reading": "はしる",
+    "meaning": "to run",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10532,
+    "word": "バス",
+    "reading": "バス",
+    "meaning": "bus; bath; bass",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10533,
+    "word": "バター",
+    "reading": "バター",
+    "meaning": "butter",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10534,
+    "word": "二十歳",
+    "reading": "はたち",
+    "meaning": "20 years old",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10535,
+    "word": "働く",
+    "reading": "はたらく",
+    "meaning": "to work",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10536,
+    "word": "八",
+    "reading": "はち",
+    "meaning": "eight",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10537,
+    "word": "二十日",
+    "reading": "はつか",
+    "meaning": "twenty days, twentieth (day of the month)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10538,
+    "word": "花",
+    "reading": "はな",
+    "meaning": "flower",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10539,
+    "word": "鼻",
+    "reading": "はな",
+    "meaning": "nose",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10540,
+    "word": "話",
+    "reading": "はなし",
+    "meaning": "talk (chat), story",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10541,
+    "word": "話す",
+    "reading": "はなす",
+    "meaning": "to speak",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10542,
+    "word": "母",
+    "reading": "はは",
+    "meaning": "(my) mother",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10543,
+    "word": "早い",
+    "reading": "はやい",
+    "meaning": "early",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10544,
+    "word": "速い",
+    "reading": "はやい",
+    "meaning": "fast, quick",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10545,
+    "word": "春",
+    "reading": "はる",
+    "meaning": "spring",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10546,
+    "word": "貼る",
+    "reading": "はる",
+    "meaning": "to post; to paste; to attach",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10547,
+    "word": "晴れ",
+    "reading": "はれ",
+    "meaning": "clear (sunny) weather",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10548,
+    "word": "晴れる",
+    "reading": "はれる",
+    "meaning": "to be sunny",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10549,
+    "word": "半",
+    "reading": "はん",
+    "meaning": "half (e.g., にじはん | half-past two)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10550,
+    "word": "晩",
+    "reading": "ばん",
+    "meaning": "evening",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10551,
+    "word": "～番",
+    "reading": "～ばん",
+    "meaning": "~st; ~th best",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10552,
+    "word": "パン",
+    "reading": "パン",
+    "meaning": "bread",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10553,
+    "word": "ハンカチ",
+    "reading": "ハンカチ",
+    "meaning": "handkerchief",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10554,
+    "word": "番号",
+    "reading": "ばんごう",
+    "meaning": "number, series of digits",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10555,
+    "word": "晩御飯",
+    "reading": "ばんごはん",
+    "meaning": "dinner, evening meal",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10556,
+    "word": "半分",
+    "reading": "はんぶん",
+    "meaning": "half",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10557,
+    "word": "東",
+    "reading": "ひがし",
+    "meaning": "east",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10558,
+    "word": "～匹",
+    "reading": "～ひき",
+    "meaning": "counter for small animals",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10559,
+    "word": "引く",
+    "reading": "ひく",
+    "meaning": "to pull, to draw; subtract",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10560,
+    "word": "弾く",
+    "reading": "ひく",
+    "meaning": "to play (a string instrument or piano)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10561,
+    "word": "低い",
+    "reading": "ひくい",
+    "meaning": "short, low",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10562,
+    "word": "飛行機",
+    "reading": "ひこうき",
+    "meaning": "airplane",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10563,
+    "word": "左",
+    "reading": "ひだり",
+    "meaning": "left hand side",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10564,
+    "word": "人",
+    "reading": "ひと",
+    "meaning": "man, person",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10565,
+    "word": "一つ",
+    "reading": "ひとつ",
+    "meaning": "one thing",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10566,
+    "word": "一月",
+    "reading": "ひとつき",
+    "meaning": "one month",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10567,
+    "word": "一人",
+    "reading": "ひとり",
+    "meaning": "one person",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10568,
+    "word": "暇",
+    "reading": "ひま",
+    "meaning": "free time, leisure",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10569,
+    "word": "百",
+    "reading": "ひゃく",
+    "meaning": "hundred",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10570,
+    "word": "病院",
+    "reading": "びょういん",
+    "meaning": "hospital",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10571,
+    "word": "病気",
+    "reading": "びょうき",
+    "meaning": "illness; sickness",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10572,
+    "word": "平仮名",
+    "reading": "ひらがな",
+    "meaning": "hiragana",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10573,
+    "word": "昼",
+    "reading": "ひる",
+    "meaning": "noon, daytime",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10574,
+    "word": "昼御飯",
+    "reading": "ひるごはん",
+    "meaning": "lunch, midday meal",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10575,
+    "word": "広い",
+    "reading": "ひろい",
+    "meaning": "spacious; wide; broad",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10576,
+    "word": "フィルム",
+    "reading": "フィルム",
+    "meaning": "film (roll of)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10577,
+    "word": "封筒",
+    "reading": "ふうとう",
+    "meaning": "envelope",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10578,
+    "word": "プール",
+    "reading": "プール",
+    "meaning": "swimming pool",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10579,
+    "word": "フォーク",
+    "reading": "フォーク",
+    "meaning": "fork",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10580,
+    "word": "吹く",
+    "reading": "ふく",
+    "meaning": "to blow (wind, etc.)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10581,
+    "word": "服",
+    "reading": "ふく",
+    "meaning": "clothes",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10582,
+    "word": "二つ",
+    "reading": "ふたつ",
+    "meaning": "two things",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10583,
+    "word": "豚肉",
+    "reading": "ぶたにく",
+    "meaning": "pork",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10584,
+    "word": "二人",
+    "reading": "ふたり",
+    "meaning": "two people",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10585,
+    "word": "二日",
+    "reading": "ふつか",
+    "meaning": "two days; second day of the month",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10586,
+    "word": "太い",
+    "reading": "ふとい",
+    "meaning": "fat, thick",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10587,
+    "word": "冬",
+    "reading": "ふゆ",
+    "meaning": "winter",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10588,
+    "word": "降る",
+    "reading": "ふる",
+    "meaning": "to precipitate, to fall (e.g., rain, snow, etc.)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10589,
+    "word": "古い",
+    "reading": "ふるい",
+    "meaning": "old (in reference to objects, not people), aged, ancient",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10590,
+    "word": "～分",
+    "reading": "～ふん",
+    "meaning": "~ minutes",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10591,
+    "word": "文章",
+    "reading": "ぶんしょう",
+    "meaning": "sentence, text",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10592,
+    "word": "ページ",
+    "reading": "ページ",
+    "meaning": "a page",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10593,
+    "word": "下手",
+    "reading": "へた",
+    "meaning": "unskillful, poor",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10594,
+    "word": "ベッド",
+    "reading": "ベッド",
+    "meaning": "bed",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10595,
+    "word": "ペット",
+    "reading": "ペット",
+    "meaning": "pet",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10596,
+    "word": "部屋",
+    "reading": "へや",
+    "meaning": "a room",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10597,
+    "word": "辺",
+    "reading": "へん",
+    "meaning": "area, vicinity",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10598,
+    "word": "ペン",
+    "reading": "ペン",
+    "meaning": "pen",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10599,
+    "word": "勉強",
+    "reading": "べんきょう (する)",
+    "meaning": "study",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10600,
+    "word": "便利",
+    "reading": "べんり",
+    "meaning": "convenient, handy",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10601,
+    "word": "帽子",
+    "reading": "ぼうし",
+    "meaning": "hat; cap",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10602,
+    "word": "ボールペン",
+    "reading": "ボールペン",
+    "meaning": "ball-point pen",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10603,
+    "word": "外",
+    "reading": "ほか",
+    "meaning": "other, the rest",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10604,
+    "word": "ポケット",
+    "reading": "ポケット",
+    "meaning": "pocket",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10605,
+    "word": "欲しい",
+    "reading": "ほしい",
+    "meaning": "to want, in need of",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10606,
+    "word": "ポスト",
+    "reading": "ポスト",
+    "meaning": "mailbox; post, position",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10607,
+    "word": "細い",
+    "reading": "ほそい",
+    "meaning": "thin, slender, fine",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10608,
+    "word": "ボタン",
+    "reading": "ボタン",
+    "meaning": "button",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10609,
+    "word": "ホテル",
+    "reading": "ホテル",
+    "meaning": "hotel",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10610,
+    "word": "本",
+    "reading": "ほん",
+    "meaning": "book",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10611,
+    "word": "～本",
+    "reading": "～ほん",
+    "meaning": "counter for long cylindrical things",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10612,
+    "word": "本棚",
+    "reading": "ほんだな",
+    "meaning": "bookshelf",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10613,
+    "word": "本当",
+    "reading": "ほんとう",
+    "meaning": "real, true",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10614,
+    "word": "～枚",
+    "reading": "～まい",
+    "meaning": "counter for flat things",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10615,
+    "word": "毎朝",
+    "reading": "まいあさ",
+    "meaning": "every morning",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10616,
+    "word": "毎月",
+    "reading": "まいげつ; まいつき",
+    "meaning": "every month, monthly",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10617,
+    "word": "毎週",
+    "reading": "まいしゅう",
+    "meaning": "every week",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10618,
+    "word": "毎日",
+    "reading": "まいにち",
+    "meaning": "every day",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10619,
+    "word": "毎年",
+    "reading": "まいねん; まいとし",
+    "meaning": "every year, yearly, annually",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10620,
+    "word": "毎晩",
+    "reading": "まいばん",
+    "meaning": "every night",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10621,
+    "word": "前",
+    "reading": "まえ",
+    "meaning": "before, in front",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10622,
+    "word": "～前",
+    "reading": "～まえ",
+    "meaning": "in front of ~",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10623,
+    "word": "曲る",
+    "reading": "まがる",
+    "meaning": "to turn, to bend",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10624,
+    "word": "まずい",
+    "reading": "まずい",
+    "meaning": "terrible (in reference to food), unappetizing, unpleasant (taste)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10625,
+    "word": "また",
+    "reading": "また",
+    "meaning": "and; furthermore",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10626,
+    "word": "まだ",
+    "reading": "まだ",
+    "meaning": "yet, still, besides",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10627,
+    "word": "町",
+    "reading": "まち",
+    "meaning": "town; city",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10628,
+    "word": "待つ",
+    "reading": "まつ",
+    "meaning": "to wait",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10629,
+    "word": "まっすぐ",
+    "reading": "まっすぐ",
+    "meaning": "straight (ahead), direct",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10630,
+    "word": "マッチ",
+    "reading": "マッチ",
+    "meaning": "match",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10631,
+    "word": "窓",
+    "reading": "まど",
+    "meaning": "window",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10632,
+    "word": "丸い; 円い",
+    "reading": "まるい",
+    "meaning": "round, circular",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10633,
+    "word": "万",
+    "reading": "まん",
+    "meaning": "ten thousand",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10634,
+    "word": "万年筆",
+    "reading": "まんねんひつ",
+    "meaning": "fountain pen",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10635,
+    "word": "磨く",
+    "reading": "みがく",
+    "meaning": "to brush (teeth); to polish",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10636,
+    "word": "右",
+    "reading": "みぎ",
+    "meaning": "right hand side",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10637,
+    "word": "短い",
+    "reading": "みじかい",
+    "meaning": "short (length)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10638,
+    "word": "水",
+    "reading": "みず",
+    "meaning": "water",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10639,
+    "word": "店",
+    "reading": "みせ",
+    "meaning": "store, shop",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10640,
+    "word": "見せる",
+    "reading": "みせる",
+    "meaning": "to show, to display",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10641,
+    "word": "道",
+    "reading": "みち",
+    "meaning": "road, street; way, directions",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10642,
+    "word": "三日",
+    "reading": "みっか",
+    "meaning": "three days, third day of the month",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10643,
+    "word": "三つ",
+    "reading": "みっつ",
+    "meaning": "three things",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10644,
+    "word": "緑",
+    "reading": "みどり",
+    "meaning": "green",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10645,
+    "word": "皆さん",
+    "reading": "みなさん",
+    "meaning": "all of you, everyone",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10646,
+    "word": "南",
+    "reading": "みなみ",
+    "meaning": "South",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10647,
+    "word": "耳",
+    "reading": "みみ",
+    "meaning": "ear",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10648,
+    "word": "見る",
+    "reading": "みる",
+    "meaning": "to see, to look",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10649,
+    "word": "みんな",
+    "reading": "みんな",
+    "meaning": "all, everyone, everybody",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10650,
+    "word": "六日",
+    "reading": "むいか",
+    "meaning": "six days; sixth day of month",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10651,
+    "word": "向こう",
+    "reading": "むこう",
+    "meaning": "beyond, over there",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10652,
+    "word": "難しい",
+    "reading": "むずかしい",
+    "meaning": "difficult",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10653,
+    "word": "六つ",
+    "reading": "むっつ",
+    "meaning": "six things",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10654,
+    "word": "村",
+    "reading": "むら",
+    "meaning": "village",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10655,
+    "word": "目",
+    "reading": "め",
+    "meaning": "eye(s)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10656,
+    "word": "メートル",
+    "reading": "メートル",
+    "meaning": "meter",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10657,
+    "word": "眼鏡",
+    "reading": "めがね",
+    "meaning": "eye glasses",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10658,
+    "word": "もう",
+    "reading": "もう",
+    "meaning": "already; again; more",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10659,
+    "word": "木曜日",
+    "reading": "もくようび",
+    "meaning": "Thursday",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10660,
+    "word": "もしもし",
+    "reading": "もしもし",
+    "meaning": "Hello? (used on the phone)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10661,
+    "word": "持つ",
+    "reading": "もつ",
+    "meaning": "to hold, to carry; to possess",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10662,
+    "word": "もっと",
+    "reading": "もっと",
+    "meaning": "more",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10663,
+    "word": "物",
+    "reading": "もの",
+    "meaning": "thing (concrete object)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10664,
+    "word": "門",
+    "reading": "もん",
+    "meaning": "gate",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10665,
+    "word": "問題",
+    "reading": "もんだい",
+    "meaning": "a problem",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10666,
+    "word": "～屋",
+    "reading": "～や",
+    "meaning": "~ shop",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10667,
+    "word": "八百屋",
+    "reading": "やおや",
+    "meaning": "greengrocer",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10668,
+    "word": "野菜",
+    "reading": "やさい",
+    "meaning": "vegetable",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10669,
+    "word": "易しい",
+    "reading": "やさしい",
+    "meaning": "easy, plain, simple",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10670,
+    "word": "安い",
+    "reading": "やすい",
+    "meaning": "inexpensive; cheap (things)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10671,
+    "word": "休み",
+    "reading": "やすみ",
+    "meaning": "holiday; day off; absence",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10672,
+    "word": "休む",
+    "reading": "やすむ",
+    "meaning": "to rest, to have a break, to get time off",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10673,
+    "word": "八つ",
+    "reading": "やっつ",
+    "meaning": "eight things",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10674,
+    "word": "山",
+    "reading": "やま",
+    "meaning": "mountain",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10675,
+    "word": "やる",
+    "reading": "やる",
+    "meaning": "to do; to give (to pets, parents, siblings, etc.)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10676,
+    "word": "夕方",
+    "reading": "ゆうがた",
+    "meaning": "late afternoon (typically just before dinner time), evening",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10677,
+    "word": "夕飯",
+    "reading": "ゆうはん",
+    "meaning": "dinner, supper, evening meal",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10678,
+    "word": "郵便局",
+    "reading": "ゆうびんきょく",
+    "meaning": "post office",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10679,
+    "word": "昨夜",
+    "reading": "ゆうべ",
+    "meaning": "last night",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10680,
+    "word": "有名",
+    "reading": "ゆうめい",
+    "meaning": "famous",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10681,
+    "word": "雪",
+    "reading": "ゆき",
+    "meaning": "snow",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10682,
+    "word": "ゆっくりと",
+    "reading": "ゆっくりと",
+    "meaning": "slowly, at ease",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10683,
+    "word": "八日",
+    "reading": "ようか",
+    "meaning": "eight days; eighth day of the month",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10684,
+    "word": "洋服",
+    "reading": "ようふく",
+    "meaning": "Western-style clothes",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10685,
+    "word": "よく",
+    "reading": "よく",
+    "meaning": "frequently, often (much); well, skillfully",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10686,
+    "word": "横",
+    "reading": "よこ",
+    "meaning": "beside; side; width",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10687,
+    "word": "四日",
+    "reading": "よっか",
+    "meaning": "four days; fourth day of the month",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10688,
+    "word": "四つ",
+    "reading": "よっつ",
+    "meaning": "four things",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10689,
+    "word": "呼ぶ",
+    "reading": "よぶ",
+    "meaning": "to call (one's name); to invite",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10690,
+    "word": "読む",
+    "reading": "よむ",
+    "meaning": "to read",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10691,
+    "word": "夜",
+    "reading": "よる",
+    "meaning": "evening, night",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10692,
+    "word": "弱い",
+    "reading": "よわい",
+    "meaning": "weak",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10693,
+    "word": "来月",
+    "reading": "らいげつ",
+    "meaning": "next month",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10694,
+    "word": "来週",
+    "reading": "らいしゅう",
+    "meaning": "next week",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10695,
+    "word": "来年",
+    "reading": "らいねん",
+    "meaning": "next year",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10696,
+    "word": "ラジオ",
+    "reading": "ラジオ",
+    "meaning": "radio",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10697,
+    "word": "ラジオカセ",
+    "reading": "ラジオカセ",
+    "meaning": "radio cassette player",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10698,
+    "word": "りっぱ",
+    "reading": "りっぱ",
+    "meaning": "splendid, fine",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10699,
+    "word": "留学生",
+    "reading": "りゅうがくせい",
+    "meaning": "international student",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10700,
+    "word": "両親",
+    "reading": "りょうしん",
+    "meaning": "parents (lit., both parents)",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10701,
+    "word": "料理",
+    "reading": "りょうり",
+    "meaning": "cooking; cuisine",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10702,
+    "word": "旅行",
+    "reading": "りょこう",
+    "meaning": "travel, trip",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10703,
+    "word": "零",
+    "reading": "れい",
+    "meaning": "zero, nought",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10704,
+    "word": "冷蔵庫",
+    "reading": "れいぞうこ",
+    "meaning": "refrigerator",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10705,
+    "word": "レコード",
+    "reading": "レコード",
+    "meaning": "record",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10706,
+    "word": "レストラン",
+    "reading": "レストラン",
+    "meaning": "restaurant",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10707,
+    "word": "練習",
+    "reading": "れんしゅう (する)",
+    "meaning": "(to) practice",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10708,
+    "word": "廊下",
+    "reading": "ろうか",
+    "meaning": "corridor",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10709,
+    "word": "六",
+    "reading": "ろく",
+    "meaning": "six",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10710,
+    "word": "ワイシャツ",
+    "reading": "ワイシャツ",
+    "meaning": "shirt (lit: white shirt), business shirt",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10711,
+    "word": "若い",
+    "reading": "わかい",
+    "meaning": "young",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10712,
+    "word": "分かる",
+    "reading": "わかる",
+    "meaning": "to understand",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10713,
+    "word": "忘れる",
+    "reading": "わすれる",
+    "meaning": "to forget",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10714,
+    "word": "私",
+    "reading": "わたし",
+    "meaning": "I, myself",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10715,
+    "word": "私",
+    "reading": "わたくし",
+    "meaning": "I (formal), myself, private affairs",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10716,
+    "word": "渡す",
+    "reading": "わたす",
+    "meaning": "to hand (something) over (v.t.); to get across",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10717,
+    "word": "渡る",
+    "reading": "わたる",
+    "meaning": "to cross over, to go across",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  },
+  {
+    "id": 10718,
+    "word": "悪い",
+    "reading": "わるい",
+    "meaning": "bad, sinful; inferior",
+    "jlptLevel": "N5",
+    "exampleJp": null,
+    "exampleCn": null
+  }
+]
