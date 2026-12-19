@@ -1,8 +1,9 @@
-import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:material_ui/material_ui.dart';
+import 'ai_config_service.dart';
 import 'vocab_ai_service.dart';
 
-/// 词卡背面的 AI 例句与记忆技巧区块（自动读缓存 + 按需生成）
+/// 词卡背面的 AI 例句与记忆技巧区块（自动读缓存 + 按需生成 + 接口配置弹窗）
 class VocabAiSection extends ConsumerStatefulWidget {
   final int vocabId;
   final String word;
@@ -58,8 +59,85 @@ class _VocabAiSectionState extends ConsumerState<VocabAiSection> {
     });
   }
 
+  Future<bool> _showConfigDialog() async {
+    final current = ref.read(aiConfigProvider);
+    final urlCtrl = TextEditingController(text: current.baseUrl);
+    final keyCtrl = TextEditingController(text: current.apiKey);
+    final modelCtrl = TextEditingController(text: current.model);
+
+    final saved = await showDialog<bool>(
+      context: context,
+      builder: (ctx) => AlertDialog(
+        title: const Text('配置 AI 接口'),
+        content: SingleChildScrollView(
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              TextField(
+                controller: urlCtrl,
+                decoration: const InputDecoration(
+                  labelText: 'Base URL (OpenAI 兼容)',
+                  hintText: 'https://api.deepseek.com/v1',
+                ),
+              ),
+              const SizedBox(height: 12),
+              TextField(
+                controller: apiKeyController(keyCtrl),
+                obscureText: true,
+                decoration: const InputDecoration(
+                  labelText: 'API Key',
+                  hintText: 'sk-...',
+                ),
+              ),
+              const SizedBox(height: 12),
+              TextField(
+                controller: modelCtrl,
+                decoration: const InputDecoration(
+                  labelText: '模型名称',
+                  hintText: 'deepseek-chat',
+                ),
+              ),
+            ],
+          ),
+        ),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.of(ctx).pop(false),
+            child: const Text('取消'),
+          ),
+          FilledButton(
+            onPressed: () async {
+              await ref.read(aiConfigProvider.notifier).save(
+                    baseUrl: urlCtrl.text,
+                    apiKey: keyCtrl.text,
+                    model: modelCtrl.text,
+                  );
+              if (ctx.mounted) {
+                Navigator.of(ctx).pop(true);
+              }
+            },
+            child: const Text('保存'),
+          ),
+        ],
+      ),
+    );
+
+    urlCtrl.dispose();
+    keyCtrl.dispose();
+    modelCtrl.dispose();
+    return saved == true;
+  }
+
+  TextEditingController apiKeyController(TextEditingController ctrl) => ctrl;
+
   Future<void> _generate({bool forceRefresh = false}) async {
     if (_isLoading) return;
+
+    if (!ref.read(aiConfigProvider).isConfigured) {
+      final saved = await _showConfigDialog();
+      if (!saved || !ref.read(aiConfigProvider).isConfigured) return;
+    }
+
     final targetId = widget.vocabId;
     setState(() => _isLoading = true);
 
@@ -77,11 +155,12 @@ class _VocabAiSectionState extends ConsumerState<VocabAiSection> {
         _cached = result;
         _isLoading = false;
       });
-    } catch (_) {
+    } catch (e) {
       if (!mounted || widget.vocabId != targetId) return;
       setState(() => _isLoading = false);
+      final msg = e.toString().replaceFirst('Exception: ', '');
       ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(content: Text('生成失败，请稍后重试')),
+        SnackBar(content: Text('生成失败：$msg')),
       );
     }
   }
@@ -98,25 +177,34 @@ class _VocabAiSectionState extends ConsumerState<VocabAiSection> {
     final colorScheme = Theme.of(context).colorScheme;
 
     if (!hasContent) {
-      return SizedBox(
-        width: double.infinity,
-        child: OutlinedButton.icon(
-          onPressed: _isLoading ? null : () => _generate(),
-          icon: _isLoading
-              ? const SizedBox(
-                  width: 16,
-                  height: 16,
-                  child: CircularProgressIndicator(strokeWidth: 2),
-                )
-              : const Icon(Icons.auto_awesome, size: 18),
-          label: Text(_isLoading ? '正在生成例句与助记...' : 'AI 生成例句与记忆技巧'),
-          style: OutlinedButton.styleFrom(
-            padding: const EdgeInsets.symmetric(vertical: 12),
-            shape: RoundedRectangleBorder(
-              borderRadius: BorderRadius.circular(12),
+      return Row(
+        children: [
+          Expanded(
+            child: OutlinedButton.icon(
+              onPressed: _isLoading ? null : () => _generate(),
+              icon: _isLoading
+                  ? const SizedBox(
+                      width: 16,
+                      height: 16,
+                      child: CircularProgressIndicator(strokeWidth: 2),
+                    )
+                  : const Icon(Icons.auto_awesome, size: 18),
+              label: Text(_isLoading ? '正在生成例句与助记...' : 'AI 生成例句与记忆技巧'),
+              style: OutlinedButton.styleFrom(
+                padding: const EdgeInsets.symmetric(vertical: 12),
+                shape: RoundedRectangleBorder(
+                  borderRadius: BorderRadius.circular(12),
+                ),
+              ),
             ),
           ),
-        ),
+          const SizedBox(width: 8),
+          IconButton(
+            onPressed: _isLoading ? null : _showConfigDialog,
+            icon: const Icon(Icons.settings_outlined),
+            tooltip: '配置 AI 接口',
+          ),
+        ],
       );
     }
 
@@ -143,6 +231,13 @@ class _VocabAiSectionState extends ConsumerState<VocabAiSection> {
                 ),
               ),
               const Spacer(),
+              IconButton(
+                onPressed: _isLoading ? null : _showConfigDialog,
+                icon: const Icon(Icons.settings_outlined, size: 17),
+                tooltip: '配置 AI 接口',
+                padding: EdgeInsets.zero,
+                constraints: const BoxConstraints(minWidth: 28, minHeight: 28),
+              ),
               TextButton.icon(
                 onPressed: _isLoading
                     ? null
