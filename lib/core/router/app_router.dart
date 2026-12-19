@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
+import 'package:nihongo_evolution/features/vocab/vocab_page.dart';
 
 /// 全局路由 Provider
 final appRouterProvider = Provider<GoRouter>((ref) {
@@ -25,17 +26,13 @@ final appRouterProvider = Provider<GoRouter>((ref) {
             ],
           ),
           StatefulShellBranch(
-            routes: [
-              GoRoute(
-                path: '/vocab',
-                builder: (context, state) => const _PlaceholderPage(
-                  title: '背单词',
-                  subtitle: 'SRS 间隔重复词库模块',
-                  icon: Icons.style_rounded,
-                ),
-              ),
-            ],
-          ),
+  routes: [
+    GoRoute(
+      path: '/vocab',
+      builder: (context, state) => const VocabPage(),
+    ),
+  ],
+),
           StatefulShellBranch(
             routes: [
               GoRoute(
