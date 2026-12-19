@@ -2,6 +2,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 import 'ai_config_service.dart';
 import 'vocab_ai_service.dart';
+import 'package:nihongo_evolution/core/services/tts_service.dart';
 
 /// 词卡背面的 AI 例句与记忆技巧区块（自动读缓存 + 按需生成 + 接口配置弹窗）
 class VocabAiSection extends ConsumerStatefulWidget {
@@ -260,9 +261,34 @@ class _VocabAiSectionState extends ConsumerState<VocabAiSection> {
           ),
           if (exampleJp != null && exampleJp.isNotEmpty) ...[
             const SizedBox(height: 8),
-            Text(
-              exampleJp,
-              style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w500),
+            Row(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Expanded(
+                  child: Text(
+                    exampleJp,
+                    style: const TextStyle(
+                      fontSize: 15,
+                      fontWeight: FontWeight.w500,
+                      height: 1.5,
+                    ),
+                  ),
+                ),
+                const SizedBox(width: 4),
+                IconButton(
+                  tooltip: '朗读例句',
+                  onPressed: () =>
+                      ref.read(ttsServiceProvider).speak(exampleJp),
+                  icon: Icon(
+                    Icons.volume_up_rounded,
+                    size: 20,
+                    color: colorScheme.primary,
+                  ),
+                  padding: EdgeInsets.zero,
+                  constraints:
+                      const BoxConstraints(minWidth: 32, minHeight: 32),
+                ),
+              ],
             ),
             if (exampleCn != null && exampleCn.isNotEmpty) ...[
               const SizedBox(height: 4),

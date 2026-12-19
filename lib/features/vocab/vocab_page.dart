@@ -7,6 +7,9 @@ import 'package:nihongo_evolution/features/vocab/deck_list_page.dart';
 import 'package:nihongo_evolution/features/vocab/srs_calculator.dart';
 import 'package:nihongo_evolution/features/vocab/vocab_repository.dart';
 import 'vocab_ai_section.dart';
+import 'study_settings_dialog.dart';
+import 'study_settings_service.dart';
+import 'vocab_quiz_page.dart';
 
 class VocabPage extends ConsumerStatefulWidget {
   const VocabPage({super.key});
@@ -17,6 +20,7 @@ class VocabPage extends ConsumerStatefulWidget {
 
 class _VocabPageState extends ConsumerState<VocabPage> {
   List<VocabStudyCard> _queue = [];
+  List<VocabStudyCard> _sessionCards = [];
   TodayStudyStats _stats = const TodayStudyStats(
     newWordsCount: 0,
     reviewCount: 0,
@@ -36,16 +40,40 @@ class _VocabPageState extends ConsumerState<VocabPage> {
   Future<void> _loadData() async {
     setState(() => _isLoading = true);
     final currentLevel = ref.read(targetLevelProvider);
+    final settings = ref.read(studySettingsProvider);
     final repo = ref.read(vocabRepositoryProvider);
 
-    final cards = await repo.getTodayStudyCards(jlptLevel: currentLevel);
+    final rawCards = await repo.getTodayStudyCards(jlptLevel: currentLevel);
     final stats = await repo.getTodayStats();
+
+    // 按今日剩余配额与单次复习数量筛选本轮队列
+    var remainingNew =
+        (settings.dailyNewLimit - stats.newWordsCount).clamp(0, settings.dailyNewLimit);
+    var remainingReview =
+        (settings.dailyReviewLimit - stats.reviewCount).clamp(0, settings.dailyReviewLimit);
+
+    final filtered = <VocabStudyCard>[];
+    for (final card in rawCards) {
+      if (filtered.length >= settings.sessionBatchSize) break;
+      if (card.isNew) {
+        if (remainingNew > 0) {
+          filtered.add(card);
+          remainingNew--;
+        }
+      } else {
+        if (remainingReview > 0) {
+          filtered.add(card);
+          remainingReview--;
+        }
+      }
+    }
 
     if (!mounted) return;
     setState(() {
-      _queue = cards;
+      _queue = filtered;
+      _sessionCards = List<VocabStudyCard>.from(filtered);
       _stats = stats;
-      _sessionTotal = cards.length;
+      _sessionTotal = filtered.length;
       _sessionCompleted = 0;
       _isRevealed = false;
       _isLoading = false;
@@ -95,6 +123,19 @@ class _VocabPageState extends ConsumerState<VocabPage> {
     });
   }
 
+  void _openQuiz(VocabQuizMode mode, String currentLevel) {
+    if (_sessionCards.isEmpty) return;
+    Navigator.of(context).push(
+      MaterialPageRoute(
+        builder: (_) => VocabQuizPage(
+          levelLabel: currentLevel,
+          cards: _sessionCards,
+          initialMode: mode,
+        ),
+      ),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     final colorScheme = Theme.of(context).colorScheme;
@@ -140,6 +181,16 @@ class _VocabPageState extends ConsumerState<VocabPage> {
           ],
         ),
         actions: [
+          IconButton(
+            tooltip: '学习计划设置',
+            onPressed: () async {
+              final saved = await showStudySettingsDialog(context);
+              if (saved) {
+                _loadData();
+              }
+            },
+            icon: const Icon(Icons.tune_rounded),
+          ),
           IconButton(
             tooltip: '刷新队列',
             onPressed: _loadData,
@@ -475,6 +526,8 @@ class _VocabPageState extends ConsumerState<VocabPage> {
   }
 
   Widget _buildCompletedView(ColorScheme colorScheme, String currentLevel) {
+    final settings = ref.watch(studySettingsProvider);
+
     return Center(
       child: Column(
         mainAxisSize: MainAxisSize.min,
@@ -492,16 +545,38 @@ class _VocabPageState extends ConsumerState<VocabPage> {
           ),
           const SizedBox(height: 8),
           Text(
-            '今日新学 ${_stats.newWordsCount} 词 · 复习 ${_stats.reviewCount} 次',
+            '今日新学 ${_stats.newWordsCount}/${settings.dailyNewLimit} 词 · 复习 ${_stats.reviewCount}/${settings.dailyReviewLimit} 次',
             style: Theme.of(context).textTheme.bodyMedium?.copyWith(
                   color: colorScheme.onSurfaceVariant,
                 ),
           ),
           const SizedBox(height: 24),
+          if (_sessionCards.isNotEmpty) ...[
+            Wrap(
+              spacing: 12,
+              runSpacing: 10,
+              alignment: WrapAlignment.center,
+              children: [
+                FilledButton.tonalIcon(
+                  onPressed: () =>
+                      _openQuiz(VocabQuizMode.spelling, currentLevel),
+                  icon: const Icon(Icons.edit_rounded),
+                  label: const Text('开始拼写'),
+                ),
+                FilledButton.tonalIcon(
+                  onPressed: () =>
+                      _openQuiz(VocabQuizMode.dictation, currentLevel),
+                  icon: const Icon(Icons.hearing_rounded),
+                  label: const Text('开始听写'),
+                ),
+              ],
+            ),
+            const SizedBox(height: 14),
+          ],
           FilledButton.icon(
             onPressed: _loadData,
             icon: const Icon(Icons.refresh_rounded),
-            label: const Text('再来一组 20 词'),
+            label: Text('再来一组 ${settings.sessionBatchSize} 词'),
           ),
         ],
       ),
