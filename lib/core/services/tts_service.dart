@@ -9,16 +9,23 @@ final ttsServiceProvider = Provider<TtsService>((ref) {
   return service;
 });
 
-/// 日语语音朗读服务（兼容 iOS / Android 与 Edge Web 预览）
+/// 日语语音朗读服务（兼容 iOS / Android 与 Edge Web 预览，支持正常/慢速）
 class TtsService {
   final FlutterTts _tts = FlutterTts();
   bool _initialized = false;
   bool _voiceSelected = false;
+  double? _currentRate;
+
+  double _rateFor({required bool slow}) {
+    if (kIsWeb) {
+      return slow ? 0.55 : 0.9;
+    }
+    return slow ? 0.28 : 0.45;
+  }
 
   Future<void> _ensureInitialized() async {
     if (!_initialized) {
       await _tts.setLanguage('ja-JP');
-      await _tts.setSpeechRate(kIsWeb ? 0.9 : 0.45);
       await _tts.setVolume(1.0);
       await _tts.setPitch(1.0);
       _initialized = true;
@@ -93,12 +100,19 @@ class TtsService {
     }
   }
 
-  /// 朗读日语文本（单词或例句）
-  Future<void> speak(String text) async {
+  /// 朗读日语文本（slow: true 时切换为慢速跟读语速）
+  Future<void> speak(String text, {bool slow = false}) async {
     final trimmed = text.trim();
     if (trimmed.isEmpty) return;
 
     await _ensureInitialized();
+
+    final targetRate = _rateFor(slow: slow);
+    if (_currentRate != targetRate) {
+      await _tts.setSpeechRate(targetRate);
+      _currentRate = targetRate;
+    }
+
     // Web 端紧挨着调用 stop() 再 speak() 容易触发 SpeechSynthesisErrorEvent
     if (!kIsWeb) {
       await _tts.stop();

@@ -1,4 +1,4 @@
-/// 词库单词模型（对应 nihongo_content.db 的 vocab 表）
+/// 词库单词模型（兼容 JSON 外置词库与 SQLite 词库表）
 class VocabItem {
   const VocabItem({
     required this.id,
@@ -6,8 +6,12 @@ class VocabItem {
     required this.reading,
     required this.meaning,
     required this.jlptLevel,
+    this.pitchAccent,
+    this.partOfSpeech,
+    this.meaningJp,
     this.exampleJp,
     this.exampleCn,
+    this.memoryTip,
   });
 
   final int id;
@@ -15,8 +19,14 @@ class VocabItem {
   final String reading;
   final String meaning;
   final String jlptLevel;
+
+  /// 可选深度标注字段（如声调 ①、词性 名词、日文释义、记忆技巧）
+  final String? pitchAccent;
+  final String? partOfSpeech;
+  final String? meaningJp;
   final String? exampleJp;
   final String? exampleCn;
+  final String? memoryTip;
 
   factory VocabItem.fromMap(Map<String, Object?> map) {
     return VocabItem(
@@ -25,8 +35,28 @@ class VocabItem {
       reading: map['reading'] as String,
       meaning: map['meaning'] as String,
       jlptLevel: map['jlpt_level'] as String,
+      pitchAccent: map['pitch_accent'] as String?,
+      partOfSpeech: map['part_of_speech'] as String?,
+      meaningJp: map['meaning_jp'] as String?,
       exampleJp: map['example_jp'] as String?,
       exampleCn: map['example_cn'] as String?,
+      memoryTip: map['memory_tip'] as String?,
+    );
+  }
+
+  factory VocabItem.fromJson(Map<String, dynamic> json) {
+    return VocabItem(
+      id: json['id'] as int,
+      word: json['word'] as String,
+      reading: json['reading'] as String,
+      meaning: json['meaning'] as String,
+      jlptLevel: json['jlptLevel'] as String,
+      pitchAccent: json['pitchAccent'] as String?,
+      partOfSpeech: json['partOfSpeech'] as String?,
+      meaningJp: json['meaningJp'] as String?,
+      exampleJp: json['exampleJp'] as String?,
+      exampleCn: json['exampleCn'] as String?,
+      memoryTip: json['memoryTip'] as String?,
     );
   }
 }

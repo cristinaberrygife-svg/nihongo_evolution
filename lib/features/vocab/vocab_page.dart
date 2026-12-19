@@ -1,6 +1,7 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:nihongo_evolution/core/services/tts_service.dart';
+import 'package:nihongo_evolution/core/utils/kana_romaji.dart';
 import 'package:nihongo_evolution/features/home/home_page.dart';
 import 'package:nihongo_evolution/features/vocab/deck_list_page.dart';
 import 'package:nihongo_evolution/features/vocab/srs_calculator.dart';
@@ -19,7 +20,8 @@ class _VocabPageState extends ConsumerState<VocabPage> {
     newWordsCount: 0,
     reviewCount: 0,
   );
-  int _totalBookWords = 0;
+  int _sessionTotal = 0;
+  int _sessionCompleted = 0;
   bool _isLoading = true;
   bool _isRevealed = false;
   bool _isSubmitting = false;
@@ -37,20 +39,20 @@ class _VocabPageState extends ConsumerState<VocabPage> {
 
     final cards = await repo.getTodayStudyCards(jlptLevel: currentLevel);
     final stats = await repo.getTodayStats();
-    final totalWords = await repo.getTotalWordCount(currentLevel);
 
     if (!mounted) return;
     setState(() {
       _queue = cards;
       _stats = stats;
-      _totalBookWords = totalWords;
+      _sessionTotal = cards.length;
+      _sessionCompleted = 0;
       _isRevealed = false;
       _isLoading = false;
     });
   }
 
-  Future<void> _speak(String text) async {
-    await ref.read(ttsServiceProvider).speak(text);
+  Future<void> _speak(String text, {bool slow = false}) async {
+    await ref.read(ttsServiceProvider).speak(text, slow: slow);
   }
 
   void _revealCard() {
@@ -75,14 +77,16 @@ class _VocabPageState extends ConsumerState<VocabPage> {
     if (!mounted) return;
     setState(() {
       _queue.removeAt(0);
-      // 选“忘记”时，把卡片排回本轮队列末尾，方便当场巩固
       if (rating == ReviewRating.again) {
+        // 选“忘记”时放回本轮队尾，当场巩固，不计入本轮已完成
         _queue.add(
           VocabStudyCard(
             item: currentCard.item,
             progress: updatedProgress,
           ),
         );
+      } else {
+        _sessionCompleted++;
       }
       _stats = updatedStats;
       _isRevealed = false;
@@ -95,7 +99,6 @@ class _VocabPageState extends ConsumerState<VocabPage> {
     final colorScheme = Theme.of(context).colorScheme;
     final currentLevel = ref.watch(targetLevelProvider);
 
-    // 当用户在首页切换词单后，自动重置并加载新词书队列
     ref.listen<String>(targetLevelProvider, (previous, next) {
       if (previous != next) {
         ref.read(ttsServiceProvider).stop();
@@ -103,12 +106,37 @@ class _VocabPageState extends ConsumerState<VocabPage> {
       }
     });
 
+    final sessionProgress = _sessionTotal == 0
+        ? 0.0
+        : (_sessionCompleted / _sessionTotal).clamp(0.0, 1.0);
+
     return Scaffold(
       appBar: AppBar(
-        title: Text(
-          _totalBookWords > 0
-              ? '$currentLevel 词单 · 共 $_totalBookWords 词'
-              : '$currentLevel 词单',
+        title: Row(
+          children: [
+            Text(
+              '$currentLevel 词单',
+              style: const TextStyle(fontWeight: FontWeight.bold),
+            ),
+            const SizedBox(width: 14),
+            Expanded(
+              child: ClipRRect(
+                borderRadius: BorderRadius.circular(6),
+                child: LinearProgressIndicator(
+                  value: sessionProgress,
+                  minHeight: 8,
+                ),
+              ),
+            ),
+            const SizedBox(width: 10),
+            Text(
+              '$_sessionCompleted/$_sessionTotal',
+              style: Theme.of(context).textTheme.bodySmall?.copyWith(
+                    color: colorScheme.onSurfaceVariant,
+                    fontWeight: FontWeight.w600,
+                  ),
+            ),
+          ],
         ),
         actions: [
           IconButton(
@@ -120,19 +148,17 @@ class _VocabPageState extends ConsumerState<VocabPage> {
       ),
       body: SafeArea(
         child: Padding(
-          padding: const EdgeInsets.all(16),
+          padding: const EdgeInsets.fromLTRB(16, 8, 16, 16),
           child: Column(
             children: [
-              _buildStatsBar(colorScheme),
-              const SizedBox(height: 16),
               Expanded(
                 child: _isLoading
                     ? const Center(child: CircularProgressIndicator())
                     : _queue.isEmpty
                         ? _buildCompletedView(colorScheme, currentLevel)
-                        : _buildFlashcard(_queue.first, colorScheme),
+                        : _buildDictionaryCard(_queue.first, colorScheme),
               ),
-              const SizedBox(height: 16),
+              const SizedBox(height: 14),
               if (!_isLoading && _queue.isNotEmpty)
                 _buildActionArea(colorScheme),
             ],
@@ -142,127 +168,242 @@ class _VocabPageState extends ConsumerState<VocabPage> {
     );
   }
 
-  Widget _buildStatsBar(ColorScheme colorScheme) {
-    return Container(
-      padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
-      decoration: BoxDecoration(
-        color: colorScheme.surface,
-        borderRadius: BorderRadius.circular(14),
-        border: Border.all(color: colorScheme.outlineVariant),
-      ),
-      child: Row(
-        mainAxisAlignment: MainAxisAlignment.spaceAround,
-        children: [
-          _StatItem(label: '本轮待学', value: '${_queue.length}'),
-          _StatItem(label: '今日新学', value: '${_stats.newWordsCount}'),
-          _StatItem(label: '今日复习', value: '${_stats.reviewCount}'),
-        ],
-      ),
-    );
-  }
-
-  Widget _buildFlashcard(VocabStudyCard card, ColorScheme colorScheme) {
+  Widget _buildDictionaryCard(VocabStudyCard card, ColorScheme colorScheme) {
     final item = card.item;
+    final romaji = KanaRomaji.toRomaji(item.reading);
 
-    return GestureDetector(
-      onTap: _revealCard,
-      child: Card(
-        elevation: 1,
-        shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(20),
-        ),
-        child: Container(
-          width: double.infinity,
-          padding: const EdgeInsets.all(24),
-          child: Column(
-            mainAxisAlignment: MainAxisAlignment.center,
-            children: [
-              Row(
-                mainAxisAlignment: MainAxisAlignment.center,
-                children: [
-                  Chip(
-                    label: Text(item.jlptLevel),
-                    backgroundColor: colorScheme.primaryContainer,
-                  ),
-                  const SizedBox(width: 8),
-                  Chip(
-                    label: Text(card.isNew ? '新词' : '复习'),
-                  ),
-                ],
-              ),
-              const SizedBox(height: 24),
-              Text(
-                item.word,
-                style: Theme.of(context).textTheme.displayMedium?.copyWith(
-                      fontWeight: FontWeight.bold,
+    return Card(
+      elevation: 0,
+      color: colorScheme.surface,
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(20),
+        side: BorderSide(color: colorScheme.outlineVariant),
+      ),
+      child: SingleChildScrollView(
+        padding: const EdgeInsets.all(22),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            // 顶部：单词 + 声调角标 + 等级/新旧状态标签
+            Row(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Expanded(
+                  child: RichText(
+                    text: TextSpan(
+                      style: Theme.of(context)
+                          .textTheme
+                          .displaySmall
+                          ?.copyWith(
+                            fontWeight: FontWeight.bold,
+                            color: colorScheme.primary,
+                          ),
+                      children: [
+                        TextSpan(text: item.word),
+                        if (item.pitchAccent != null &&
+                            item.pitchAccent!.isNotEmpty)
+                          WidgetSpan(
+                            alignment: PlaceholderAlignment.top,
+                            child: Padding(
+                              padding: const EdgeInsets.only(left: 4),
+                              child: Text(
+                                item.pitchAccent!,
+                                style: TextStyle(
+                                  fontSize: 16,
+                                  fontWeight: FontWeight.w600,
+                                  color: colorScheme.onSurfaceVariant,
+                                ),
+                              ),
+                            ),
+                          ),
+                      ],
                     ),
-                textAlign: TextAlign.center,
+                  ),
+                ),
+                const SizedBox(width: 8),
+                _MiniBadge(
+                  label: card.isNew ? '新词' : '复习',
+                  background: colorScheme.secondaryContainer,
+                  foreground: colorScheme.onSecondaryContainer,
+                ),
+              ],
+            ),
+            const SizedBox(height: 8),
+
+            // 假名 + 罗马音（翻卡后显示，避免提前剧透读音）
+            if (_isRevealed) ...[
+              Text(
+                '$romaji'.isEmpty
+                    ? item.reading
+                    : '${item.reading} · $romaji',
+                style: Theme.of(context).textTheme.titleMedium?.copyWith(
+                      color: colorScheme.onSurfaceVariant,
+                      letterSpacing: 0.4,
+                    ),
               ),
-              const SizedBox(height: 12),
-              TextButton.icon(
-                onPressed: () => _speak(item.word),
-                icon: const Icon(Icons.volume_up_rounded),
-                label: const Text('朗读单词'),
+              const SizedBox(height: 14),
+            ] else ...[
+              Text(
+                '先尝试回忆读音与含义，也可先听发音',
+                style: Theme.of(context).textTheme.bodyMedium?.copyWith(
+                      color: colorScheme.onSurfaceVariant,
+                    ),
               ),
-              const SizedBox(height: 16),
-              if (!_isRevealed)
-                Text(
-                  '点击卡片或下方按钮查看读音与释义',
-                  style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-                        color: colorScheme.onSurfaceVariant,
-                      ),
-                )
-              else ...[
-                Text(
-                  item.reading,
-                  style: Theme.of(context).textTheme.headlineSmall?.copyWith(
+              const SizedBox(height: 14),
+            ],
+
+            // 双语速发音胶囊按钮（正常发音 / 慢速跟读）
+            Wrap(
+              spacing: 10,
+              runSpacing: 8,
+              children: [
+                _AudioPillButton(
+                  icon: Icons.volume_up_rounded,
+                  label: '发音',
+                  onTap: () => _speak(item.word, slow: false),
+                ),
+                _AudioPillButton(
+                  icon: Icons.slow_motion_video_rounded,
+                  label: '慢速',
+                  onTap: () => _speak(item.word, slow: true),
+                ),
+              ],
+            ),
+
+            if (!_isRevealed) ...[
+              const SizedBox(height: 40),
+              InkWell(
+                borderRadius: BorderRadius.circular(16),
+                onTap: _revealCard,
+                child: Container(
+                  width: double.infinity,
+                  padding: const EdgeInsets.symmetric(
+                    vertical: 36,
+                    horizontal: 16,
+                  ),
+                  decoration: BoxDecoration(
+                    color: colorScheme.surfaceContainerLow,
+                    borderRadius: BorderRadius.circular(16),
+                    border: Border.all(color: colorScheme.outlineVariant),
+                  ),
+                  child: Column(
+                    children: [
+                      Icon(
+                        Icons.touch_app_rounded,
+                        size: 32,
                         color: colorScheme.primary,
                       ),
-                ),
-                const SizedBox(height: 12),
-                Text(
-                  item.meaning,
-                  style: Theme.of(context).textTheme.titleLarge,
-                  textAlign: TextAlign.center,
-                ),
-                if (item.exampleJp != null && item.exampleJp!.isNotEmpty) ...[
-                  const SizedBox(height: 20),
-                  const Divider(),
-                  const SizedBox(height: 10),
-                  Row(
-                    mainAxisAlignment: MainAxisAlignment.center,
-                    children: [
-                      Flexible(
-                        child: Text(
-                          item.exampleJp!,
-                          style: Theme.of(context).textTheme.bodyLarge,
-                          textAlign: TextAlign.center,
-                        ),
+                      const SizedBox(height: 10),
+                      Text(
+                        '点击此处或下方按钮查看完整词条',
+                        style: Theme.of(context).textTheme.bodyMedium?.copyWith(
+                              color: colorScheme.onSurfaceVariant,
+                            ),
                       ),
-                      IconButton(
+                    ],
+                  ),
+                ),
+              ),
+            ] else ...[
+              const SizedBox(height: 20),
+              const Divider(height: 1),
+              const SizedBox(height: 18),
+
+              // 释义区：词性 + 中文 + 日文释义（如有）
+              _MeaningRow(
+                tag: item.partOfSpeech != null && item.partOfSpeech!.isNotEmpty
+                    ? item.partOfSpeech!
+                    : '中文',
+                content: item.meaning,
+                isPrimary: true,
+              ),
+              if (item.meaningJp != null && item.meaningJp!.isNotEmpty) ...[
+                const SizedBox(height: 12),
+                _MeaningRow(
+                  tag: '日文',
+                  content: item.meaningJp!,
+                ),
+              ],
+
+              const SizedBox(height: 26),
+
+              // 参考例句区
+              _SectionTitle(
+                title: '参考例句',
+                trailing: item.exampleJp != null && item.exampleJp!.isNotEmpty
+                    ? IconButton(
                         tooltip: '朗读例句',
                         onPressed: () => _speak(item.exampleJp!),
                         icon: Icon(
                           Icons.volume_up_rounded,
                           color: colorScheme.primary,
                         ),
+                      )
+                    : null,
+              ),
+              const SizedBox(height: 10),
+              if (item.exampleJp != null && item.exampleJp!.isNotEmpty) ...[
+                Text(
+                  item.exampleJp!,
+                  style: Theme.of(context).textTheme.titleMedium?.copyWith(
+                        height: 1.5,
+                      ),
+                ),
+                if (item.exampleCn != null && item.exampleCn!.isNotEmpty) ...[
+                  const SizedBox(height: 8),
+                  Row(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      _MiniBadge(
+                        label: item.jlptLevel,
+                        background: colorScheme.primaryContainer,
+                        foreground: colorScheme.onPrimaryContainer,
+                      ),
+                      const SizedBox(width: 8),
+                      Expanded(
+                        child: Text(
+                          item.exampleCn!,
+                          style:
+                              Theme.of(context).textTheme.bodyMedium?.copyWith(
+                                    color: colorScheme.onSurfaceVariant,
+                                    height: 1.4,
+                                  ),
+                        ),
                       ),
                     ],
                   ),
-                  if (item.exampleCn != null && item.exampleCn!.isNotEmpty) ...[
-                    const SizedBox(height: 4),
-                    Text(
-                      item.exampleCn!,
-                      style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-                            color: colorScheme.onSurfaceVariant,
-                          ),
-                      textAlign: TextAlign.center,
-                    ),
-                  ],
                 ],
+              ] else ...[
+                Container(
+                  width: double.infinity,
+                  padding: const EdgeInsets.all(14),
+                  decoration: BoxDecoration(
+                    color: colorScheme.surfaceContainerLow,
+                    borderRadius: BorderRadius.circular(12),
+                  ),
+                  child: Text(
+                    '该词条暂未收录例句（下一步将支持批量补全与 AI 生成）。',
+                    style: Theme.of(context).textTheme.bodySmall?.copyWith(
+                          color: colorScheme.onSurfaceVariant,
+                        ),
+                  ),
+                ),
+              ],
+
+              // 记忆技巧区（有数据时自动展示）
+              if (item.memoryTip != null && item.memoryTip!.isNotEmpty) ...[
+                const SizedBox(height: 24),
+                const _SectionTitle(title: '记忆技巧'),
+                const SizedBox(height: 10),
+                Text(
+                  item.memoryTip!,
+                  style: Theme.of(context).textTheme.bodyLarge?.copyWith(
+                        height: 1.5,
+                      ),
+                ),
               ],
             ],
-          ),
+          ],
         ),
       ),
     );
@@ -275,7 +416,15 @@ class _VocabPageState extends ConsumerState<VocabPage> {
         height: 52,
         child: FilledButton(
           onPressed: _revealCard,
-          child: const Text('显示答案'),
+          style: FilledButton.styleFrom(
+            shape: RoundedRectangleBorder(
+              borderRadius: BorderRadius.circular(14),
+            ),
+          ),
+          child: const Text(
+            '显示答案',
+            style: TextStyle(fontSize: 16, fontWeight: FontWeight.bold),
+          ),
         ),
       );
     }
@@ -331,13 +480,13 @@ class _VocabPageState extends ConsumerState<VocabPage> {
           ),
           const SizedBox(height: 8),
           Text(
-            '新学 ${_stats.newWordsCount} 词 · 复习 ${_stats.reviewCount} 次',
+            '今日新学 ${_stats.newWordsCount} 词 · 复习 ${_stats.reviewCount} 次',
             style: Theme.of(context).textTheme.bodyMedium?.copyWith(
                   color: colorScheme.onSurfaceVariant,
                 ),
           ),
           const SizedBox(height: 24),
-          OutlinedButton.icon(
+          FilledButton.icon(
             onPressed: _loadData,
             icon: const Icon(Icons.refresh_rounded),
             label: const Text('再来一组 20 词'),
@@ -348,29 +497,152 @@ class _VocabPageState extends ConsumerState<VocabPage> {
   }
 }
 
-class _StatItem extends StatelessWidget {
-  const _StatItem({required this.label, required this.value});
+class _AudioPillButton extends StatelessWidget {
+  const _AudioPillButton({
+    required this.icon,
+    required this.label,
+    required this.onTap,
+  });
 
+  final IconData icon;
   final String label;
-  final String value;
+  final VoidCallback onTap;
 
   @override
   Widget build(BuildContext context) {
-    return Column(
-      mainAxisSize: MainAxisSize.min,
+    final colorScheme = Theme.of(context).colorScheme;
+
+    return OutlinedButton.icon(
+      onPressed: onTap,
+      icon: Icon(icon, size: 18),
+      label: Text(label),
+      style: OutlinedButton.styleFrom(
+        foregroundColor: colorScheme.onSurface,
+        backgroundColor: colorScheme.surfaceContainerLow,
+        side: BorderSide(color: colorScheme.outlineVariant),
+        padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
+        shape: const StadiumBorder(),
+      ),
+    );
+  }
+}
+
+class _MeaningRow extends StatelessWidget {
+  const _MeaningRow({
+    required this.tag,
+    required this.content,
+    this.isPrimary = false,
+  });
+
+  final String tag;
+  final String content;
+  final bool isPrimary;
+
+  @override
+  Widget build(BuildContext context) {
+    final colorScheme = Theme.of(context).colorScheme;
+
+    return Row(
+      crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        Text(
-          value,
-          style: Theme.of(context).textTheme.titleLarge?.copyWith(
-                fontWeight: FontWeight.bold,
-              ),
+        Container(
+          padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
+          decoration: BoxDecoration(
+            color: colorScheme.primaryContainer,
+            borderRadius: BorderRadius.circular(6),
+          ),
+          child: Text(
+            tag,
+            style: TextStyle(
+              fontSize: 12,
+              fontWeight: FontWeight.w600,
+              color: colorScheme.onPrimaryContainer,
+            ),
+          ),
         ),
-        const SizedBox(height: 2),
-        Text(
-          label,
-          style: Theme.of(context).textTheme.bodySmall,
+        const SizedBox(width: 10),
+        Expanded(
+          child: Text(
+            content,
+            style: isPrimary
+                ? Theme.of(context).textTheme.titleMedium?.copyWith(
+                      fontWeight: FontWeight.w600,
+                      height: 1.4,
+                    )
+                : Theme.of(context).textTheme.bodyLarge?.copyWith(height: 1.5),
+          ),
         ),
       ],
+    );
+  }
+}
+
+class _SectionTitle extends StatelessWidget {
+  const _SectionTitle({
+    required this.title,
+    this.trailing,
+  });
+
+  final String title;
+  final Widget? trailing;
+
+  @override
+  Widget build(BuildContext context) {
+    final colorScheme = Theme.of(context).colorScheme;
+
+    return Row(
+      mainAxisAlignment: MainAxisAlignment.spaceBetween,
+      children: [
+        Container(
+          padding: const EdgeInsets.only(bottom: 4),
+          decoration: BoxDecoration(
+            border: Border(
+              bottom: BorderSide(
+                color: colorScheme.primary,
+                width: 2.5,
+              ),
+            ),
+          ),
+          child: Text(
+            title,
+            style: Theme.of(context).textTheme.titleMedium?.copyWith(
+                  fontWeight: FontWeight.bold,
+                ),
+          ),
+        ),
+        if (trailing != null) trailing!,
+      ],
+    );
+  }
+}
+
+class _MiniBadge extends StatelessWidget {
+  const _MiniBadge({
+    required this.label,
+    required this.background,
+    required this.foreground,
+  });
+
+  final String label;
+  final Color background;
+  final Color foreground;
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
+      decoration: BoxDecoration(
+        color: background,
+        borderRadius: BorderRadius.circular(8),
+      ),
+      child: Text(
+        label,
+        style: TextStyle(
+          fontSize: 12,
+          fontWeight: FontWeight.w600,
+          color: foreground,
+        ),
+      ),
     );
   }
 }
