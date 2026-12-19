@@ -2,6 +2,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:nihongo_evolution/features/vocab/srs_calculator.dart';
 import 'package:nihongo_evolution/features/vocab/vocab_repository.dart';
+import 'package:nihongo_evolution/features/home/home_page.dart';
 
 class VocabPage extends ConsumerStatefulWidget {
   const VocabPage({super.key});
@@ -49,7 +50,8 @@ class _VocabPageState extends ConsumerState<VocabPage> {
     final repo = ref.read(vocabRepositoryProvider);
     final updatedProgress = await repo.submitReview(currentCard, rating);
     final updatedStats = await repo.getTodayStats();
-
+    ref.invalidate(homeDashboardProvider);
+    
     if (!mounted) return;
     setState(() {
       _queue.removeAt(0);

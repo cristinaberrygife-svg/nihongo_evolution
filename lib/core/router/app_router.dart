@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:nihongo_evolution/features/vocab/vocab_page.dart';
+import 'package:nihongo_evolution/features/home/home_page.dart';
 
 /// 全局路由 Provider
 final appRouterProvider = Provider<GoRouter>((ref) {
@@ -13,15 +14,11 @@ final appRouterProvider = Provider<GoRouter>((ref) {
           return _MainShellPage(navigationShell: navigationShell);
         },
         branches: [
-          StatefulShellBranch(
+                    StatefulShellBranch(
             routes: [
               GoRoute(
                 path: '/home',
-                builder: (context, state) => const _PlaceholderPage(
-                  title: '今日进化',
-                  subtitle: '每日复习概览与打卡进度将显示在这里',
-                  icon: Icons.home_rounded,
-                ),
+                builder: (context, state) => const HomePage(),
               ),
             ],
           ),
