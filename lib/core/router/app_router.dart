@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:nihongo_evolution/features/vocab/vocab_page.dart';
 import 'package:nihongo_evolution/features/home/home_page.dart';
+import 'package:nihongo_evolution/features/jlpt/jlpt_page.dart';
 
 /// 全局路由 Provider
 final appRouterProvider = Provider<GoRouter>((ref) {
@@ -46,11 +47,7 @@ final appRouterProvider = Provider<GoRouter>((ref) {
             routes: [
               GoRoute(
                 path: '/exam',
-                builder: (context, state) => const _PlaceholderPage(
-                  title: 'JLPT 模考',
-                  subtitle: 'N5-N1 真题模拟与错题本',
-                  icon: Icons.assignment_rounded,
-                ),
+                builder: (context, state) => const JlptPage(),
               ),
             ],
           ),
