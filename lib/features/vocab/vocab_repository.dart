@@ -6,22 +6,40 @@ import 'package:nihongo_evolution/core/database/app_database.dart';
 import 'package:nihongo_evolution/features/vocab/srs_calculator.dart';
 import 'package:nihongo_evolution/features/vocab/vocab_model.dart';
 import 'package:sqflite/sqflite.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
 typedef VocabList = List<VocabItem>;
 typedef ProgressMap = Map<int, VocabProgress>;
 
 /// 全局当前锁定的目标词书等级（默认 N5，可在词单页切换固定）
+/// 全局当前锁定的目标词书等级（默认 N5，会自动持久化到本地）
 class TargetLevelNotifier extends Notifier<String> {
-  @override
-  String build() => 'N5';
+  static const String _prefKey = 'locked_target_level';
 
-  void setLevel(String level) {
+  @override
+  String build() {
+    _loadSavedLevel();
+    return 'N5';
+  }
+
+  Future<void> _loadSavedLevel() async {
+    final prefs = await SharedPreferences.getInstance();
+    final saved = prefs.getString(_prefKey);
+    if (saved != null &&
+        VocabRepository.allLevels.contains(saved) &&
+        saved != state) {
+      state = saved;
+    }
+  }
+
+  Future<void> setLevel(String level) async {
     if (state != level) {
       state = level;
     }
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.setString(_prefKey, level);
   }
 }
-
 final targetLevelProvider = NotifierProvider<TargetLevelNotifier, String>(
   TargetLevelNotifier.new,
 );
