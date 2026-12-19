@@ -233,7 +233,7 @@ class _VocabPageState extends ConsumerState<VocabPage> {
             // 假名 + 罗马音（翻卡后显示，避免提前剧透读音）
             if (_isRevealed) ...[
               Text(
-                '$romaji'.isEmpty
+                romaji.isEmpty
                     ? item.reading
                     : '${item.reading} · $romaji',
                 style: Theme.of(context).textTheme.titleMedium?.copyWith(
@@ -610,7 +610,7 @@ class _SectionTitle extends StatelessWidget {
                 ),
           ),
         ),
-        if (trailing != null) trailing!,
+        ?trailing,
       ],
     );
   }

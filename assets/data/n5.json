@@ -6,7 +6,9 @@
     "meaning": "啊！，哦！",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "感叹词"
   },
   {
     "id": 10002,
@@ -15,7 +17,9 @@
     "meaning": "遇见，看见",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10003,
@@ -24,7 +28,9 @@
     "meaning": "蓝色",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10004,
@@ -33,7 +39,9 @@
     "meaning": "蓝色",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10005,
@@ -42,7 +50,9 @@
     "meaning": "红色",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10006,
@@ -51,7 +61,9 @@
     "meaning": "红色",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10007,
@@ -60,7 +72,9 @@
     "meaning": "明亮（指性格或天气）；开朗的",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10008,
@@ -69,7 +83,9 @@
     "meaning": "秋天（季节）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10009,
@@ -78,7 +94,9 @@
     "meaning": "开放，变得开放",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10010,
@@ -87,7 +105,9 @@
     "meaning": "打开 (v.t.)",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "一段动词"
   },
   {
     "id": 10011,
@@ -96,7 +116,9 @@
     "meaning": "举起，举起",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "一段动词"
   },
   {
     "id": 10012,
@@ -105,7 +127,9 @@
     "meaning": "早上",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10013,
@@ -114,7 +138,9 @@
     "meaning": "早餐",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10014,
@@ -123,7 +149,9 @@
     "meaning": "后天",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10015,
@@ -132,7 +160,9 @@
     "meaning": "脚；腿",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "名词"
   },
   {
     "id": 10016,
@@ -141,7 +171,9 @@
     "meaning": "明天",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10017,
@@ -150,7 +182,9 @@
     "meaning": "那里，那边，那个地方",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "代词"
   },
   {
     "id": 10018,
@@ -159,7 +193,9 @@
     "meaning": "玩；愉快地度过时光；出去玩",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10019,
@@ -168,7 +204,9 @@
     "meaning": "温暖",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "④",
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10020,
@@ -177,7 +215,9 @@
     "meaning": "头",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10021,
@@ -186,7 +226,9 @@
     "meaning": "新的",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "④",
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10022,
@@ -195,7 +237,9 @@
     "meaning": "这边（礼貌）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "代词"
   },
   {
     "id": 10023,
@@ -204,7 +248,9 @@
     "meaning": "热（指天气）、温暖",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10024,
@@ -213,7 +259,9 @@
     "meaning": "热（物体）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10025,
@@ -222,7 +270,9 @@
     "meaning": "善良、热情、厚重、深沉",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10026,
@@ -231,7 +281,9 @@
     "meaning": "在那儿",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "代词"
   },
   {
     "id": 10027,
@@ -240,7 +292,9 @@
     "meaning": "之后（后来）；将来;其余的部分;从那时起",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10028,
@@ -249,7 +303,9 @@
     "meaning": "你",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "代词"
   },
   {
     "id": 10029,
@@ -258,7 +314,9 @@
     "meaning": "（我的）哥哥（谦虚的）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10030,
@@ -267,7 +325,9 @@
     "meaning": "（我的）姐姐（谦卑的）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10031,
@@ -276,7 +336,9 @@
     "meaning": "公寓（简称）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10032,
@@ -285,7 +347,9 @@
     "meaning": "那边；就那样，那样；嗯...",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "连体词"
   },
   {
     "id": 10033,
@@ -294,7 +358,9 @@
     "meaning": "洗澡，淋浴",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "一段动词"
   },
   {
     "id": 10034,
@@ -303,7 +369,9 @@
     "meaning": "危险的，危急的",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10035,
@@ -312,7 +380,9 @@
     "meaning": "慷慨、甜蜜",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10036,
@@ -321,7 +391,9 @@
     "meaning": "不太；盈余",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10037,
@@ -330,7 +402,9 @@
     "meaning": "雨",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10038,
@@ -339,7 +413,9 @@
     "meaning": "（硬）糖果",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10039,
@@ -348,7 +424,9 @@
     "meaning": "洗",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10040,
@@ -357,7 +435,9 @@
     "meaning": "成为、拥有",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10041,
@@ -366,7 +446,9 @@
     "meaning": "成为、拥有",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10042,
@@ -375,7 +457,9 @@
     "meaning": "走路",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10043,
@@ -384,7 +468,9 @@
     "meaning": "那个（那边）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "代词"
   },
   {
     "id": 10044,
@@ -393,7 +479,9 @@
     "meaning": "好",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": null
   },
   {
     "id": 10045,
@@ -402,7 +490,9 @@
     "meaning": "不，一点也不",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "感叹词"
   },
   {
     "id": 10046,
@@ -411,7 +501,9 @@
     "meaning": "说",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10047,
@@ -420,7 +512,9 @@
     "meaning": "房子，家",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10048,
@@ -429,7 +523,9 @@
     "meaning": "怎样，以什么方式",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "副词"
   },
   {
     "id": 10049,
@@ -438,7 +534,9 @@
     "meaning": "去",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10050,
@@ -447,7 +545,9 @@
     "meaning": "多少、几岁",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "副词"
   },
   {
     "id": 10051,
@@ -456,7 +556,9 @@
     "meaning": "多少，多少",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "名词"
   },
   {
     "id": 10052,
@@ -465,7 +567,9 @@
     "meaning": "池塘",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10053,
@@ -474,7 +578,9 @@
     "meaning": "医生；医生",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10054,
@@ -483,7 +589,9 @@
     "meaning": "椅子",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10055,
@@ -492,7 +600,9 @@
     "meaning": "忙（人、天）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "④",
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10056,
@@ -501,7 +611,9 @@
     "meaning": "伤害；痛苦;酸痛",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10057,
@@ -510,7 +622,9 @@
     "meaning": "一",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "接头词"
   },
   {
     "id": 10058,
@@ -519,7 +633,9 @@
     "meaning": "一天（持续时间）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "④",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10059,
@@ -528,7 +644,9 @@
     "meaning": "最好的（最多）、第一、第一",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10060,
@@ -537,7 +655,9 @@
     "meaning": "当",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "代词"
   },
   {
     "id": 10061,
@@ -546,7 +666,9 @@
     "meaning": "五天；该月的第五天",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10062,
@@ -555,7 +677,9 @@
     "meaning": "在一起",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10063,
@@ -564,7 +688,9 @@
     "meaning": "五件事",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10064,
@@ -573,7 +699,9 @@
     "meaning": "总是，通常，每次，从不（带否定动词）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "副词"
   },
   {
     "id": 10065,
@@ -582,7 +710,9 @@
     "meaning": "狗",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10066,
@@ -591,7 +721,9 @@
     "meaning": "现在",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10067,
@@ -600,7 +732,9 @@
     "meaning": "意义，重要性",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名·サ变"
   },
   {
     "id": 10068,
@@ -609,7 +743,9 @@
     "meaning": "妹妹（卑微）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "④",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10069,
@@ -618,7 +754,9 @@
     "meaning": "不愉快的, 令人厌恶的, 不愉快的",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "な形容词"
   },
   {
     "id": 10070,
@@ -627,7 +765,9 @@
     "meaning": "入口",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10071,
@@ -636,7 +776,9 @@
     "meaning": "（谦卑）成为（有生命）、存在",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "一段动词"
   },
   {
     "id": 10072,
@@ -645,7 +787,9 @@
     "meaning": "需要",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10073,
@@ -654,7 +798,9 @@
     "meaning": "放入",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "一段动词"
   },
   {
     "id": 10074,
@@ -663,7 +809,9 @@
     "meaning": "颜色",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10075,
@@ -672,7 +820,9 @@
     "meaning": "各种",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "な形容词"
   },
   {
     "id": 10076,
@@ -681,7 +831,9 @@
     "meaning": "上面（上面、上面等）、在上面、在上面",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10077,
@@ -690,7 +842,9 @@
     "meaning": "后面，后面，后面",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10078,
@@ -699,7 +853,9 @@
     "meaning": "薄弱的",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10079,
@@ -708,7 +864,9 @@
     "meaning": "一首歌",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10080,
@@ -717,7 +875,9 @@
     "meaning": "唱歌",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10081,
@@ -726,7 +886,9 @@
     "meaning": "家;房子;我的地方",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "名词"
   },
   {
     "id": 10082,
@@ -735,7 +897,9 @@
     "meaning": "出生",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "一段动词"
   },
   {
     "id": 10083,
@@ -744,7 +908,9 @@
     "meaning": "大海、沙滩",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10084,
@@ -753,7 +919,9 @@
     "meaning": "出售（v.t.）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10085,
@@ -762,7 +930,9 @@
     "meaning": "吵闹；烦人的",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10086,
@@ -771,7 +941,9 @@
     "meaning": "外套，夹克",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10087,
@@ -780,7 +952,9 @@
     "meaning": "一幅画；一张图片；一张图",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10088,
@@ -789,7 +963,9 @@
     "meaning": "电影，电影",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10089,
@@ -798,7 +974,9 @@
     "meaning": "电影院, 电影院",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10090,
@@ -807,7 +985,9 @@
     "meaning": "英语（语言）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10091,
@@ -816,7 +996,9 @@
     "meaning": "是的",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "感叹词"
   },
   {
     "id": 10092,
@@ -825,7 +1007,9 @@
     "meaning": "车站",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10093,
@@ -834,7 +1018,9 @@
     "meaning": "电梯",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10094,
@@ -843,7 +1029,9 @@
     "meaning": "日元",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10095,
@@ -852,7 +1040,9 @@
     "meaning": "铅笔",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10096,
@@ -861,7 +1051,9 @@
     "meaning": "尊贵的~（敬语）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10097,
@@ -870,7 +1062,9 @@
     "meaning": "美味的，美味的",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10098,
@@ -879,7 +1073,9 @@
     "meaning": "许多；有很多",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10099,
@@ -888,7 +1084,9 @@
     "meaning": "大，大",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10100,
@@ -897,7 +1095,9 @@
     "meaning": "大",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "连体词"
   },
   {
     "id": 10101,
@@ -906,7 +1106,9 @@
     "meaning": "很多人",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10102,
@@ -915,7 +1117,9 @@
     "meaning": "母亲（正式）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10103,
@@ -924,7 +1128,9 @@
     "meaning": "糖果、糖果、零食",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10104,
@@ -933,7 +1139,9 @@
     "meaning": "钱",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10105,
@@ -942,7 +1150,9 @@
     "meaning": "起床（例如，从睡眠中起床）；发生",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "一段动词"
   },
   {
     "id": 10106,
@@ -951,7 +1161,9 @@
     "meaning": "放;铺设；放置",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10107,
@@ -960,7 +1172,9 @@
     "meaning": "（别人的）妻子（尊敬的）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10108,
@@ -969,7 +1183,9 @@
     "meaning": "清酒；酒精",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "名词"
   },
   {
     "id": 10109,
@@ -978,7 +1194,9 @@
     "meaning": "盘子，盘子",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "名词"
   },
   {
     "id": 10110,
@@ -987,7 +1205,9 @@
     "meaning": "叔叔，中年男子",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "名词"
   },
   {
     "id": 10111,
@@ -996,7 +1216,9 @@
     "meaning": "祖父，男性老年人",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "名词"
   },
   {
     "id": 10112,
@@ -1005,7 +1227,9 @@
     "meaning": "教导、告知、指导",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "一段动词"
   },
   {
     "id": 10113,
@@ -1014,7 +1238,9 @@
     "meaning": "推、按、盖章（例如护照）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10114,
@@ -1023,7 +1249,9 @@
     "meaning": "慢； （迟到）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10115,
@@ -1032,7 +1260,9 @@
     "meaning": "（绿）茶",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10116,
@@ -1041,7 +1271,9 @@
     "meaning": "厕所，洗手间，浴室（字面意思是洗手的地方）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10117,
@@ -1050,7 +1282,9 @@
     "meaning": "父亲（正式）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10118,
@@ -1059,7 +1293,9 @@
     "meaning": "弟弟",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "④",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10119,
@@ -1068,7 +1304,9 @@
     "meaning": "男人，男性",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10120,
@@ -1077,7 +1315,9 @@
     "meaning": "男孩",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "惯用语"
   },
   {
     "id": 10121,
@@ -1086,7 +1326,9 @@
     "meaning": "前天",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10122,
@@ -1095,7 +1337,9 @@
     "meaning": "前年",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "名词"
   },
   {
     "id": 10123,
@@ -1104,7 +1348,9 @@
     "meaning": "成人",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10124,
@@ -1113,7 +1359,9 @@
     "meaning": "胃",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10125,
@@ -1122,7 +1370,9 @@
     "meaning": "相同的，相同的",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "な形容词"
   },
   {
     "id": 10126,
@@ -1131,7 +1381,9 @@
     "meaning": "（别人的）哥哥（正式）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10127,
@@ -1140,7 +1392,9 @@
     "meaning": "姐姐（正式）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10128,
@@ -1149,7 +1403,9 @@
     "meaning": "阿姨",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "名词"
   },
   {
     "id": 10129,
@@ -1158,7 +1414,9 @@
     "meaning": "祖母，女老年人",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "名词"
   },
   {
     "id": 10130,
@@ -1167,7 +1425,9 @@
     "meaning": "洗澡",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10131,
@@ -1176,7 +1436,9 @@
     "meaning": "盒饭",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10132,
@@ -1185,7 +1447,9 @@
     "meaning": "学习，致力于记忆，记住，记住",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "一段动词"
   },
   {
     "id": 10133,
@@ -1194,7 +1458,9 @@
     "meaning": "警察（友好用语）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "名词"
   },
   {
     "id": 10134,
@@ -1203,7 +1469,9 @@
     "meaning": "重；严重的",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10135,
@@ -1212,7 +1480,9 @@
     "meaning": "有趣的，有趣的",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "④",
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10136,
@@ -1221,7 +1491,9 @@
     "meaning": "游泳",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10137,
@@ -1230,7 +1502,9 @@
     "meaning": "下车",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "一段动词"
   },
   {
     "id": 10138,
@@ -1239,7 +1513,9 @@
     "meaning": "结束，结束",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10139,
@@ -1248,7 +1524,9 @@
     "meaning": "音乐",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10140,
@@ -1257,7 +1535,9 @@
     "meaning": "女人，女性",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10141,
@@ -1266,7 +1546,9 @@
     "meaning": "女孩",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "惯用语"
   },
   {
     "id": 10142,
@@ -1275,7 +1557,9 @@
     "meaning": "发生次数计数器（〜次）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "量词"
   },
   {
     "id": 10143,
@@ -1284,7 +1568,9 @@
     "meaning": "建筑物楼层的柜台",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10144,
@@ -1293,7 +1579,9 @@
     "meaning": "外国；国外",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10145,
@@ -1302,7 +1590,9 @@
     "meaning": "外国人",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "④",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10146,
@@ -1311,7 +1601,9 @@
     "meaning": "公司，公司",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10147,
@@ -1320,7 +1612,9 @@
     "meaning": "楼梯",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10148,
@@ -1329,7 +1623,9 @@
     "meaning": "购物",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名·サ变"
   },
   {
     "id": 10149,
@@ -1338,7 +1634,9 @@
     "meaning": "买",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10150,
@@ -1347,7 +1645,9 @@
     "meaning": "归还某物",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10151,
@@ -1356,7 +1656,9 @@
     "meaning": "回去，回家，回来",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10152,
@@ -1365,7 +1667,9 @@
     "meaning": "脸（身体的一部分）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10153,
@@ -1374,7 +1678,9 @@
     "meaning": "它需要（时间、金钱）（v.i.）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10154,
@@ -1383,7 +1689,9 @@
     "meaning": "一把锁；一把钥匙",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10155,
@@ -1392,7 +1700,9 @@
     "meaning": "写",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10156,
@@ -1401,7 +1711,9 @@
     "meaning": "学生",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10157,
@@ -1410,7 +1722,9 @@
     "meaning": "（数）月",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "量词"
   },
   {
     "id": 10158,
@@ -1419,7 +1733,9 @@
     "meaning": "戴上（例如眼镜）；悬挂（例如，挂在墙上）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "一段动词"
   },
   {
     "id": 10159,
@@ -1428,7 +1744,9 @@
     "meaning": "拨打/呼叫（例如，电话）；坐下来",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "一段动词"
   },
   {
     "id": 10160,
@@ -1437,7 +1755,9 @@
     "meaning": "雨伞，阳伞",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10161,
@@ -1446,7 +1766,9 @@
     "meaning": "借出",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10162,
@@ -1455,7 +1777,9 @@
     "meaning": "风，微风",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10163,
@@ -1464,7 +1788,9 @@
     "meaning": "感冒、流感",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10164,
@@ -1473,7 +1799,9 @@
     "meaning": "-- honorific form for 人 (ひと) --; way of doing",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10165,
@@ -1482,7 +1810,9 @@
     "meaning": "家庭，家庭成员",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10166,
@@ -1491,7 +1821,9 @@
     "meaning": "片假名",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10167,
@@ -1500,7 +1832,9 @@
     "meaning": "一年中的月份",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10168,
@@ -1509,7 +1843,9 @@
     "meaning": "一所学校",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10169,
@@ -1518,7 +1854,9 @@
     "meaning": "杯子",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10170,
@@ -1527,7 +1865,9 @@
     "meaning": "家；家庭",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10171,
@@ -1536,7 +1876,9 @@
     "meaning": "角落（例如桌子、人行道）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10172,
@@ -1545,7 +1887,9 @@
     "meaning": "袋子、篮子",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "名·サ变"
   },
   {
     "id": 10173,
@@ -1554,7 +1898,9 @@
     "meaning": "（花）花瓶",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10174,
@@ -1563,7 +1909,9 @@
     "meaning": "戴、戴上（例如，头上戴帽子）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10175,
@@ -1572,7 +1920,9 @@
     "meaning": "纸",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10176,
@@ -1581,7 +1931,9 @@
     "meaning": "相机",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10177,
@@ -1590,7 +1942,9 @@
     "meaning": "星期二",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10178,
@@ -1599,7 +1953,9 @@
     "meaning": "辛辣；咸的",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10179,
@@ -1608,7 +1964,9 @@
     "meaning": "身体；健康",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10180,
@@ -1617,7 +1975,9 @@
     "meaning": "借、欠",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "一段动词"
   },
   {
     "id": 10181,
@@ -1626,7 +1986,9 @@
     "meaning": "感觉",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "接尾词"
   },
   {
     "id": 10182,
@@ -1635,7 +1997,9 @@
     "meaning": "轻微的、不严重的、轻微的",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10183,
@@ -1644,7 +2008,9 @@
     "meaning": "咖喱（咖喱和米饭的缩写）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10184,
@@ -1653,7 +2019,9 @@
     "meaning": "日历",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10185,
@@ -1662,7 +2030,9 @@
     "meaning": "河",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "名词"
   },
   {
     "id": 10186,
@@ -1671,7 +2041,9 @@
     "meaning": "〜侧面",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10187,
@@ -1680,7 +2052,9 @@
     "meaning": "可爱的，可爱的",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10188,
@@ -1689,7 +2063,9 @@
     "meaning": "汉字；汉字",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10189,
@@ -1698,7 +2074,9 @@
     "meaning": "树, 木头, 木材",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10190,
@@ -1707,7 +2085,9 @@
     "meaning": "黄色",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10191,
@@ -1716,7 +2096,9 @@
     "meaning": "黄色",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10192,
@@ -1725,7 +2107,9 @@
     "meaning": "消失，消失",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "一段动词"
   },
   {
     "id": 10193,
@@ -1734,7 +2118,9 @@
     "meaning": "去听、去听、去问",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10194,
@@ -1743,7 +2129,9 @@
     "meaning": "北",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10195,
@@ -1752,7 +2140,9 @@
     "meaning": "吉他",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10196,
@@ -1761,7 +2151,9 @@
     "meaning": "肮脏的，不洁的，肮脏的",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10197,
@@ -1770,7 +2162,9 @@
     "meaning": "咖啡馆",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10198,
@@ -1779,7 +2173,9 @@
     "meaning": "邮政（邮资）邮票",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10199,
@@ -1788,7 +2184,9 @@
     "meaning": "一张票",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10200,
@@ -1797,7 +2195,9 @@
     "meaning": "昨天",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10201,
@@ -1806,7 +2206,9 @@
     "meaning": "九",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "な形容词"
   },
   {
     "id": 10202,
@@ -1815,7 +2217,9 @@
     "meaning": "牛肉",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10203,
@@ -1824,7 +2228,9 @@
     "meaning": "牛奶",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10204,
@@ -1833,7 +2239,9 @@
     "meaning": "今天，这一天",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10205,
@@ -1842,7 +2250,9 @@
     "meaning": "课堂",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10206,
@@ -1851,7 +2261,9 @@
     "meaning": "兄弟姐妹（卑微的），兄弟姐妹",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10207,
@@ -1860,7 +2272,9 @@
     "meaning": "去年",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10208,
@@ -1869,7 +2283,9 @@
     "meaning": "不喜欢",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "な形容词"
   },
   {
     "id": 10209,
@@ -1878,7 +2294,9 @@
     "meaning": "切割；挂断（电话）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10210,
@@ -1887,7 +2305,9 @@
     "meaning": "穿上（腰部以上的衣服）；穿",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "一段动词"
   },
   {
     "id": 10211,
@@ -1896,7 +2316,9 @@
     "meaning": "漂亮、干净、整洁",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "な形容词"
   },
   {
     "id": 10212,
@@ -1905,7 +2327,9 @@
     "meaning": "(缩写) 公斤 (kg)",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": null
   },
   {
     "id": 10213,
@@ -1914,7 +2338,9 @@
     "meaning": "（缩写）公斤（公里）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": null
   },
   {
     "id": 10214,
@@ -1923,7 +2349,9 @@
     "meaning": "银行",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10215,
@@ -1932,7 +2360,9 @@
     "meaning": "周五",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10216,
@@ -1941,7 +2371,9 @@
     "meaning": "九",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10217,
@@ -1950,7 +2382,9 @@
     "meaning": "医学",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10218,
@@ -1959,7 +2393,9 @@
     "meaning": "（用te形式动词）请为我做",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "惯用语"
   },
   {
     "id": 10219,
@@ -1968,7 +2404,9 @@
     "meaning": "水果",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10220,
@@ -1977,7 +2415,9 @@
     "meaning": "职位空缺；嘴",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10221,
@@ -1986,7 +2426,9 @@
     "meaning": "鞋子，鞋类",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10222,
@@ -1995,7 +2437,9 @@
     "meaning": "袜子",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10223,
@@ -2004,7 +2448,9 @@
     "meaning": "国家；原产地",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10224,
@@ -2013,7 +2459,9 @@
     "meaning": "多云天气, 多云天气",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10225,
@@ -2022,7 +2470,9 @@
     "meaning": "变得多云，变得暗淡",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10226,
@@ -2031,7 +2481,9 @@
     "meaning": "黑暗，阴沉",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10227,
@@ -2040,7 +2492,9 @@
     "meaning": "大约（数量）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": null
   },
   {
     "id": 10228,
@@ -2049,7 +2503,9 @@
     "meaning": "一个班级",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10229,
@@ -2058,7 +2514,9 @@
     "meaning": "克",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "名词"
   },
   {
     "id": 10230,
@@ -2067,7 +2525,9 @@
     "meaning": "来",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "カ变动词"
   },
   {
     "id": 10231,
@@ -2076,7 +2536,9 @@
     "meaning": "汽车，车辆",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10232,
@@ -2085,7 +2547,9 @@
     "meaning": "黑色",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10233,
@@ -2094,7 +2558,9 @@
     "meaning": "黑色；黑暗",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10234,
@@ -2103,7 +2569,9 @@
     "meaning": "警察",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10235,
@@ -2112,7 +2580,9 @@
     "meaning": "今天早上",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10236,
@@ -2121,7 +2591,9 @@
     "meaning": "擦除、删除、关闭电源",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10237,
@@ -2130,7 +2602,9 @@
     "meaning": "精彩；足够的，可以忍受的",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "な形容词"
   },
   {
     "id": 10238,
@@ -2139,7 +2613,9 @@
     "meaning": "结婚（结婚）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名·サ变"
   },
   {
     "id": 10239,
@@ -2148,7 +2624,9 @@
     "meaning": "星期一",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10240,
@@ -2157,7 +2635,9 @@
     "meaning": "入口（房屋或建筑物的）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10241,
@@ -2166,7 +2646,9 @@
     "meaning": "健康（y），精力充沛",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "な形容词"
   },
   {
     "id": 10242,
@@ -2175,7 +2657,9 @@
     "meaning": "小件物品柜台（例如水果、杯子）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "量词"
   },
   {
     "id": 10243,
@@ -2184,7 +2668,9 @@
     "meaning": "五",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "接头词"
   },
   {
     "id": 10244,
@@ -2193,7 +2679,9 @@
     "meaning": "词、语言",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10245,
@@ -2202,7 +2690,9 @@
     "meaning": "一个公园",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10246,
@@ -2211,7 +2701,9 @@
     "meaning": "交叉点",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10247,
@@ -2220,7 +2712,9 @@
     "meaning": "红茶",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10248,
@@ -2229,7 +2723,9 @@
     "meaning": "警察岗亭",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10249,
@@ -2238,7 +2734,9 @@
     "meaning": "声音",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10250,
@@ -2247,7 +2745,9 @@
     "meaning": "外套；球场（例如网球）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10251,
@@ -2256,7 +2756,9 @@
     "meaning": "咖啡",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10252,
@@ -2265,7 +2767,9 @@
     "meaning": "这里，这个地方",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "代词"
   },
   {
     "id": 10253,
@@ -2274,7 +2778,9 @@
     "meaning": "下午，P.M.",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10254,
@@ -2283,7 +2789,9 @@
     "meaning": "九天；该月的第九天",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "④",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10255,
@@ -2292,7 +2800,9 @@
     "meaning": "九件事",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10256,
@@ -2301,7 +2811,9 @@
     "meaning": "早上，A.M.",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10257,
@@ -2310,7 +2822,9 @@
     "meaning": "回答，答复",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "一段动词"
   },
   {
     "id": 10258,
@@ -2319,7 +2833,9 @@
     "meaning": "这个人（有礼貌）；这边（礼貌）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "代词"
   },
   {
     "id": 10259,
@@ -2328,7 +2844,9 @@
     "meaning": "这个人；这个方向；这边",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "代词"
   },
   {
     "id": 10260,
@@ -2337,7 +2855,9 @@
     "meaning": "一个玻璃杯；一杯",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10261,
@@ -2346,7 +2866,9 @@
     "meaning": "今年",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10262,
@@ -2355,7 +2877,9 @@
     "meaning": "语言;字）;表达式",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10263,
@@ -2364,7 +2888,9 @@
     "meaning": "儿童",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10264,
@@ -2373,7 +2899,9 @@
     "meaning": "这个",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "连体词"
   },
   {
     "id": 10265,
@@ -2382,7 +2910,9 @@
     "meaning": "米饭（煮熟的）；餐",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10266,
@@ -2391,7 +2921,9 @@
     "meaning": "复制",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": null
   },
   {
     "id": 10267,
@@ -2400,7 +2932,9 @@
     "meaning": "受到困扰，遇到困难",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10268,
@@ -2409,7 +2943,9 @@
     "meaning": "这个",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "代词"
   },
   {
     "id": 10269,
@@ -2418,7 +2954,9 @@
     "meaning": "大约、大约、大约（时间）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": null
   },
   {
     "id": 10270,
@@ -2427,7 +2965,9 @@
     "meaning": "这个月",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10271,
@@ -2436,7 +2976,9 @@
     "meaning": "这周",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10272,
@@ -2445,7 +2987,9 @@
     "meaning": "这样，这样",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "连体词"
   },
   {
     "id": 10273,
@@ -2454,7 +2998,9 @@
     "meaning": "今晚，这个晚上",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10274,
@@ -2463,7 +3009,9 @@
     "meaning": "现在来吧，好吧",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "感叹词"
   },
   {
     "id": 10275,
@@ -2472,7 +3020,9 @@
     "meaning": "〜岁",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "量词"
   },
   {
     "id": 10276,
@@ -2481,7 +3031,9 @@
     "meaning": "钱包",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10277,
@@ -2490,7 +3042,9 @@
     "meaning": "鱼",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10278,
@@ -2499,7 +3053,9 @@
     "meaning": "未来；最近的、以前的",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10279,
@@ -2508,7 +3064,9 @@
     "meaning": "开花",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10280,
@@ -2517,7 +3075,9 @@
     "meaning": "论文；组成",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名·サ变"
   },
   {
     "id": 10281,
@@ -2526,7 +3086,9 @@
     "meaning": "举起（伸出）手，举起（例如，雨伞）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10282,
@@ -2535,7 +3097,9 @@
     "meaning": "书籍柜台",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "量词"
   },
   {
     "id": 10283,
@@ -2544,7 +3108,9 @@
     "meaning": "杂志、期刊",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10284,
@@ -2553,7 +3119,9 @@
     "meaning": "糖",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10285,
@@ -2562,7 +3130,9 @@
     "meaning": "冷（指天气）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10286,
@@ -2571,7 +3141,9 @@
     "meaning": "后年",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10287,
@@ -2580,7 +3152,9 @@
     "meaning": "先生~女士~",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "接尾词"
   },
   {
     "id": 10288,
@@ -2589,7 +3163,9 @@
     "meaning": "三",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "接尾词"
   },
   {
     "id": 10289,
@@ -2598,7 +3174,9 @@
     "meaning": "散步，漫步",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名·サ变"
   },
   {
     "id": 10290,
@@ -2607,7 +3185,9 @@
     "meaning": "四",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10291,
@@ -2616,7 +3196,9 @@
     "meaning": "〜点（时间）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "接尾词"
   },
   {
     "id": 10292,
@@ -2625,7 +3207,9 @@
     "meaning": "盐",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10293,
@@ -2634,7 +3218,9 @@
     "meaning": "然而；但是",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "连词"
   },
   {
     "id": 10294,
@@ -2643,7 +3229,9 @@
     "meaning": "时间",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10295,
@@ -2652,7 +3240,9 @@
     "meaning": "〜小时",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10296,
@@ -2661,7 +3251,9 @@
     "meaning": "工作、工作、职业、就业",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名·サ变"
   },
   {
     "id": 10297,
@@ -2670,7 +3262,9 @@
     "meaning": "字典",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10298,
@@ -2679,7 +3273,9 @@
     "meaning": "安静，平静",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "な形容词"
   },
   {
     "id": 10299,
@@ -2688,7 +3284,9 @@
     "meaning": "在下，在下，在下",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10300,
@@ -2697,7 +3295,9 @@
     "meaning": "七",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10301,
@@ -2706,7 +3306,9 @@
     "meaning": "问题，询问",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名·サ变"
   },
   {
     "id": 10302,
@@ -2715,7 +3317,9 @@
     "meaning": "自行车",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10303,
@@ -2724,7 +3328,9 @@
     "meaning": "汽车",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10304,
@@ -2733,7 +3339,9 @@
     "meaning": "去死",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10305,
@@ -2742,7 +3350,9 @@
     "meaning": "字典",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10306,
@@ -2751,7 +3361,9 @@
     "meaning": "我自己，我自己",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "代词"
   },
   {
     "id": 10307,
@@ -2760,7 +3372,9 @@
     "meaning": "关闭，关闭",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10308,
@@ -2769,7 +3383,9 @@
     "meaning": "关闭，关闭",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "一段动词"
   },
   {
     "id": 10309,
@@ -2778,7 +3394,9 @@
     "meaning": "打结，系紧，拉紧",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "一段动词"
   },
   {
     "id": 10310,
@@ -2787,7 +3405,9 @@
     "meaning": "好吧，那么",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": null
   },
   {
     "id": 10311,
@@ -2796,7 +3416,9 @@
     "meaning": "一张图片；一张照片",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10312,
@@ -2805,7 +3427,9 @@
     "meaning": "衬衫",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10313,
@@ -2814,7 +3438,9 @@
     "meaning": "淋浴",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10314,
@@ -2823,7 +3449,9 @@
     "meaning": "十",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10315,
@@ -2832,7 +3460,9 @@
     "meaning": "期间，同时",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "接尾词"
   },
   {
     "id": 10316,
@@ -2841,7 +3471,9 @@
     "meaning": "〜周",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10317,
@@ -2850,7 +3482,9 @@
     "meaning": "（学校的）一个班级",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名·サ变"
   },
   {
     "id": 10318,
@@ -2859,7 +3493,9 @@
     "meaning": "作业",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10319,
@@ -2868,7 +3504,9 @@
     "meaning": "擅长，熟练",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "な形容词"
   },
   {
     "id": 10320,
@@ -2877,7 +3515,9 @@
     "meaning": "坚固、坚固、耐用",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "な形容词"
   },
   {
     "id": 10321,
@@ -2886,7 +3526,9 @@
     "meaning": "酱油",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10322,
@@ -2895,7 +3537,9 @@
     "meaning": "食堂、食堂",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10323,
@@ -2904,7 +3548,9 @@
     "meaning": "知道、理解",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10324,
@@ -2913,7 +3559,9 @@
     "meaning": "白色",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10325,
@@ -2922,7 +3570,9 @@
     "meaning": "白色",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10326,
@@ -2931,7 +3581,9 @@
     "meaning": "人柜台",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "接尾词"
   },
   {
     "id": 10327,
@@ -2940,7 +3592,9 @@
     "meaning": "报纸",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10328,
@@ -2949,7 +3603,9 @@
     "meaning": "星期三",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10329,
@@ -2958,7 +3614,9 @@
     "meaning": "吸气，吸吮",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10330,
@@ -2967,7 +3625,9 @@
     "meaning": "裙子",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10331,
@@ -2976,7 +3636,9 @@
     "meaning": "喜欢、喜爱、爱",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "な形容词"
   },
   {
     "id": 10332,
@@ -2985,7 +3647,9 @@
     "meaning": "过去；超过，〜太多",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "名词"
   },
   {
     "id": 10333,
@@ -2994,7 +3658,9 @@
     "meaning": "一点；一些",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10334,
@@ -3003,7 +3669,9 @@
     "meaning": "立即，很快",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "副词"
   },
   {
     "id": 10335,
@@ -3012,7 +3680,9 @@
     "meaning": "很少，很少",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "副词"
   },
   {
     "id": 10336,
@@ -3021,7 +3691,9 @@
     "meaning": "凉爽、清爽（指天气）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10337,
@@ -3030,7 +3702,9 @@
     "meaning": "一次",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "接尾词"
   },
   {
     "id": 10338,
@@ -3039,7 +3713,9 @@
     "meaning": "加热器（点燃：炉子）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10339,
@@ -3048,7 +3724,9 @@
     "meaning": "勺子",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10340,
@@ -3057,7 +3735,9 @@
     "meaning": "运动",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10341,
@@ -3066,7 +3746,9 @@
     "meaning": "裤子",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10342,
@@ -3075,7 +3757,9 @@
     "meaning": "居住，居住在",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10343,
@@ -3084,7 +3768,9 @@
     "meaning": "去做，尝试；佩戴小物品（例如领带、手表等）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "サ变动词"
   },
   {
     "id": 10344,
@@ -3093,7 +3779,9 @@
     "meaning": "坐",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10345,
@@ -3102,7 +3790,9 @@
     "meaning": "（的）身高、身材",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10346,
@@ -3111,7 +3801,9 @@
     "meaning": "学生；瞳孔",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10347,
@@ -3120,7 +3812,9 @@
     "meaning": "毛衣",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10348,
@@ -3129,7 +3823,9 @@
     "meaning": "肥皂",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10349,
@@ -3138,7 +3834,9 @@
     "meaning": "男士西装",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10350,
@@ -3147,7 +3845,9 @@
     "meaning": "狭窄；不宽敞",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10351,
@@ -3156,7 +3856,9 @@
     "meaning": "零",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10352,
@@ -3165,7 +3867,9 @@
     "meaning": "千",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10353,
@@ -3174,7 +3878,9 @@
     "meaning": "上个月",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10354,
@@ -3183,7 +3889,9 @@
     "meaning": "上周",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10355,
@@ -3192,7 +3900,9 @@
     "meaning": "教师、教授；掌握;医生",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10356,
@@ -3201,7 +3911,9 @@
     "meaning": "洗涤、洗衣服",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名·サ变"
   },
   {
     "id": 10357,
@@ -3210,7 +3922,9 @@
     "meaning": "全部，全部，整个",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10358,
@@ -3219,7 +3933,9 @@
     "meaning": "是的；看来，情况确实如此",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": null
   },
   {
     "id": 10359,
@@ -3228,7 +3944,9 @@
     "meaning": "清洁、扫地",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名·サ变"
   },
   {
     "id": 10360,
@@ -3237,7 +3955,9 @@
     "meaning": "并且，像那样",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": null
   },
   {
     "id": 10361,
@@ -3246,7 +3966,9 @@
     "meaning": "那个地方，那里；底部、鞋底",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "代词"
   },
   {
     "id": 10362,
@@ -3255,7 +3977,9 @@
     "meaning": "在那儿",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "代词"
   },
   {
     "id": 10363,
@@ -3264,7 +3988,9 @@
     "meaning": "在那儿",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "代词"
   },
   {
     "id": 10364,
@@ -3273,7 +3999,9 @@
     "meaning": "外面的，外面的",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10365,
@@ -3282,7 +4010,9 @@
     "meaning": "那个",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "连体词"
   },
   {
     "id": 10366,
@@ -3291,7 +4021,9 @@
     "meaning": "靠近，接近，旁边；日本传统荞麦面",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "名词"
   },
   {
     "id": 10367,
@@ -3300,7 +4032,9 @@
     "meaning": "天空",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10368,
@@ -3309,7 +4043,9 @@
     "meaning": "那个",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "代词"
   },
   {
     "id": 10369,
@@ -3318,7 +4054,9 @@
     "meaning": "然后，在那之后",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "惯用语"
   },
   {
     "id": 10370,
@@ -3327,7 +4065,9 @@
     "meaning": "在这种情况下，那么……",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "连词"
   },
   {
     "id": 10371,
@@ -3336,7 +4076,9 @@
     "meaning": "车辆柜台；机器",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10372,
@@ -3345,7 +4087,9 @@
     "meaning": "大学；大学",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10373,
@@ -3354,7 +4098,9 @@
     "meaning": "大使馆",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10374,
@@ -3363,7 +4109,9 @@
     "meaning": "没关系（好吧）；无需担心；一切尽在掌握",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "な形容词"
   },
   {
     "id": 10375,
@@ -3372,7 +4120,9 @@
     "meaning": "非常喜欢，非常喜欢",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "な形容词"
   },
   {
     "id": 10376,
@@ -3381,7 +4131,9 @@
     "meaning": "重要的",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "な形容词"
   },
   {
     "id": 10377,
@@ -3390,7 +4142,9 @@
     "meaning": "厨房",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10378,
@@ -3399,7 +4153,9 @@
     "meaning": "非常;困难的，难的",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "副词"
   },
   {
     "id": 10379,
@@ -3408,7 +4164,9 @@
     "meaning": "高，高；昂贵",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10380,
@@ -3417,7 +4175,9 @@
     "meaning": "仅仅〜，只是〜，作为〜",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "助词"
   },
   {
     "id": 10381,
@@ -3426,7 +4186,9 @@
     "meaning": "很多很多",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "の形容词"
   },
   {
     "id": 10382,
@@ -3435,7 +4197,9 @@
     "meaning": "出租车",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10383,
@@ -3444,7 +4208,9 @@
     "meaning": "取出（某物）；交出（某物）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10384,
@@ -3453,7 +4219,9 @@
     "meaning": "复数后缀",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "名词"
   },
   {
     "id": 10385,
@@ -3462,7 +4230,9 @@
     "meaning": "站起来",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10386,
@@ -3471,7 +4241,9 @@
     "meaning": "长度、高度",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "名词"
   },
   {
     "id": 10387,
@@ -3480,7 +4252,9 @@
     "meaning": "建筑物",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10388,
@@ -3489,7 +4263,9 @@
     "meaning": "愉快的，有趣的",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10389,
@@ -3498,7 +4274,9 @@
     "meaning": "请求，要求（帮忙）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10390,
@@ -3507,7 +4285,9 @@
     "meaning": "烟草，香烟",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "名词"
   },
   {
     "id": 10391,
@@ -3516,7 +4296,9 @@
     "meaning": "也许，可能，或许",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "副词"
   },
   {
     "id": 10392,
@@ -3525,7 +4307,9 @@
     "meaning": "食物",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10393,
@@ -3534,7 +4318,9 @@
     "meaning": "吃饭",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "一段动词"
   },
   {
     "id": 10394,
@@ -3543,7 +4329,9 @@
     "meaning": "鸡蛋",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10395,
@@ -3552,7 +4340,9 @@
     "meaning": "谁",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "代词"
   },
   {
     "id": 10396,
@@ -3561,7 +4351,9 @@
     "meaning": "某人",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "代词"
   },
   {
     "id": 10397,
@@ -3570,7 +4362,9 @@
     "meaning": "生日",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10398,
@@ -3579,7 +4373,9 @@
     "meaning": "逐渐地, 逐渐地",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "副词"
   },
   {
     "id": 10399,
@@ -3588,7 +4384,9 @@
     "meaning": "小，小",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10400,
@@ -3597,7 +4395,9 @@
     "meaning": "小，小",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "连体词"
   },
   {
     "id": 10401,
@@ -3606,7 +4406,9 @@
     "meaning": "近，靠近，短",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10402,
@@ -3615,7 +4417,9 @@
     "meaning": "与众不同；有所不同；错误的",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10403,
@@ -3624,7 +4428,9 @@
     "meaning": "附近；在附近",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10404,
@@ -3633,7 +4439,9 @@
     "meaning": "地铁, 地铁",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10405,
@@ -3642,7 +4450,9 @@
     "meaning": "一张地图",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10406,
@@ -3651,7 +4461,9 @@
     "meaning": "（我的）父亲",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10407,
@@ -3660,7 +4472,9 @@
     "meaning": "棕色",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10408,
@@ -3669,7 +4483,9 @@
     "meaning": "饭碗",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10409,
@@ -3678,7 +4494,9 @@
     "meaning": "期间，同时~ing",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10410,
@@ -3687,7 +4505,9 @@
     "meaning": "恰好、正确、完全",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "副词"
   },
   {
     "id": 10411,
@@ -3696,7 +4516,9 @@
     "meaning": "一点点，有点；只是一点点，有点",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "副词"
   },
   {
     "id": 10412,
@@ -3705,7 +4527,9 @@
     "meaning": "有一天；该月的第一天",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "④",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10413,
@@ -3714,7 +4538,9 @@
     "meaning": "使用",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10414,
@@ -3723,7 +4549,9 @@
     "meaning": "变得疲倦；变得疲倦",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "一段动词"
   },
   {
     "id": 10415,
@@ -3732,7 +4560,9 @@
     "meaning": "下一个",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10416,
@@ -3741,7 +4571,9 @@
     "meaning": "到达，达到",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10417,
@@ -3750,7 +4582,9 @@
     "meaning": "书桌",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10418,
@@ -3759,7 +4593,9 @@
     "meaning": "制造、创造",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10419,
@@ -3768,7 +4604,9 @@
     "meaning": "打开（例如，一盏灯）；采取",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "一段动词"
   },
   {
     "id": 10420,
@@ -3777,7 +4615,9 @@
     "meaning": "工作（为）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "一段动词"
   },
   {
     "id": 10421,
@@ -3786,7 +4626,9 @@
     "meaning": "乏味的，沉闷的；微不足道",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10422,
@@ -3795,7 +4637,9 @@
     "meaning": "冷（事物、人）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10423,
@@ -3804,7 +4648,9 @@
     "meaning": "强大的，强大的",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10424,
@@ -3813,7 +4659,9 @@
     "meaning": "手",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10425,
@@ -3822,7 +4670,9 @@
     "meaning": "胶带",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10426,
@@ -3831,7 +4681,9 @@
     "meaning": "录音机",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⑤",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10427,
@@ -3840,7 +4692,9 @@
     "meaning": "表",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10428,
@@ -3849,7 +4703,9 @@
     "meaning": "出去；离开",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "一段动词"
   },
   {
     "id": 10429,
@@ -3858,7 +4714,9 @@
     "meaning": "信",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10430,
@@ -3867,7 +4725,9 @@
     "meaning": "能够（完成）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10431,
@@ -3876,7 +4736,9 @@
     "meaning": "一个出口",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10432,
@@ -3885,7 +4747,9 @@
     "meaning": "测试",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名·サ变"
   },
   {
     "id": 10433,
@@ -3894,7 +4758,9 @@
     "meaning": "那么，那么，那么",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "连词"
   },
   {
     "id": 10434,
@@ -3903,7 +4769,9 @@
     "meaning": "(缩写) 百货商店",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10435,
@@ -3912,7 +4780,9 @@
     "meaning": "但是，但是",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "连词"
   },
   {
     "id": 10436,
@@ -3921,7 +4791,9 @@
     "meaning": "出现、离开",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "一段动词"
   },
   {
     "id": 10437,
@@ -3930,7 +4802,9 @@
     "meaning": "电视，电视",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10438,
@@ -3939,7 +4813,9 @@
     "meaning": "天气",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10439,
@@ -3948,7 +4824,9 @@
     "meaning": "电，（电）光",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10440,
@@ -3957,7 +4835,9 @@
     "meaning": "电动火车",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10441,
@@ -3966,7 +4846,9 @@
     "meaning": "一部电话",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名·サ变"
   },
   {
     "id": 10442,
@@ -3975,7 +4857,9 @@
     "meaning": "门（日式）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10443,
@@ -3984,7 +4868,9 @@
     "meaning": "发生次数计数器； ～度； ～点",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10444,
@@ -3993,7 +4879,9 @@
     "meaning": "门（西式）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10445,
@@ -4002,7 +4890,9 @@
     "meaning": "浴室；厕所",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10446,
@@ -4011,7 +4901,9 @@
     "meaning": "怎样，以什么方式",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "副词"
   },
   {
     "id": 10447,
@@ -4020,7 +4912,9 @@
     "meaning": "为什么，出于什么原因",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "副词"
   },
   {
     "id": 10448,
@@ -4029,7 +4923,9 @@
     "meaning": "拜托，请无论如何",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "副词"
   },
   {
     "id": 10449,
@@ -4038,7 +4934,9 @@
     "meaning": "动物",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10450,
@@ -4047,7 +4945,9 @@
     "meaning": "谢谢；不知何故；无论多么努力",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "感叹词"
   },
   {
     "id": 10451,
@@ -4056,7 +4956,9 @@
     "meaning": "十 (~)",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10452,
@@ -4065,7 +4967,9 @@
     "meaning": "远（远），遥远",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10453,
@@ -4074,7 +4978,9 @@
     "meaning": "十天；该月的第十天",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10454,
@@ -4083,7 +4989,9 @@
     "meaning": "当时~",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10455,
@@ -4092,7 +5000,9 @@
     "meaning": "有时",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "副词"
   },
   {
     "id": 10456,
@@ -4101,7 +5011,9 @@
     "meaning": "一块手表；一个时钟",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10457,
@@ -4110,7 +5022,9 @@
     "meaning": "哪里，什么地方",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "代词"
   },
   {
     "id": 10458,
@@ -4119,7 +5033,9 @@
     "meaning": "地方",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10459,
@@ -4128,7 +5044,9 @@
     "meaning": "年份、年龄",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10460,
@@ -4137,7 +5055,9 @@
     "meaning": "图书馆",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10461,
@@ -4146,7 +5066,9 @@
     "meaning": "哪个（一）（方式）；哪里（礼貌）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "代词"
   },
   {
     "id": 10462,
@@ -4155,7 +5077,9 @@
     "meaning": "哪一个，哪条路",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "代词"
   },
   {
     "id": 10463,
@@ -4164,7 +5088,9 @@
     "meaning": "非常（很多），极大，极其",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "副词"
   },
   {
     "id": 10464,
@@ -4173,7 +5099,9 @@
     "meaning": "谁",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "代词"
   },
   {
     "id": 10465,
@@ -4182,7 +5110,9 @@
     "meaning": "旁边, 隔壁",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "の形容词"
   },
   {
     "id": 10466,
@@ -4191,7 +5121,9 @@
     "meaning": "其中",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "接尾词"
   },
   {
     "id": 10467,
@@ -4200,7 +5132,9 @@
     "meaning": "飞翔、跳跃",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10468,
@@ -4209,7 +5143,9 @@
     "meaning": "停下来",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10469,
@@ -4218,7 +5154,9 @@
     "meaning": "朋友",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10470,
@@ -4227,7 +5165,9 @@
     "meaning": "星期六",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10471,
@@ -4236,7 +5176,9 @@
     "meaning": "鸡（字面意思，鸟）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10472,
@@ -4245,7 +5187,9 @@
     "meaning": "鸡肉",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10473,
@@ -4254,7 +5198,9 @@
     "meaning": "参加（一堂课）；获得（等级）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10474,
@@ -4263,7 +5209,9 @@
     "meaning": "拍（照片），拍（电影）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10475,
@@ -4272,7 +5220,9 @@
     "meaning": "哪一个",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "代词"
   },
   {
     "id": 10476,
@@ -4281,7 +5231,9 @@
     "meaning": "什么，什么样的",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "连体词"
   },
   {
     "id": 10477,
@@ -4290,7 +5242,9 @@
     "meaning": "没有，没有",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10478,
@@ -4299,7 +5253,9 @@
     "meaning": "刀",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10479,
@@ -4308,7 +5264,9 @@
     "meaning": "里面、中间、中间",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10480,
@@ -4317,7 +5275,9 @@
     "meaning": "长长的",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10481,
@@ -4326,7 +5286,9 @@
     "meaning": "发出声音（动物）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10482,
@@ -4335,7 +5297,9 @@
     "meaning": "失去某物",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10483,
@@ -4344,7 +5308,9 @@
     "meaning": "为什么（与どうして相同）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "副词"
   },
   {
     "id": 10484,
@@ -4353,7 +5319,9 @@
     "meaning": "夏天",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10485,
@@ -4362,7 +5330,9 @@
     "meaning": "暑假",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10486,
@@ -4371,7 +5341,9 @@
     "meaning": "等等",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "助词"
   },
   {
     "id": 10487,
@@ -4380,7 +5352,9 @@
     "meaning": "七件事",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10488,
@@ -4389,7 +5363,9 @@
     "meaning": "什么",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "代词"
   },
   {
     "id": 10489,
@@ -4398,7 +5374,9 @@
     "meaning": "七日； （该月的第七天）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10490,
@@ -4407,7 +5385,9 @@
     "meaning": "姓名",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10491,
@@ -4416,7 +5396,9 @@
     "meaning": "学习",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10492,
@@ -4425,7 +5407,9 @@
     "meaning": "排队，站成一排 (v.i.)",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10493,
@@ -4434,7 +5418,9 @@
     "meaning": "将（事物）并排放置；排队",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "一段动词"
   },
   {
     "id": 10494,
@@ -4443,7 +5429,9 @@
     "meaning": "成为",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10495,
@@ -4452,7 +5440,9 @@
     "meaning": "什么样的~",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "代词"
   },
   {
     "id": 10496,
@@ -4461,7 +5451,9 @@
     "meaning": "两个",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10497,
@@ -4470,7 +5462,9 @@
     "meaning": "热闹, 忙碌",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "な形容词"
   },
   {
     "id": 10498,
@@ -4479,7 +5473,9 @@
     "meaning": "肉",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10499,
@@ -4488,7 +5484,9 @@
     "meaning": "西",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10500,
@@ -4497,7 +5495,9 @@
     "meaning": "~ 一个月中的某天，持续 ~ 天",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10501,
@@ -4506,7 +5506,9 @@
     "meaning": "周日",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10502,
@@ -4515,7 +5517,9 @@
     "meaning": "行李;行李",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10503,
@@ -4524,7 +5528,9 @@
     "meaning": "新闻",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10504,
@@ -4533,7 +5539,9 @@
     "meaning": "花园",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10505,
@@ -4542,7 +5550,9 @@
     "meaning": "人柜台",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "量词"
   },
   {
     "id": 10506,
@@ -4551,7 +5561,9 @@
     "meaning": "脱掉（衣服）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10507,
@@ -4560,7 +5572,9 @@
     "meaning": "不冷不热的",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10508,
@@ -4569,7 +5583,9 @@
     "meaning": "领带，领带",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10509,
@@ -4578,7 +5594,9 @@
     "meaning": "猫",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10510,
@@ -4587,7 +5605,9 @@
     "meaning": "睡觉；去睡觉；去睡觉",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "一段动词"
   },
   {
     "id": 10511,
@@ -4596,7 +5616,9 @@
     "meaning": "〜年",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10512,
@@ -4605,7 +5627,9 @@
     "meaning": "笔记本",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10513,
@@ -4614,7 +5638,9 @@
     "meaning": "攀登",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10514,
@@ -4623,7 +5649,9 @@
     "meaning": "饮料，饮料",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10515,
@@ -4632,7 +5660,9 @@
     "meaning": "喝",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10516,
@@ -4641,7 +5671,9 @@
     "meaning": "上车，乘车，上车",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10517,
@@ -4650,7 +5682,9 @@
     "meaning": "牙齿",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10518,
@@ -4659,7 +5693,9 @@
     "meaning": "聚会",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10519,
@@ -4668,7 +5704,9 @@
     "meaning": "是的",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "感叹词"
   },
   {
     "id": 10520,
@@ -4677,7 +5715,9 @@
     "meaning": "杯子柜台",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10521,
@@ -4686,7 +5726,9 @@
     "meaning": "烟灰缸",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10522,
@@ -4695,7 +5737,9 @@
     "meaning": "进入、容纳、持有",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10523,
@@ -4704,7 +5748,9 @@
     "meaning": "明信片",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10524,
@@ -4713,7 +5759,9 @@
     "meaning": "穿上（腰部以下的物品）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10525,
@@ -4722,7 +5770,9 @@
     "meaning": "盒子",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10526,
@@ -4731,7 +5781,9 @@
     "meaning": "桥",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10527,
@@ -4740,7 +5792,9 @@
     "meaning": "筷子",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10528,
@@ -4749,7 +5803,9 @@
     "meaning": "（某事）开始",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10529,
@@ -4758,7 +5814,9 @@
     "meaning": "开始，开始",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "名词"
   },
   {
     "id": 10530,
@@ -4767,7 +5825,9 @@
     "meaning": "第一次",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "副词"
   },
   {
     "id": 10531,
@@ -4776,7 +5836,9 @@
     "meaning": "运行",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10532,
@@ -4785,7 +5847,9 @@
     "meaning": "巴士；洗澡;低音",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10533,
@@ -4794,7 +5858,9 @@
     "meaning": "黄油",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10534,
@@ -4803,7 +5869,9 @@
     "meaning": "20岁",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10535,
@@ -4812,7 +5880,9 @@
     "meaning": "去工作",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10536,
@@ -4821,7 +5891,9 @@
     "meaning": "八",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10537,
@@ -4830,7 +5902,9 @@
     "meaning": "二十天，二十号（每月的一天）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10538,
@@ -4839,7 +5913,9 @@
     "meaning": "花",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10539,
@@ -4848,7 +5924,9 @@
     "meaning": "鼻子",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10540,
@@ -4857,7 +5935,9 @@
     "meaning": "谈话（聊天）、故事",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10541,
@@ -4866,7 +5946,9 @@
     "meaning": "说话",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10542,
@@ -4875,7 +5957,9 @@
     "meaning": "（我的）妈妈",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10543,
@@ -4884,7 +5968,9 @@
     "meaning": "早",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10544,
@@ -4893,7 +5979,9 @@
     "meaning": "快，快",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10545,
@@ -4902,7 +5990,9 @@
     "meaning": "春天",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10546,
@@ -4911,7 +6001,9 @@
     "meaning": "发帖；粘贴；附加",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10547,
@@ -4920,7 +6012,9 @@
     "meaning": "天气晴朗",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10548,
@@ -4929,7 +6023,9 @@
     "meaning": "阳光明媚",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "一段动词"
   },
   {
     "id": 10549,
@@ -4938,7 +6034,9 @@
     "meaning": "半（例如，にじはん | 两点半）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10550,
@@ -4947,7 +6045,9 @@
     "meaning": "晚上",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10551,
@@ -4956,7 +6056,9 @@
     "meaning": "〜st; 〜最好的",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10552,
@@ -4965,7 +6067,9 @@
     "meaning": "面包",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10553,
@@ -4974,7 +6078,9 @@
     "meaning": "手帕",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10554,
@@ -4983,7 +6089,9 @@
     "meaning": "数字，一系列数字",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10555,
@@ -4992,7 +6100,9 @@
     "meaning": "晚餐，晚餐",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10556,
@@ -5001,7 +6111,9 @@
     "meaning": "一半",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "副词"
   },
   {
     "id": 10557,
@@ -5010,7 +6122,9 @@
     "meaning": "东",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10558,
@@ -5019,7 +6133,9 @@
     "meaning": "小动物柜台",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "量词"
   },
   {
     "id": 10559,
@@ -5028,7 +6144,9 @@
     "meaning": "拉，拉；减去",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10560,
@@ -5037,7 +6155,9 @@
     "meaning": "演奏（弦乐器或钢琴）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10561,
@@ -5046,7 +6166,9 @@
     "meaning": "短、低",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10562,
@@ -5055,7 +6177,9 @@
     "meaning": "飞机",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10563,
@@ -5064,7 +6188,9 @@
     "meaning": "左手边",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10564,
@@ -5073,7 +6199,9 @@
     "meaning": "男人，人",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10565,
@@ -5082,7 +6210,9 @@
     "meaning": "一件事",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10566,
@@ -5091,7 +6221,9 @@
     "meaning": "一个月",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10567,
@@ -5100,7 +6232,9 @@
     "meaning": "一个人",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10568,
@@ -5109,7 +6243,9 @@
     "meaning": "空闲时间，休闲",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10569,
@@ -5118,7 +6254,9 @@
     "meaning": "一百",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10570,
@@ -5127,7 +6265,9 @@
     "meaning": "医院",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10571,
@@ -5136,7 +6276,9 @@
     "meaning": "生病；疾病",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10572,
@@ -5145,7 +6287,9 @@
     "meaning": "平假名",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10573,
@@ -5154,7 +6298,9 @@
     "meaning": "中午，白天",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10574,
@@ -5163,7 +6309,9 @@
     "meaning": "午餐，中午饭",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10575,
@@ -5172,7 +6320,9 @@
     "meaning": "宽敞；宽的;广泛",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10576,
@@ -5181,7 +6331,9 @@
     "meaning": "胶片（卷）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10577,
@@ -5190,7 +6342,9 @@
     "meaning": "信封",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10578,
@@ -5199,7 +6353,9 @@
     "meaning": "游泳池",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10579,
@@ -5208,7 +6364,9 @@
     "meaning": "叉子",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10580,
@@ -5217,7 +6375,9 @@
     "meaning": "吹（风等）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10581,
@@ -5226,7 +6386,9 @@
     "meaning": "衣服",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10582,
@@ -5235,7 +6397,9 @@
     "meaning": "两件事",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10583,
@@ -5244,7 +6408,9 @@
     "meaning": "猪肉",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10584,
@@ -5253,7 +6419,9 @@
     "meaning": "两个人",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10585,
@@ -5262,7 +6430,9 @@
     "meaning": "两天；该月的第二天",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10586,
@@ -5271,7 +6441,9 @@
     "meaning": "肥厚的",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10587,
@@ -5280,7 +6452,9 @@
     "meaning": "冬天",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10588,
@@ -5289,7 +6463,9 @@
     "meaning": "沉淀、下落（例如雨、雪等）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10589,
@@ -5298,7 +6474,9 @@
     "meaning": "老（指物体，而不是人），年老的，古老的",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10590,
@@ -5307,7 +6485,9 @@
     "meaning": "〜分钟",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10591,
@@ -5316,7 +6496,9 @@
     "meaning": "句子、文字",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10592,
@@ -5325,7 +6507,9 @@
     "meaning": "一页",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "名词"
   },
   {
     "id": 10593,
@@ -5334,7 +6518,9 @@
     "meaning": "不熟练的，贫穷的",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "な形容词"
   },
   {
     "id": 10594,
@@ -5343,7 +6529,9 @@
     "meaning": "床",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10595,
@@ -5352,7 +6540,9 @@
     "meaning": "宠物",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10596,
@@ -5361,7 +6551,9 @@
     "meaning": "一个房间",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10597,
@@ -5370,7 +6562,9 @@
     "meaning": "地区、附近地区",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10598,
@@ -5379,7 +6573,9 @@
     "meaning": "笔",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10599,
@@ -5388,7 +6584,9 @@
     "meaning": "学习",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名·サ变"
   },
   {
     "id": 10600,
@@ -5397,7 +6595,9 @@
     "meaning": "方便的，方便的",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "な形容词"
   },
   {
     "id": 10601,
@@ -5406,7 +6606,9 @@
     "meaning": "帽子；帽",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10602,
@@ -5415,7 +6617,9 @@
     "meaning": "圆珠笔",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10603,
@@ -5424,7 +6628,9 @@
     "meaning": "其他的，其余的",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10604,
@@ -5433,7 +6639,9 @@
     "meaning": "口袋",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10605,
@@ -5442,7 +6650,9 @@
     "meaning": "想要、需要",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10606,
@@ -5451,7 +6661,9 @@
     "meaning": "邮箱；职位、职位",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10607,
@@ -5460,7 +6672,9 @@
     "meaning": "薄、细、细",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10608,
@@ -5469,7 +6683,9 @@
     "meaning": "按钮",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10609,
@@ -5478,7 +6694,9 @@
     "meaning": "酒店",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10610,
@@ -5487,7 +6705,9 @@
     "meaning": "书",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10611,
@@ -5496,7 +6716,9 @@
     "meaning": "长圆柱形物体计数器",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10612,
@@ -5505,7 +6727,9 @@
     "meaning": "书架",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10613,
@@ -5514,7 +6738,9 @@
     "meaning": "真实的，真实的",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10614,
@@ -5523,7 +6749,9 @@
     "meaning": "扁平物品柜台",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "量词"
   },
   {
     "id": 10615,
@@ -5532,7 +6760,9 @@
     "meaning": "每天早上",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10616,
@@ -5541,7 +6771,9 @@
     "meaning": "每个月，每月",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "副词"
   },
   {
     "id": 10617,
@@ -5550,7 +6782,9 @@
     "meaning": "每周",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10618,
@@ -5559,7 +6793,9 @@
     "meaning": "每天",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10619,
@@ -5568,7 +6804,9 @@
     "meaning": "每年，每年，每年",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "副词"
   },
   {
     "id": 10620,
@@ -5577,7 +6815,9 @@
     "meaning": "每天晚上",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10621,
@@ -5586,7 +6826,9 @@
     "meaning": "之前，在前面",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10622,
@@ -5595,7 +6837,9 @@
     "meaning": "前面~",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10623,
@@ -5604,7 +6848,9 @@
     "meaning": "转动，弯曲",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10624,
@@ -5613,7 +6859,9 @@
     "meaning": "可怕的（指食物），令人倒胃口的，不愉快的（味道）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10625,
@@ -5622,7 +6870,9 @@
     "meaning": "以及；此外",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "名词"
   },
   {
     "id": 10626,
@@ -5631,7 +6881,9 @@
     "meaning": "然而，仍然，此外",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "副词"
   },
   {
     "id": 10627,
@@ -5640,7 +6892,9 @@
     "meaning": "城镇；城市",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10628,
@@ -5649,7 +6903,9 @@
     "meaning": "等待",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10629,
@@ -5658,7 +6914,9 @@
     "meaning": "直行（前方），直接",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "な形容词"
   },
   {
     "id": 10630,
@@ -5667,7 +6925,9 @@
     "meaning": "比赛",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10631,
@@ -5676,7 +6936,9 @@
     "meaning": "窗户",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10632,
@@ -5685,7 +6947,9 @@
     "meaning": "圆的，圆的",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10633,
@@ -5694,7 +6958,9 @@
     "meaning": "一万",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10634,
@@ -5703,7 +6969,9 @@
     "meaning": "钢笔",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10635,
@@ -5712,7 +6980,9 @@
     "meaning": "刷牙；抛光",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10636,
@@ -5721,7 +6991,9 @@
     "meaning": "右手边",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10637,
@@ -5730,7 +7002,9 @@
     "meaning": "短（长度）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10638,
@@ -5739,7 +7013,9 @@
     "meaning": "水",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10639,
@@ -5748,7 +7024,9 @@
     "meaning": "商店，商店",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10640,
@@ -5757,7 +7035,9 @@
     "meaning": "展示，展示",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "一段动词"
   },
   {
     "id": 10641,
@@ -5766,7 +7046,9 @@
     "meaning": "道路、街道；方式、方向",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10642,
@@ -5775,7 +7057,9 @@
     "meaning": "三天，该月的第三天",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10643,
@@ -5784,7 +7068,9 @@
     "meaning": "三件事",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10644,
@@ -5793,7 +7079,9 @@
     "meaning": "绿色",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10645,
@@ -5802,7 +7090,9 @@
     "meaning": "你们所有人，所有人",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10646,
@@ -5811,7 +7101,9 @@
     "meaning": "南",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10647,
@@ -5820,7 +7112,9 @@
     "meaning": "耳朵",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10648,
@@ -5829,7 +7123,9 @@
     "meaning": "去看，去看",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "一段动词"
   },
   {
     "id": 10649,
@@ -5838,7 +7134,9 @@
     "meaning": "所有人，所有人，所有人",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "名词"
   },
   {
     "id": 10650,
@@ -5847,7 +7145,9 @@
     "meaning": "六天；每月的第六天",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10651,
@@ -5856,7 +7156,9 @@
     "meaning": "那边，那边",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10652,
@@ -5865,7 +7167,9 @@
     "meaning": "困难",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "④",
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10653,
@@ -5874,7 +7178,9 @@
     "meaning": "六件事",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10654,
@@ -5883,7 +7189,9 @@
     "meaning": "村庄",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10655,
@@ -5892,7 +7200,9 @@
     "meaning": "眼睛",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10656,
@@ -5901,7 +7211,9 @@
     "meaning": "米",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "名词"
   },
   {
     "id": 10657,
@@ -5910,7 +7222,9 @@
     "meaning": "眼镜",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10658,
@@ -5919,7 +7233,9 @@
     "meaning": "已经；再次;更多",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "副词"
   },
   {
     "id": 10659,
@@ -5928,7 +7244,9 @@
     "meaning": "星期四",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10660,
@@ -5937,7 +7255,9 @@
     "meaning": "你好？ （在手机上使用）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "感叹词"
   },
   {
     "id": 10661,
@@ -5946,7 +7266,9 @@
     "meaning": "持有，携带；拥有",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10662,
@@ -5955,7 +7277,9 @@
     "meaning": "更多",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "副词"
   },
   {
     "id": 10663,
@@ -5964,7 +7288,9 @@
     "meaning": "事物（具体物体）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10664,
@@ -5973,7 +7299,9 @@
     "meaning": "门",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10665,
@@ -5982,7 +7310,9 @@
     "meaning": "一个问题",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10666,
@@ -5991,7 +7321,9 @@
     "meaning": "〜商店",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "接尾词"
   },
   {
     "id": 10667,
@@ -6000,7 +7332,9 @@
     "meaning": "蔬菜水果商",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10668,
@@ -6009,7 +7343,9 @@
     "meaning": "蔬菜",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10669,
@@ -6018,7 +7354,9 @@
     "meaning": "简单、简单、简单",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10670,
@@ -6027,7 +7365,9 @@
     "meaning": "便宜；便宜（东西）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10671,
@@ -6036,7 +7376,9 @@
     "meaning": "假期；休息日；缺席",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10672,
@@ -6045,7 +7387,9 @@
     "meaning": "休息, 休息一下, 休息一下",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10673,
@@ -6054,7 +7398,9 @@
     "meaning": "八件事",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10674,
@@ -6063,7 +7409,9 @@
     "meaning": "山",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10675,
@@ -6072,7 +7420,9 @@
     "meaning": "去做；给予（给宠物、父母、兄弟姐妹等）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10676,
@@ -6081,7 +7431,9 @@
     "meaning": "下午晚些时候（通常在晚餐时间之前）、晚上",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10677,
@@ -6090,7 +7442,9 @@
     "meaning": "晚餐，晚餐，晚餐",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10678,
@@ -6099,7 +7453,9 @@
     "meaning": "邮局",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10679,
@@ -6108,7 +7464,9 @@
     "meaning": "昨晚",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10680,
@@ -6117,7 +7475,9 @@
     "meaning": "著名的",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "な形容词"
   },
   {
     "id": 10681,
@@ -6126,7 +7486,9 @@
     "meaning": "雪",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10682,
@@ -6135,7 +7497,9 @@
     "meaning": "慢慢地、轻松地",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": null
   },
   {
     "id": 10683,
@@ -6144,7 +7508,9 @@
     "meaning": "八天；该月的第八天",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10684,
@@ -6153,7 +7519,9 @@
     "meaning": "西式服装",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10685,
@@ -6162,7 +7530,9 @@
     "meaning": "经常，经常（很多）；好，熟练地",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "名词"
   },
   {
     "id": 10686,
@@ -6171,7 +7541,9 @@
     "meaning": "旁边；边;宽度",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10687,
@@ -6180,7 +7552,9 @@
     "meaning": "四天；该月的第四天",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10688,
@@ -6189,7 +7563,9 @@
     "meaning": "四件事",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10689,
@@ -6198,7 +7574,9 @@
     "meaning": "称呼（某人的名字）；邀请",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10690,
@@ -6207,7 +7585,9 @@
     "meaning": "阅读",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10691,
@@ -6216,7 +7596,9 @@
     "meaning": "晚上，晚上",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10692,
@@ -6225,7 +7607,9 @@
     "meaning": "弱",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10693,
@@ -6234,7 +7618,9 @@
     "meaning": "下个月",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10694,
@@ -6243,7 +7629,9 @@
     "meaning": "下周",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10695,
@@ -6252,7 +7640,9 @@
     "meaning": "明年",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10696,
@@ -6261,7 +7651,9 @@
     "meaning": "收音机",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10697,
@@ -6270,7 +7662,9 @@
     "meaning": "收音机",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": null
   },
   {
     "id": 10698,
@@ -6279,7 +7673,9 @@
     "meaning": "精彩的，精美的",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "な形容词"
   },
   {
     "id": 10699,
@@ -6288,7 +7684,9 @@
     "meaning": "国际学生",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10700,
@@ -6297,7 +7695,9 @@
     "meaning": "父母（字面意思是父母双方）",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10701,
@@ -6306,7 +7706,9 @@
     "meaning": "做饭；美食",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名·サ变"
   },
   {
     "id": 10702,
@@ -6315,7 +7717,9 @@
     "meaning": "旅行，旅行",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名·サ变"
   },
   {
     "id": 10703,
@@ -6324,7 +7728,9 @@
     "meaning": "零，无",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10704,
@@ -6333,7 +7739,9 @@
     "meaning": "冰箱",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "③",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10705,
@@ -6342,7 +7750,9 @@
     "meaning": "记录",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10706,
@@ -6351,7 +7761,9 @@
     "meaning": "餐厅",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "①",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10707,
@@ -6360,7 +7772,9 @@
     "meaning": "（）练习",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名·サ变"
   },
   {
     "id": 10708,
@@ -6369,7 +7783,9 @@
     "meaning": "走廊",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "名词"
   },
   {
     "id": 10709,
@@ -6378,7 +7794,9 @@
     "meaning": "六",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "な形容词"
   },
   {
     "id": 10710,
@@ -6387,7 +7805,9 @@
     "meaning": "衬衫（亮白衬衫）、商务衬衫",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": null,
+    "partOfSpeech": "名词"
   },
   {
     "id": 10711,
@@ -6396,7 +7816,9 @@
     "meaning": "年轻的",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "い形容词"
   },
   {
     "id": 10712,
@@ -6405,7 +7827,9 @@
     "meaning": "去理解",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10713,
@@ -6414,7 +7838,9 @@
     "meaning": "忘记",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "一段动词"
   },
   {
     "id": 10714,
@@ -6423,7 +7849,9 @@
     "meaning": "我，我自己",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "代词"
   },
   {
     "id": 10715,
@@ -6432,7 +7860,9 @@
     "meaning": "我（正式），我自己，私人事务",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "代词"
   },
   {
     "id": 10716,
@@ -6441,7 +7871,9 @@
     "meaning": "移交（某物）；移交（v.t.）；跨越",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10717,
@@ -6450,7 +7882,9 @@
     "meaning": "跨越，跨越",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "⓪",
+    "partOfSpeech": "五段动词"
   },
   {
     "id": 10718,
@@ -6459,6 +7893,8 @@
     "meaning": "坏的，有罪的；下",
     "jlptLevel": "N5",
     "exampleJp": null,
-    "exampleCn": null
+    "exampleCn": null,
+    "pitchAccent": "②",
+    "partOfSpeech": "い形容词"
   }
 ]

@@ -129,8 +129,12 @@ class VocabRepository {
             reading: entry['reading'] as String,
             meaning: entry['meaning'] as String,
             jlptLevel: entry['jlptLevel'] as String,
+            pitchAccent: entry['pitchAccent'] as String?,
+            partOfSpeech: entry['partOfSpeech'] as String?,
+            meaningJp: entry['meaningJp'] as String?,
             exampleJp: entry['exampleJp'] as String?,
             exampleCn: entry['exampleCn'] as String?,
+            memoryTip: entry['memoryTip'] as String?,
           ),
         );
       }
