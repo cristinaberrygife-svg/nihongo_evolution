@@ -1,17 +1,16 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:nihongo_evolution/core/services/tts_service.dart';
+import 'package:nihongo_evolution/features/vocab/ai_config_service.dart';
+
+import 'jlpt_ai_service.dart';
 import 'jlpt_repository.dart';
 
 class JlptQuizPage extends ConsumerStatefulWidget {
   final String title;
   final List<JlptQuestion> questions;
 
-  const JlptQuizPage({
-    super.key,
-    required this.title,
-    required this.questions,
-  });
+  const JlptQuizPage({super.key, required this.title, required this.questions});
 
   @override
   ConsumerState<JlptQuizPage> createState() => _JlptQuizPageState();
@@ -23,6 +22,10 @@ class _JlptQuizPageState extends ConsumerState<JlptQuizPage> {
   int _correctCount = 0;
   bool _isFinished = false;
   bool _showAudioScript = false;
+
+  JlptAiExplanation? _aiExplanation;
+  bool _isAiLoading = false;
+  String? _aiError;
 
   final List<({JlptQuestion question, int selected, bool isCorrect})> _records =
       [];
@@ -57,17 +60,58 @@ class _JlptQuizPageState extends ConsumerState<JlptQuizPage> {
     final q = _current;
     final isCorrect = optionIndex == q.correctIndex;
 
-    await ref.read(jlptProgressProvider.notifier).recordAnswer(
-          questionId: q.id,
-          isCorrect: isCorrect,
-        );
+    await ref
+        .read(jlptProgressProvider.notifier)
+        .recordAnswer(questionId: q.id, isCorrect: isCorrect);
 
     if (!mounted) return;
     setState(() {
       _selectedOption = optionIndex;
+      _aiExplanation = null;
+      _aiError = null;
       if (isCorrect) _correctCount++;
       _records.add((question: q, selected: optionIndex, isCorrect: isCorrect));
     });
+  }
+
+  Future<void> _requestAiExplanation() async {
+    final selected = _selectedOption;
+    if (selected == null || _isAiLoading) return;
+
+    final config = ref.read(aiConfigProvider);
+    if (!config.isConfigured) {
+      setState(() {
+        _aiError = '尚未配置 AI 接口，请先到底部「AI」页右上角填入 API Key';
+      });
+      return;
+    }
+
+    final targetQuestion = _current;
+    setState(() {
+      _isAiLoading = true;
+      _aiError = null;
+    });
+
+    try {
+      final result = await ref
+          .read(jlptAiServiceProvider)
+          .explainQuestion(
+            config: config,
+            question: targetQuestion,
+            selectedIndex: selected,
+          );
+      if (!mounted || _current.id != targetQuestion.id) return;
+      setState(() {
+        _aiExplanation = result;
+        _isAiLoading = false;
+      });
+    } catch (e) {
+      if (!mounted || _current.id != targetQuestion.id) return;
+      setState(() {
+        _aiError = e.toString();
+        _isAiLoading = false;
+      });
+    }
   }
 
   void _nextQuestion() {
@@ -81,6 +125,9 @@ class _JlptQuizPageState extends ConsumerState<JlptQuizPage> {
       _index++;
       _selectedOption = null;
       _showAudioScript = false;
+      _aiExplanation = null;
+      _isAiLoading = false;
+      _aiError = null;
     });
 
     if (_current.category == JlptCategory.listening) {
@@ -96,6 +143,9 @@ class _JlptQuizPageState extends ConsumerState<JlptQuizPage> {
       _correctCount = 0;
       _isFinished = widget.questions.isEmpty;
       _showAudioScript = false;
+      _aiExplanation = null;
+      _isAiLoading = false;
+      _aiError = null;
       _records.clear();
     });
 
@@ -109,9 +159,7 @@ class _JlptQuizPageState extends ConsumerState<JlptQuizPage> {
     final colorScheme = Theme.of(context).colorScheme;
 
     return Scaffold(
-      appBar: AppBar(
-        title: Text(widget.title),
-      ),
+      appBar: AppBar(title: Text(widget.title)),
       body: SafeArea(
         child: Padding(
           padding: const EdgeInsets.all(16),
@@ -145,9 +193,9 @@ class _JlptQuizPageState extends ConsumerState<JlptQuizPage> {
             Text(
               '${_index + 1}/$total',
               style: Theme.of(context).textTheme.bodySmall?.copyWith(
-                    fontWeight: FontWeight.w600,
-                    color: colorScheme.onSurfaceVariant,
-                  ),
+                fontWeight: FontWeight.w600,
+                color: colorScheme.onSurfaceVariant,
+              ),
             ),
           ],
         ),
@@ -253,10 +301,8 @@ class _JlptQuizPageState extends ConsumerState<JlptQuizPage> {
                 // 题干
                 Text(
                   q.prompt,
-                  style: Theme.of(context).textTheme.titleLarge?.copyWith(
-                        fontWeight: FontWeight.bold,
-                        height: 1.45,
-                      ),
+                  style: Theme.of(context).textTheme.titleLarge
+                      ?.copyWith(fontWeight: FontWeight.bold, height: 1.45),
                 ),
                 const SizedBox(height: 16),
 
@@ -388,8 +434,9 @@ class _JlptQuizPageState extends ConsumerState<JlptQuizPage> {
                 isCorrect ? '回答正确！' : '回答错误（已自动收入错题本）',
                 style: TextStyle(
                   fontWeight: FontWeight.bold,
-                  color:
-                      isCorrect ? Colors.green.shade700 : Colors.red.shade700,
+                  color: isCorrect
+                      ? Colors.green.shade700
+                      : Colors.red.shade700,
                 ),
               ),
             ],
@@ -413,6 +460,173 @@ class _JlptQuizPageState extends ConsumerState<JlptQuizPage> {
             _DetailRow(label: '易混辨析', content: q.similarComparison!),
           if (q.exampleSentence != null && q.exampleSentence!.isNotEmpty)
             _DetailRow(label: '典型例句', content: q.exampleSentence!),
+          const SizedBox(height: 10),
+          const Divider(height: 1),
+          const SizedBox(height: 12),
+          _buildAiExplanationSection(isCorrect, colorScheme),
+        ],
+      ),
+    );
+  }
+
+  Widget _buildAiExplanationSection(bool isCorrect, ColorScheme colorScheme) {
+    if (_aiExplanation == null && !_isAiLoading) {
+      return Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          if (_aiError != null) ...[
+            Container(
+              margin: const EdgeInsets.only(bottom: 10),
+              padding: const EdgeInsets.all(10),
+              decoration: BoxDecoration(
+                color: colorScheme.errorContainer,
+                borderRadius: BorderRadius.circular(10),
+              ),
+              child: Text(
+                _aiError!,
+                style: TextStyle(
+                  fontSize: 13,
+                  color: colorScheme.onErrorContainer,
+                ),
+              ),
+            ),
+          ],
+          FilledButton.tonalIcon(
+            onPressed: _requestAiExplanation,
+            icon: const Icon(Icons.auto_awesome_rounded, size: 18),
+            label: Text(isCorrect ? 'AI 深度拓展与逐项排错' : 'AI 错题精讲（逐项排错）'),
+          ),
+        ],
+      );
+    }
+
+    if (_isAiLoading) {
+      return Row(
+        children: [
+          const SizedBox(
+            width: 16,
+            height: 16,
+            child: CircularProgressIndicator(strokeWidth: 2),
+          ),
+          const SizedBox(width: 10),
+          Text(
+            'AI 正在拆解考点与干扰项…',
+            style: TextStyle(
+              fontSize: 13.5,
+              color: colorScheme.onSurfaceVariant,
+            ),
+          ),
+        ],
+      );
+    }
+
+    final ai = _aiExplanation!;
+    return Container(
+      width: double.infinity,
+      padding: const EdgeInsets.all(14),
+      decoration: BoxDecoration(
+        color: colorScheme.primaryContainer.withValues(alpha: 0.35),
+        borderRadius: BorderRadius.circular(14),
+        border: Border.all(color: colorScheme.primary.withValues(alpha: 0.25)),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Row(
+            children: [
+              Icon(
+                Icons.auto_awesome_rounded,
+                size: 18,
+                color: colorScheme.primary,
+              ),
+              const SizedBox(width: 6),
+              Text(
+                'AI 深度精讲',
+                style: TextStyle(
+                  fontWeight: FontWeight.bold,
+                  color: colorScheme.primary,
+                ),
+              ),
+            ],
+          ),
+          const SizedBox(height: 10),
+          if (!isCorrect && ai.mistakeReason.isNotEmpty)
+            _DetailRow(label: '错因诊断', content: ai.mistakeReason),
+          if (ai.summary.isNotEmpty)
+            _DetailRow(label: '解题思路', content: ai.summary),
+          if (ai.optionNotes.isNotEmpty) ...[
+            Text(
+              '逐项排错',
+              style: TextStyle(
+                fontSize: 12,
+                fontWeight: FontWeight.bold,
+                color: colorScheme.primary,
+              ),
+            ),
+            const SizedBox(height: 4),
+            ...ai.optionNotes.map(
+              (n) => Padding(
+                padding: const EdgeInsets.only(bottom: 6),
+                child: Text(
+                  '• ${n.option}：${n.analysis}',
+                  style: const TextStyle(fontSize: 13.5, height: 1.45),
+                ),
+              ),
+            ),
+            const SizedBox(height: 4),
+          ],
+          if (ai.memoryTip.isNotEmpty)
+            _DetailRow(label: '速记避坑', content: ai.memoryTip),
+          if (ai.exampleJp.isNotEmpty) ...[
+            Text(
+              '举一反三',
+              style: TextStyle(
+                fontSize: 12,
+                fontWeight: FontWeight.bold,
+                color: colorScheme.primary,
+              ),
+            ),
+            const SizedBox(height: 4),
+            Row(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        ai.exampleJp,
+                        style: const TextStyle(
+                          fontSize: 14,
+                          fontWeight: FontWeight.w600,
+                          height: 1.45,
+                        ),
+                      ),
+                      if (ai.exampleCn.isNotEmpty)
+                        Text(
+                          ai.exampleCn,
+                          style: TextStyle(
+                            fontSize: 13,
+                            color: colorScheme.onSurfaceVariant,
+                            height: 1.4,
+                          ),
+                        ),
+                    ],
+                  ),
+                ),
+                IconButton(
+                  tooltip: '朗读例句',
+                  onPressed: () =>
+                      ref.read(ttsServiceProvider).speak(ai.exampleJp),
+                  icon: Icon(
+                    Icons.volume_up_rounded,
+                    size: 20,
+                    color: colorScheme.primary,
+                  ),
+                ),
+              ],
+            ),
+          ],
         ],
       ),
     );
@@ -434,9 +648,7 @@ class _JlptQuizPageState extends ConsumerState<JlptQuizPage> {
               children: [
                 Text(
                   '正确率 $accuracy%',
-                  style: Theme.of(context)
-                      .textTheme
-                      .headlineMedium
+                  style: Theme.of(context).textTheme.headlineMedium
                       ?.copyWith(fontWeight: FontWeight.bold),
                 ),
                 const SizedBox(height: 6),
@@ -497,11 +709,7 @@ class _TagChip extends StatelessWidget {
   final Color bg;
   final Color fg;
 
-  const _TagChip({
-    required this.label,
-    required this.bg,
-    required this.fg,
-  });
+  const _TagChip({required this.label, required this.bg, required this.fg});
 
   @override
   Widget build(BuildContext context) {
@@ -542,10 +750,7 @@ class _DetailRow extends StatelessWidget {
             ),
           ),
           const SizedBox(height: 2),
-          Text(
-            content,
-            style: const TextStyle(fontSize: 13.5, height: 1.5),
-          ),
+          Text(content, style: const TextStyle(fontSize: 13.5, height: 1.5)),
         ],
       ),
     );

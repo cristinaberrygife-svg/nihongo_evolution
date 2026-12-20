@@ -1,4 +1,6 @@
 import 'dart:convert';
+
+import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:http/http.dart' as http;
 import 'package:shared_preferences/shared_preferences.dart';
@@ -23,7 +25,7 @@ enum JlptCategory {
 class JlptQuestion {
   final String id;
   final String level; // N5, N4, N3, N2, N1
-  final String examSession; // 如：2024年7月、2023年12月
+  final String examSession; // 如：2024年7月、精选模拟
   final JlptCategory category;
   final String? passage; // 阅读短文
   final String? audioScript; // 听力原文（可配合 TTS 朗读与错后查看）
@@ -60,17 +62,25 @@ class JlptQuestion {
   });
 
   factory JlptQuestion.fromJson(Map<String, dynamic> json) {
+    final rawOptions = (json['options'] as List<dynamic>? ?? const [])
+        .map((e) => e.toString())
+        .toList();
+    final rawIndex = (json['correctIndex'] as num?)?.toInt() ?? 0;
+    final safeIndex = rawOptions.isEmpty
+        ? 0
+        : rawIndex.clamp(0, rawOptions.length - 1);
+
     return JlptQuestion(
-      id: json['id'] as String,
-      level: json['level'] as String,
+      id: (json['id'] ?? '').toString(),
+      level: (json['level'] ?? 'N5').toString(),
       examSession: (json['examSession'] as String?) ?? '精选模拟',
       category: JlptCategory.fromKey((json['category'] as String?) ?? 'vocab'),
       passage: json['passage'] as String?,
       audioScript: json['audioScript'] as String?,
       audioUrl: json['audioUrl'] as String?,
-      prompt: json['prompt'] as String,
-      options: (json['options'] as List<dynamic>).cast<String>(),
-      correctIndex: json['correctIndex'] as int,
+      prompt: (json['prompt'] ?? '').toString(),
+      options: rawOptions,
+      correctIndex: safeIndex,
       explanation: (json['explanation'] as String?) ?? '',
       grammarPoint: json['grammarPoint'] as String?,
       connection: json['connection'] as String?,
@@ -172,10 +182,7 @@ class JlptProgressNotifier extends Notifier<JlptProgressState> {
       nextMastered.remove(questionId);
     }
 
-    state = state.copyWith(
-      wrongCounts: nextWrong,
-      masteredIds: nextMastered,
-    );
+    state = state.copyWith(wrongCounts: nextWrong, masteredIds: nextMastered);
 
     final prefs = await SharedPreferences.getInstance();
     await prefs.setString(_keyWrongMap, jsonEncode(nextWrong));
@@ -194,10 +201,10 @@ class JlptProgressNotifier extends Notifier<JlptProgressState> {
 
 final jlptProgressProvider =
     NotifierProvider<JlptProgressNotifier, JlptProgressState>(
-  JlptProgressNotifier.new,
-);
+      JlptProgressNotifier.new,
+    );
 
-/// 题库状态（支持本地种子题 + 远程 JSON 自动更新缓存）
+/// 题库状态（支持本地内置题 + assets/data/jlpt_bank.json + 远程 JSON 自动更新缓存）
 class JlptBankState {
   final List<JlptQuestion> questions;
   final String version;
@@ -233,7 +240,7 @@ class JlptBankState {
     );
   }
 
-  /// 获取某个级别下的全部真题时间列表（按时间倒序）
+  /// 获取某个级别下的全部套题/年份列表（按名称倒序）
   List<String> sessionsForLevel(String level) {
     final set = questions
         .where((q) => q.level == level)
@@ -266,10 +273,13 @@ class JlptBankState {
 
 class JlptBankNotifier extends Notifier<JlptBankState> {
   static const List<String> levels = ['N5', 'N4', 'N3', 'N2', 'N1'];
+  static const String _assetBankPath = 'assets/data/jlpt_bank.json';
   static const String _keyCachedJson = 'jlpt_cached_bank_json_v1';
   static const String _keyVersion = 'jlpt_cached_bank_version_v1';
   static const String _keyRemoteUrl = 'jlpt_remote_bank_url_v1';
   static const String _keyLastSynced = 'jlpt_last_synced_ms_v1';
+
+  List<JlptQuestion> _bundledQuestions = _seedQuestions;
 
   @override
   JlptBankState build() {
@@ -280,23 +290,35 @@ class JlptBankNotifier extends Notifier<JlptBankState> {
   Future<void> _init() async {
     final prefs = await SharedPreferences.getInstance();
     final cachedRaw = prefs.getString(_keyCachedJson);
-    final version = prefs.getString(_keyVersion) ?? '1.0.0';
+    var version = prefs.getString(_keyVersion) ?? '1.0.0';
     final remoteUrl = prefs.getString(_keyRemoteUrl) ?? '';
     final lastSyncedMs = prefs.getInt(_keyLastSynced);
     final lastSynced = lastSyncedMs == null
         ? null
         : DateTime.fromMillisecondsSinceEpoch(lastSyncedMs);
 
-    var loaded = _seedQuestions;
+    // 1. 优先加载本地打包的 assets/data/jlpt_bank.json，并与内置种子题合并
+    final assetResult = await _loadAssetBank();
+    _bundledQuestions = _mergeQuestions(_seedQuestions, assetResult.questions);
+    if (assetResult.version != null &&
+        assetResult.version!.isNotEmpty &&
+        cachedRaw == null) {
+      version = assetResult.version!;
+    }
+
+    // 2. 合并已缓存的远程题库
+    var loaded = _bundledQuestions;
     if (cachedRaw != null && cachedRaw.isNotEmpty) {
       try {
         final decoded = jsonDecode(cachedRaw) as List<dynamic>;
         final remoteList = decoded
-            .map((e) => JlptQuestion.fromJson(e as Map<String, dynamic>))
+            .whereType()
+            .map((e) => JlptQuestion.fromJson(Map<String, dynamic>.from(e)))
+            .where((q) => q.id.isNotEmpty && q.options.isNotEmpty)
             .toList();
-        loaded = _mergeQuestions(_seedQuestions, remoteList);
+        loaded = _mergeQuestions(_bundledQuestions, remoteList);
       } catch (_) {
-        // 缓存损坏时自动回退到内置题库
+        // 缓存损坏时自动回退到本地题库
       }
     }
 
@@ -307,13 +329,46 @@ class JlptBankNotifier extends Notifier<JlptBankState> {
       lastSyncedAt: lastSynced,
     );
 
-    // 若配置了远程题库地址且距上次同步超过 24 小时，自动后台更新
+    // 3. 若配置了远程题库地址且距上次同步超过 24 小时，自动后台更新
     if (remoteUrl.isNotEmpty) {
-      final shouldAutoSync = lastSynced == null ||
+      final shouldAutoSync =
+          lastSynced == null ||
           DateTime.now().difference(lastSynced).inHours >= 24;
       if (shouldAutoSync) {
         await syncFromRemote();
       }
+    }
+  }
+
+  Future<({List<JlptQuestion> questions, String? version})>
+  _loadAssetBank() async {
+    try {
+      final rawText = await rootBundle.loadString(_assetBankPath);
+      if (rawText.trim().isEmpty) {
+        return (questions: const <JlptQuestion>[], version: null);
+      }
+      final body = jsonDecode(rawText);
+      String? assetVersion;
+      List<dynamic> rawList;
+
+      if (body is Map) {
+        assetVersion = body['version']?.toString();
+        rawList = (body['questions'] as List<dynamic>?) ?? const [];
+      } else if (body is List) {
+        rawList = body;
+      } else {
+        return (questions: const <JlptQuestion>[], version: null);
+      }
+
+      final parsed = rawList
+          .whereType()
+          .map((e) => JlptQuestion.fromJson(Map<String, dynamic>.from(e)))
+          .where((q) => q.id.isNotEmpty && q.options.isNotEmpty)
+          .toList();
+      return (questions: parsed, version: assetVersion);
+    } catch (_) {
+      // 尚未生成 assets/data/jlpt_bank.json 时静默回退到内置种子题
+      return (questions: const <JlptQuestion>[], version: null);
     }
   }
 
@@ -361,9 +416,11 @@ class JlptBankNotifier extends Notifier<JlptBankState> {
       }
 
       final parsed = rawList
-          .map((e) => JlptQuestion.fromJson(e as Map<String, dynamic>))
+          .whereType()
+          .map((e) => JlptQuestion.fromJson(Map<String, dynamic>.from(e)))
+          .where((q) => q.id.isNotEmpty && q.options.isNotEmpty)
           .toList();
-      final merged = _mergeQuestions(_seedQuestions, parsed);
+      final merged = _mergeQuestions(_bundledQuestions, parsed);
       final now = DateTime.now();
 
       final prefs = await SharedPreferences.getInstance();
@@ -385,10 +442,7 @@ class JlptBankNotifier extends Notifier<JlptBankState> {
       );
       return true;
     } catch (e) {
-      state = state.copyWith(
-        isSyncing: false,
-        syncMessage: '同步失败：$e',
-      );
+      state = state.copyWith(isSyncing: false, syncMessage: '同步失败：$e');
       return false;
     }
   }
@@ -402,12 +456,12 @@ class JlptBankNotifier extends Notifier<JlptBankState> {
       map[q.id] = q;
     }
     for (final q in incoming) {
-      map[q.id] = q; // 远程同 ID 题目优先覆盖，支持在线勘误
+      map[q.id] = q; // 同 ID 题目优先覆盖，支持在线勘误
     }
     return map.values.toList();
   }
 
-  /// 内置种子题库（按级别 + 真题时间 + 4 大板块 + 语法深度详解）
+  /// 内置种子题库（兜底题，完整题库由 assets/data/jlpt_bank.json 提供）
   static const List<JlptQuestion> _seedQuestions = [
     // ===== N5 =====
     JlptQuestion(
@@ -443,15 +497,9 @@ class JlptBankNotifier extends Notifier<JlptBankState> {
       level: 'N5',
       examSession: '2024年7月',
       category: JlptCategory.reading,
-      passage:
-          'わたしは まいにち バスで がっこうへ いきます。うちから がっこうまで 30ぷん かかります。きのうは あめでしたから、ちちの くるまで いきました。',
+      passage: 'わたしは まいにち バスで がっこうへ いきます。うちから がっこうまで 30ぷん かかります。きのうは あめでしたから、ちちの くるまで いきました。',
       prompt: 'きのう、どうやって がっこうへ いきましたか。',
-      options: [
-        'バスで いきました',
-        'あるいて いきました',
-        'ちちの くるまで いきました',
-        'でんしゃで いきました',
-      ],
+      options: ['バスで いきました', 'あるいて いきました', 'ちちの くるまで いきました', 'でんしゃで いきました'],
       correctIndex: 2,
       explanation: '文中明确写到「きのうは あめでしたから、ちちの くるまで いきました」。',
     ),
@@ -460,8 +508,7 @@ class JlptBankNotifier extends Notifier<JlptBankState> {
       level: 'N5',
       examSession: '2024年7月',
       category: JlptCategory.listening,
-      audioScript:
-          'おとこのひと：すみません、えきは どこですか。おんなのひと：まっすぐ いって、ふたつめの かどを みぎに まがってください。ひだりがわに あります。',
+      audioScript: 'おとこのひと：すみません、えきは どこですか。おんなのひと：まっすぐ いって、ふたつめの かどを みぎに まがってください。ひだりがわに あります。',
       prompt: 'えきは どこに ありますか。',
       options: [
         'ひとつめの かどを みぎ',
@@ -497,8 +544,7 @@ class JlptBankNotifier extends Notifier<JlptBankState> {
       level: 'N3',
       examSession: '2023年12月',
       category: JlptCategory.listening,
-      audioScript:
-          '女：あしたの会議、午後二時からでしたよね。男：あ、さっき部長から連絡があって、三時に変更になったんです。資料のコピーはもう終わっています。',
+      audioScript: '女：あしたの会議、午後二時からでしたよね。男：あ、さっき部長から連絡があって、三時に変更になったんです。資料のコピーはもう終わっています。',
       prompt: 'あしたの会議は何時から始まりますか。',
       options: ['午後一時', '午後二時', '午後三時', '午後四時'],
       correctIndex: 2,
