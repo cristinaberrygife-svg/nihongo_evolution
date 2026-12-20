@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:nihongo_evolution/features/ai/ai_center_page.dart';
+import 'package:nihongo_evolution/features/grammar/grammar_page.dart';
 import 'package:nihongo_evolution/features/home/home_page.dart';
 import 'package:nihongo_evolution/features/jlpt/jlpt_page.dart';
 import 'package:nihongo_evolution/features/vocab/vocab_page.dart';
@@ -35,6 +36,14 @@ final appRouterProvider = Provider<GoRouter>((ref) {
           StatefulShellBranch(
             routes: [
               GoRoute(
+                path: '/grammar',
+                builder: (context, state) => const GrammarPage(),
+              ),
+            ],
+          ),
+          StatefulShellBranch(
+            routes: [
+              GoRoute(
                 path: '/exam',
                 builder: (context, state) => const JlptPage(),
               ),
@@ -54,7 +63,7 @@ final appRouterProvider = Provider<GoRouter>((ref) {
   );
 });
 
-/// 带底部 4 标签导航栏的主容器
+/// 带底部 5 标签导航栏的主容器
 class _MainShellPage extends StatelessWidget {
   const _MainShellPage({required this.navigationShell});
 
@@ -82,6 +91,11 @@ class _MainShellPage extends StatelessWidget {
             icon: Icon(Icons.style_outlined),
             selectedIcon: Icon(Icons.style_rounded),
             label: '背词',
+          ),
+          NavigationDestination(
+            icon: Icon(Icons.menu_book_outlined),
+            selectedIcon: Icon(Icons.menu_book_rounded),
+            label: '语法',
           ),
           NavigationDestination(
             icon: Icon(Icons.assignment_outlined),
