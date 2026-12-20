@@ -1,4 +1,5 @@
 import 'dart:convert';
+
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -11,7 +12,6 @@ import 'package:shared_preferences/shared_preferences.dart';
 typedef VocabList = List<VocabItem>;
 typedef ProgressMap = Map<int, VocabProgress>;
 
-/// 全局当前锁定的目标词书等级（默认 N5，可在词单页切换固定）
 /// 全局当前锁定的目标词书等级（默认 N5，会自动持久化到本地）
 class TargetLevelNotifier extends Notifier<String> {
   static const String _prefKey = 'locked_target_level';
@@ -40,6 +40,7 @@ class TargetLevelNotifier extends Notifier<String> {
     await prefs.setString(_prefKey, level);
   }
 }
+
 final targetLevelProvider = NotifierProvider<TargetLevelNotifier, String>(
   TargetLevelNotifier.new,
 );
@@ -52,10 +53,7 @@ final vocabRepositoryProvider = Provider<VocabRepository>((ref) {
 
 /// 词条 + 用户记忆进度的组合模型（供背词页面直接使用）
 class VocabStudyCard {
-  const VocabStudyCard({
-    required this.item,
-    required this.progress,
-  });
+  const VocabStudyCard({required this.item, required this.progress});
 
   final VocabItem item;
   final VocabProgress progress;
@@ -112,10 +110,13 @@ class VocabRepository {
     'N1': 'JLPT 历年 N1 词单',
   };
 
+  static const String _webProgressPrefKey = 'web_vocab_progress_v1';
+  static const String _webStatsPrefKey = 'web_study_logs_v1';
+
   final Map<String, VocabList> _levelCache = {};
   final ProgressMap _webProgressMap = {};
-  int _webNewCount = 0;
-  int _webReviewCount = 0;
+  final Map<String, TodayStudyStats> _webDailyStats = {};
+  bool _webLoaded = false;
 
   String _normalizeLevel(String? jlptLevel) {
     if (jlptLevel != null) {
@@ -125,6 +126,73 @@ class VocabRepository {
       }
     }
     return 'N5';
+  }
+
+  /// Web 端首次访问时从 SharedPreferences (localStorage) 恢复进度与打卡统计
+  Future<void> _ensureWebLoaded() async {
+    if (!kIsWeb || _webLoaded) return;
+    _webLoaded = true;
+
+    final prefs = await SharedPreferences.getInstance();
+
+    final rawProgress = prefs.getString(_webProgressPrefKey);
+    if (rawProgress != null && rawProgress.isNotEmpty) {
+      try {
+        final decoded = jsonDecode(rawProgress);
+        if (decoded is Map) {
+          for (final entry in decoded.entries) {
+            final vocabId = int.tryParse(entry.key.toString());
+            if (vocabId == null || entry.value is! Map) continue;
+            final map = Map<String, Object?>.from(entry.value as Map);
+            _webProgressMap[vocabId] = VocabProgress.fromMap(map);
+          }
+        }
+      } catch (e) {
+        if (kDebugMode) {
+          debugPrint('[VocabRepository] Web 进度读取失败: $e');
+        }
+      }
+    }
+
+    final rawStats = prefs.getString(_webStatsPrefKey);
+    if (rawStats != null && rawStats.isNotEmpty) {
+      try {
+        final decoded = jsonDecode(rawStats);
+        if (decoded is Map) {
+          for (final entry in decoded.entries) {
+            if (entry.value is! Map) continue;
+            final val = entry.value as Map;
+            _webDailyStats[entry.key.toString()] = TodayStudyStats(
+              newWordsCount: (val['new_words_count'] as num?)?.toInt() ?? 0,
+              reviewCount: (val['review_count'] as num?)?.toInt() ?? 0,
+            );
+          }
+        }
+      } catch (e) {
+        if (kDebugMode) {
+          debugPrint('[VocabRepository] Web 统计读取失败: $e');
+        }
+      }
+    }
+  }
+
+  Future<void> _saveWebData() async {
+    final prefs = await SharedPreferences.getInstance();
+
+    final progressJson = {
+      for (final entry in _webProgressMap.entries)
+        entry.key.toString(): entry.value.toMap(),
+    };
+    await prefs.setString(_webProgressPrefKey, jsonEncode(progressJson));
+
+    final statsJson = {
+      for (final entry in _webDailyStats.entries)
+        entry.key: {
+          'new_words_count': entry.value.newWordsCount,
+          'review_count': entry.value.reviewCount,
+        },
+    };
+    await prefs.setString(_webStatsPrefKey, jsonEncode(statsJson));
   }
 
   /// 按等级按需加载对应 JSON 词书（n5.json ~ n1.json）并缓存
@@ -165,6 +233,7 @@ class VocabRepository {
   /// 统一读取用户全部词条的记忆进度
   Future<ProgressMap> _loadProgressMap() async {
     if (kIsWeb) {
+      await _ensureWebLoaded();
       return _webProgressMap;
     }
 
@@ -271,14 +340,19 @@ class VocabRepository {
   ) async {
     final nextProgress = SrsCalculator.calculateNext(card.progress, rating);
     final isFirstTime = card.isNew;
+    final todayStr = _formatDate(DateTime.now());
 
     if (kIsWeb) {
+      await _ensureWebLoaded();
       _webProgressMap[card.item.id] = nextProgress;
-      if (isFirstTime) {
-        _webNewCount++;
-      } else {
-        _webReviewCount++;
-      }
+      final current =
+          _webDailyStats[todayStr] ??
+          const TodayStudyStats(newWordsCount: 0, reviewCount: 0);
+      _webDailyStats[todayStr] = TodayStudyStats(
+        newWordsCount: current.newWordsCount + (isFirstTime ? 1 : 0),
+        reviewCount: current.reviewCount + (isFirstTime ? 0 : 1),
+      );
+      await _saveWebData();
       return nextProgress;
     }
 
@@ -292,7 +366,6 @@ class VocabRepository {
     );
 
     // 2. 累加今日学习打卡记录
-    final todayStr = _formatDate(DateTime.now());
     await userDb.rawInsert(
       '''
       INSERT INTO study_logs (study_date, new_words_count, review_count)
@@ -309,15 +382,15 @@ class VocabRepository {
 
   /// 获取今日新学与复习数量统计
   Future<TodayStudyStats> getTodayStats() async {
+    final todayStr = _formatDate(DateTime.now());
+
     if (kIsWeb) {
-      return TodayStudyStats(
-        newWordsCount: _webNewCount,
-        reviewCount: _webReviewCount,
-      );
+      await _ensureWebLoaded();
+      return _webDailyStats[todayStr] ??
+          const TodayStudyStats(newWordsCount: 0, reviewCount: 0);
     }
 
     final userDb = await _db.userDb;
-    final todayStr = _formatDate(DateTime.now());
     final rows = await userDb.query(
       'study_logs',
       where: 'study_date = ?',
@@ -348,10 +421,7 @@ class VocabRepository {
       final progress = progressMap[item.id];
       if (progress == null) {
         newCards.add(
-          VocabStudyCard(
-            item: item,
-            progress: VocabProgress.initial(item.id),
-          ),
+          VocabStudyCard(item: item, progress: VocabProgress.initial(item.id)),
         );
       } else if (progress.nextReviewAt == null ||
           progress.nextReviewAt! <= nowMs) {
