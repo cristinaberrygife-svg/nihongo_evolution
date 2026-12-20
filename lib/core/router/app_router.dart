@@ -1,9 +1,10 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
-import 'package:nihongo_evolution/features/vocab/vocab_page.dart';
+import 'package:nihongo_evolution/features/ai/ai_center_page.dart';
 import 'package:nihongo_evolution/features/home/home_page.dart';
 import 'package:nihongo_evolution/features/jlpt/jlpt_page.dart';
+import 'package:nihongo_evolution/features/vocab/vocab_page.dart';
 
 /// 全局路由 Provider
 final appRouterProvider = Provider<GoRouter>((ref) {
@@ -43,11 +44,7 @@ final appRouterProvider = Provider<GoRouter>((ref) {
             routes: [
               GoRoute(
                 path: '/ai',
-                builder: (context, state) => const _PlaceholderPage(
-                  title: 'AI 中心',
-                  subtitle: 'AI 语法解析与口语陪练',
-                  icon: Icons.auto_awesome_rounded,
-                ),
+                builder: (context, state) => const AiCenterPage(),
               ),
             ],
           ),
@@ -97,38 +94,6 @@ class _MainShellPage extends StatelessWidget {
             label: 'AI',
           ),
         ],
-      ),
-    );
-  }
-}
-
-/// 临时占位页面（后续开发各模块时逐个替换）
-class _PlaceholderPage extends StatelessWidget {
-  const _PlaceholderPage({
-    required this.title,
-    required this.subtitle,
-    required this.icon,
-  });
-
-  final String title;
-  final String subtitle;
-  final IconData icon;
-
-  @override
-  Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(title: Text(title)),
-      body: Center(
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          children: [
-            Icon(icon, size: 64, color: Theme.of(context).colorScheme.primary),
-            const SizedBox(height: 16),
-            Text(title, style: Theme.of(context).textTheme.headlineSmall),
-            const SizedBox(height: 8),
-            Text(subtitle, style: Theme.of(context).textTheme.bodyMedium),
-          ],
-        ),
       ),
     );
   }
