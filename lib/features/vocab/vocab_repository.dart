@@ -219,6 +219,7 @@ class VocabRepository {
             partOfSpeech: entry['partOfSpeech'] as String?,
             meaningJp: entry['meaningJp'] as String?,
             exampleJp: entry['exampleJp'] as String?,
+            exampleTokens: parseExampleTokens(entry['exampleTokens']),
             exampleCn: entry['exampleCn'] as String?,
             memoryTip: entry['memoryTip'] as String?,
           ),

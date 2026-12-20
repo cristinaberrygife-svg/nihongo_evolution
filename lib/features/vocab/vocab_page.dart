@@ -6,6 +6,7 @@ import 'package:nihongo_evolution/features/home/home_page.dart';
 import 'package:nihongo_evolution/features/vocab/deck_list_page.dart';
 import 'package:nihongo_evolution/features/vocab/srs_calculator.dart';
 import 'package:nihongo_evolution/features/vocab/vocab_repository.dart';
+import 'package:nihongo_evolution/widgets/interactive_example_text.dart';
 
 import 'vocab_ai_section.dart';
 import 'study_settings_dialog.dart';
@@ -379,6 +380,7 @@ class _VocabPageState extends ConsumerState<VocabPage> {
                 initialExampleJp: item.exampleJp,
                 initialExampleCn: item.exampleCn,
                 initialMemoryTip: item.memoryTip,
+                initialExampleTokens: item.exampleTokens,
               ),
               const SizedBox(height: 20),
 
@@ -398,10 +400,11 @@ class _VocabPageState extends ConsumerState<VocabPage> {
               ),
               const SizedBox(height: 10),
               if (item.exampleJp != null && item.exampleJp!.isNotEmpty) ...[
-                Text(
-                  item.exampleJp!,
-                  style: Theme.of(context).textTheme.titleMedium
-                      ?.copyWith(height: 1.5),
+                InteractiveExampleText(
+                  fallbackText: item.exampleJp!,
+                  tokens: item.exampleTokens,
+                  fontSize: 16,
+                  onSpeak: _speak,
                 ),
                 if (item.exampleCn != null && item.exampleCn!.isNotEmpty) ...[
                   const SizedBox(height: 8),

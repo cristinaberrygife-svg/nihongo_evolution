@@ -1,3 +1,35 @@
+/// 例句分词与注音单元（用于振假名渲染与点词查词）
+class ExampleToken {
+  const ExampleToken({
+    required this.surface,
+    this.reading = '',
+    this.meaning = '',
+  });
+
+  final String surface;
+  final String reading;
+  final String meaning;
+
+  factory ExampleToken.fromJson(Map<String, dynamic> json) {
+    return ExampleToken(
+      surface: (json['s'] ?? '').toString(),
+      reading: (json['r'] ?? '').toString(),
+      meaning: (json['m'] ?? '').toString(),
+    );
+  }
+
+  Map<String, dynamic> toJson() => {'s': surface, 'r': reading, 'm': meaning};
+}
+
+List<ExampleToken> parseExampleTokens(Object? raw) {
+  if (raw is! List) return const [];
+  return raw
+      .whereType()
+      .map((e) => ExampleToken.fromJson(Map<String, dynamic>.from(e)))
+      .where((e) => e.surface.isNotEmpty)
+      .toList(growable: false);
+}
+
 /// 词库单词模型（兼容 JSON 外置词库与 SQLite 词库表）
 class VocabItem {
   const VocabItem({
@@ -12,6 +44,7 @@ class VocabItem {
     this.exampleJp,
     this.exampleCn,
     this.memoryTip,
+    this.exampleTokens = const [],
   });
 
   final int id;
@@ -27,6 +60,7 @@ class VocabItem {
   final String? exampleJp;
   final String? exampleCn;
   final String? memoryTip;
+  final List<ExampleToken> exampleTokens;
 
   factory VocabItem.fromMap(Map<String, Object?> map) {
     return VocabItem(
@@ -41,6 +75,7 @@ class VocabItem {
       exampleJp: map['example_jp'] as String?,
       exampleCn: map['example_cn'] as String?,
       memoryTip: map['memory_tip'] as String?,
+      exampleTokens: parseExampleTokens(map['example_tokens']),
     );
   }
 
@@ -57,6 +92,7 @@ class VocabItem {
       exampleJp: json['exampleJp'] as String?,
       exampleCn: json['exampleCn'] as String?,
       memoryTip: json['memoryTip'] as String?,
+      exampleTokens: parseExampleTokens(json['exampleTokens']),
     );
   }
 }

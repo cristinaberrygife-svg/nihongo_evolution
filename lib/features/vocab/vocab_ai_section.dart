@@ -1,8 +1,11 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:nihongo_evolution/core/services/tts_service.dart';
+import 'package:nihongo_evolution/widgets/interactive_example_text.dart';
+
 import 'ai_config_service.dart';
 import 'vocab_ai_service.dart';
-import 'package:nihongo_evolution/core/services/tts_service.dart';
+import 'vocab_model.dart';
 
 /// 词卡背面的 AI 例句与记忆技巧区块（自动读缓存 + 按需生成 + 接口配置弹窗）
 class VocabAiSection extends ConsumerStatefulWidget {
@@ -14,6 +17,7 @@ class VocabAiSection extends ConsumerStatefulWidget {
   final String? initialExampleJp;
   final String? initialExampleCn;
   final String? initialMemoryTip;
+  final List<ExampleToken> initialExampleTokens;
 
   const VocabAiSection({
     super.key,
@@ -25,6 +29,7 @@ class VocabAiSection extends ConsumerStatefulWidget {
     this.initialExampleJp,
     this.initialExampleCn,
     this.initialMemoryTip,
+    this.initialExampleTokens = const [],
   });
 
   @override
@@ -108,7 +113,9 @@ class _VocabAiSectionState extends ConsumerState<VocabAiSection> {
           ),
           FilledButton(
             onPressed: () async {
-              await ref.read(aiConfigProvider.notifier).save(
+              await ref
+                  .read(aiConfigProvider.notifier)
+                  .save(
                     baseUrl: urlCtrl.text,
                     apiKey: keyCtrl.text,
                     model: modelCtrl.text,
@@ -143,7 +150,9 @@ class _VocabAiSectionState extends ConsumerState<VocabAiSection> {
     setState(() => _isLoading = true);
 
     try {
-      final result = await ref.read(vocabAiServiceProvider).generateAndCache(
+      final result = await ref
+          .read(vocabAiServiceProvider)
+          .generateAndCache(
             vocabId: widget.vocabId,
             word: widget.word,
             reading: widget.reading,
@@ -160,9 +169,8 @@ class _VocabAiSectionState extends ConsumerState<VocabAiSection> {
       if (!mounted || widget.vocabId != targetId) return;
       setState(() => _isLoading = false);
       final msg = e.toString().replaceFirst('Exception: ', '');
-      ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(content: Text('生成失败：$msg')),
-      );
+      ScaffoldMessenger.of(context)
+          .showSnackBar(SnackBar(content: Text('生成失败：$msg')));
     }
   }
 
@@ -172,7 +180,8 @@ class _VocabAiSectionState extends ConsumerState<VocabAiSection> {
     final exampleCn = _cached?.exampleCn ?? widget.initialExampleCn;
     final memoryTip = _cached?.memoryTip ?? widget.initialMemoryTip;
 
-    final hasContent = (exampleJp != null && exampleJp.isNotEmpty) ||
+    final hasContent =
+        (exampleJp != null && exampleJp.isNotEmpty) ||
         (memoryTip != null && memoryTip.isNotEmpty);
 
     final colorScheme = Theme.of(context).colorScheme;
@@ -265,13 +274,13 @@ class _VocabAiSectionState extends ConsumerState<VocabAiSection> {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Expanded(
-                  child: Text(
-                    exampleJp,
-                    style: const TextStyle(
-                      fontSize: 15,
-                      fontWeight: FontWeight.w500,
-                      height: 1.5,
-                    ),
+                  child: InteractiveExampleText(
+                    fallbackText: exampleJp,
+                    tokens: _cached != null
+                        ? const []
+                        : widget.initialExampleTokens,
+                    fontSize: 15,
+                    onSpeak: (w) => ref.read(ttsServiceProvider).speak(w),
                   ),
                 ),
                 const SizedBox(width: 4),
@@ -285,8 +294,10 @@ class _VocabAiSectionState extends ConsumerState<VocabAiSection> {
                     color: colorScheme.primary,
                   ),
                   padding: EdgeInsets.zero,
-                  constraints:
-                      const BoxConstraints(minWidth: 32, minHeight: 32),
+                  constraints: const BoxConstraints(
+                    minWidth: 32,
+                    minHeight: 32,
+                  ),
                 ),
               ],
             ),
