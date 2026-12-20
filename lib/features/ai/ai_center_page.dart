@@ -1,8 +1,7 @@
-import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:flutter_tts/flutter_tts.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:nihongo_evolution/core/services/tts_service.dart';
 import 'package:nihongo_evolution/features/ai/ai_center_service.dart';
 import 'package:nihongo_evolution/features/vocab/ai_config_service.dart';
 
@@ -16,97 +15,23 @@ class AiCenterPage extends ConsumerStatefulWidget {
 class _AiCenterPageState extends ConsumerState<AiCenterPage>
     with SingleTickerProviderStateMixin {
   late final TabController _tabController;
-  final FlutterTts _tts = FlutterTts();
+  late final TtsService _ttsService;
   String _targetLevel = 'N3';
-  bool _ttsReady = false;
-  Map<String, String>? _jaVoice;
 
   static const List<String> _levels = ['N5', 'N4', 'N3', 'N2', 'N1'];
-
-  double get _normalSpeechRate => kIsWeb ? 1.0 : 0.5;
 
   @override
   void initState() {
     super.initState();
     _tabController = TabController(length: 2, vsync: this);
-    _initTts();
-  }
-
-  Future<bool> _ensureJapaneseVoice() async {
-    if (_jaVoice != null) {
-      await _tts.setLanguage(_jaVoice!['locale'] ?? 'ja-JP');
-      await _tts.setVoice(_jaVoice!);
-      return true;
-    }
-
-    try {
-      final rawVoices = await _tts.getVoices;
-      if (rawVoices is List) {
-        Map<String, String>? best;
-        for (final item in rawVoices) {
-          if (item is! Map) continue;
-          final name = (item['name'] ?? '').toString();
-          final locale = (item['locale'] ?? '').toString();
-          if (name.isEmpty) continue;
-
-          final lowerLocale = locale.toLowerCase();
-          final lowerName = name.toLowerCase();
-          final isJa =
-              lowerLocale.startsWith('ja') ||
-              lowerName.contains('japanese') ||
-              lowerName.contains('nanami') ||
-              lowerName.contains('keita');
-          if (!isJa) continue;
-
-          final candidate = {
-            'name': name,
-            'locale': locale.isEmpty ? 'ja-JP' : locale,
-          };
-          if (lowerName.contains('nanami') ||
-              lowerName.contains('natural') ||
-              lowerName.contains('google')) {
-            best = candidate;
-            break;
-          }
-          best ??= candidate;
-        }
-
-        if (best != null) {
-          _jaVoice = best;
-          await _tts.setLanguage(best['locale'] ?? 'ja-JP');
-          await _tts.setVoice(best);
-          return true;
-        }
-      }
-    } catch (_) {}
-
-    await _tts.setLanguage('ja-JP');
-    return false;
-  }
-
-  Future<void> _initTts() async {
-    try {
-      await _tts.setLanguage('ja-JP');
-      await _tts.setSpeechRate(_normalSpeechRate);
-      await _tts.setPitch(1.0);
-      await _ensureJapaneseVoice();
-      _ttsReady = true;
-    } catch (_) {
-      _ttsReady = false;
-    }
+    _ttsService = ref.read(ttsServiceProvider);
   }
 
   Future<void> _speak(String text) async {
     final cleaned = text.trim();
     if (cleaned.isEmpty) return;
     try {
-      if (!_ttsReady) {
-        await _initTts();
-      }
-      await _tts.stop();
-      await _ensureJapaneseVoice();
-      await _tts.setSpeechRate(_normalSpeechRate);
-      await _tts.speak(cleaned);
+      await _ttsService.speak(cleaned);
     } catch (_) {
       if (!mounted) return;
       ScaffoldMessenger.of(context)
@@ -217,7 +142,7 @@ class _AiCenterPageState extends ConsumerState<AiCenterPage>
 
   @override
   void dispose() {
-    _tts.stop();
+    _ttsService.stop();
     _tabController.dispose();
     super.dispose();
   }
