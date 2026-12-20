@@ -18,11 +18,7 @@ class AiConfig {
       apiKey.trim().isNotEmpty &&
       model.trim().isNotEmpty;
 
-  AiConfig copyWith({
-    String? baseUrl,
-    String? apiKey,
-    String? model,
-  }) {
+  AiConfig copyWith({String? baseUrl, String? apiKey, String? model}) {
     return AiConfig(
       baseUrl: baseUrl ?? this.baseUrl,
       apiKey: apiKey ?? this.apiKey,
@@ -56,11 +52,7 @@ class AiConfigNotifier extends Notifier<AiConfig> {
     final apiKey = prefs.getString(_keyApiKey) ?? '';
     final model = prefs.getString(_keyModel) ?? defaultModel;
 
-    state = AiConfig(
-      baseUrl: baseUrl,
-      apiKey: apiKey,
-      model: model,
-    );
+    state = AiConfig(baseUrl: baseUrl, apiKey: apiKey, model: model);
   }
 
   Future<void> save({

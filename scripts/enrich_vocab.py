@@ -1,8 +1,8 @@
 import json
 import re
+import subprocess
 import tempfile
 import urllib.request
-import time
 import zipfile
 from pathlib import Path
 
@@ -25,45 +25,35 @@ def download_file(url: str, dest: Path, retries: int = 2) -> Path:
         return dest
     CACHE_DIR.mkdir(parents=True, exist_ok=True)
 
-    urls = []
+    urls = [url]
     if url.startswith("https://github.com/"):
         urls.extend([
             f"https://ghfast.top/{url}",
             f"https://gh-proxy.com/{url}",
-            url,
         ])
-    elif url.startswith("https://raw.githubusercontent.com/"):
-        parts = url.removeprefix("https://raw.githubusercontent.com/").split("/", 3)
-        if len(parts) == 4:
-            urls.append(f"https://cdn.jsdelivr.net/gh/{parts[0]}/{parts[1]}@{parts[2]}/{parts[3]}")
-        urls.append(url)
-    else:
-        urls.append(url)
 
     tmp_dest = dest.with_suffix(dest.suffix + ".part")
-    last_err = None
 
     for target_url in urls:
-        for attempt in range(1, retries + 1):
-            try:
-                req = urllib.request.Request(target_url, headers=HEADERS)
-                with urllib.request.urlopen(req, timeout=60) as resp, tmp_dest.open("wb") as out:
-                    while True:
-                        chunk = resp.read(65536)
-                        if not chunk:
-                            break
-                        out.write(chunk)
-                tmp_dest.replace(dest)
-                return dest
-            except Exception as exc:
-                last_err = exc
-                if tmp_dest.exists():
-                    tmp_dest.unlink()
-                print(f"    节点波动（第 {attempt}/{retries} 次），切换/重试中...")
-                time.sleep(1.5)
+        cmd = [
+            "curl.exe",
+            "-L",
+            "--fail",
+            "--retry", str(retries),
+            "--connect-timeout", "20",
+            "-A", HEADERS["User-Agent"],
+            "-o", str(tmp_dest),
+            target_url,
+        ]
+        result = subprocess.run(cmd, check=False)
+        if result.returncode == 0 and tmp_dest.exists() and tmp_dest.stat().st_size > 0:
+            tmp_dest.replace(dest)
+            return dest
+        if tmp_dest.exists():
+            tmp_dest.unlink()
+        print("    当前节点失败，自动切换下一个节点...")
 
-    raise RuntimeError(f"下载失败: {last_err}")
-    return dest
+    raise RuntimeError(f"所有节点均下载失败: {url}")
 
 
 def number_to_circled(num: int) -> str:
@@ -75,7 +65,6 @@ def number_to_circled(num: int) -> str:
 
 
 def normalize_key(text: str) -> str:
-    # 去掉常见括注或波浪号，提高词典匹配率
     cleaned = re.sub(r"[〜～・\s]", "", text or "")
     cleaned = re.sub(r"（.*?）|\(.*?\)", "", cleaned)
     return cleaned.strip()
@@ -157,8 +146,8 @@ def map_pos_tags(tags: list[str]) -> str | None:
 
 
 def load_jmdict_pos() -> tuple[dict[tuple[str, str], str], dict[str, str]]:
-    print("2/3 正在获取 JMdict 词性词典（首次下载约 15MB）...")
-    cached_zips = sorted(CACHE_DIR.glob("jmdict-eng-*.json.zip"))
+    print("2/3 正在获取 JMdict 词性词典（常用词版，约 2.5MB）...")
+    cached_zips = sorted(CACHE_DIR.glob("jmdict-eng-common-*.json.zip"))
     if cached_zips:
         zip_path = cached_zips[-1]
     else:
@@ -172,7 +161,7 @@ def load_jmdict_pos() -> tuple[dict[tuple[str, str], str], dict[str, str]]:
             if (
                 name.startswith("jmdict-eng-")
                 and name.endswith(".json.zip")
-                and "common" not in name
+                and "common" in name
             ):
                 target_asset = asset
                 break

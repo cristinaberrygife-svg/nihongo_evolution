@@ -6,16 +6,12 @@ import 'package:nihongo_evolution/features/vocab/vocab_repository.dart';
 
 /// 首页仪表盘数据模型（绑定当前锁定的目标词书）
 class HomeDashboardData {
-  const HomeDashboardData({
-    required this.deck,
-    required this.todayStats,
-  });
+  const HomeDashboardData({required this.deck, required this.todayStats});
 
   final VocabDeckSummary deck;
   final TodayStudyStats todayStats;
 
-  int get todayTotalCount =>
-      todayStats.newWordsCount + todayStats.reviewCount;
+  int get todayTotalCount => todayStats.newWordsCount + todayStats.reviewCount;
 }
 
 /// 首页数据 Provider（切换词单或提交背词后自动刷新）
@@ -25,10 +21,7 @@ final homeDashboardProvider = FutureProvider<HomeDashboardData>((ref) async {
   final deck = await repo.getDeckSummary(currentLevel);
   final stats = await repo.getTodayStats();
 
-  return HomeDashboardData(
-    deck: deck,
-    todayStats: stats,
-  );
+  return HomeDashboardData(deck: deck, todayStats: stats);
 });
 
 class HomePage extends ConsumerWidget {
@@ -36,11 +29,8 @@ class HomePage extends ConsumerWidget {
 
   Future<void> _openDeckSwitcher(BuildContext context, WidgetRef ref) async {
     ref.invalidate(allDeckSummariesProvider);
-    await Navigator.of(context).push<String>(
-      MaterialPageRoute(
-        builder: (_) => const DeckListPage(),
-      ),
-    );
+    await Navigator.of(context)
+        .push<String>(MaterialPageRoute(builder: (_) => const DeckListPage()));
   }
 
   @override
@@ -61,9 +51,7 @@ class HomePage extends ConsumerWidget {
       ),
       body: dashboardAsync.when(
         loading: () => const Center(child: CircularProgressIndicator()),
-        error: (error, _) => Center(
-          child: Text('加载失败：$error'),
-        ),
+        error: (error, _) => Center(child: Text('加载失败：$error')),
         data: (data) => SafeArea(
           child: SingleChildScrollView(
             padding: const EdgeInsets.all(16),
@@ -76,9 +64,8 @@ class HomePage extends ConsumerWidget {
                 const SizedBox(height: 20),
                 Text(
                   '快捷入口',
-                  style: Theme.of(context).textTheme.titleMedium?.copyWith(
-                        fontWeight: FontWeight.bold,
-                      ),
+                  style: Theme.of(context).textTheme.titleMedium
+                      ?.copyWith(fontWeight: FontWeight.bold),
                 ),
                 const SizedBox(height: 10),
                 _buildQuickEntryCard(
@@ -91,18 +78,18 @@ class HomePage extends ConsumerWidget {
                 const SizedBox(height: 10),
                 _buildQuickEntryCard(
                   context,
-                  icon: Icons.menu_book_rounded,
-                  title: '精读与跟读',
-                  subtitle: '文章精读、假名标注与影子跟读（阶段三）',
-                  onTap: () => context.go('/reading'),
-                ),
-                const SizedBox(height: 10),
-                _buildQuickEntryCard(
-                  context,
                   icon: Icons.assignment_rounded,
                   title: 'JLPT 真题模考',
                   subtitle: 'N5–N1 模拟测试与错题归档',
                   onTap: () => context.go('/exam'),
+                ),
+                const SizedBox(height: 10),
+                _buildQuickEntryCard(
+                  context,
+                  icon: Icons.auto_awesome_rounded,
+                  title: 'AI 中心',
+                  subtitle: 'AI 语法解析与口语陪练',
+                  onTap: () => context.go('/ai'),
                 ),
               ],
             ),
@@ -122,9 +109,7 @@ class HomePage extends ConsumerWidget {
 
     return Card(
       elevation: 1,
-      shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(20),
-      ),
+      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20)),
       child: Padding(
         padding: const EdgeInsets.all(18),
         child: Column(
@@ -170,9 +155,7 @@ class HomePage extends ConsumerWidget {
                           Expanded(
                             child: Text(
                               deck.title,
-                              style: Theme.of(context)
-                                  .textTheme
-                                  .titleMedium
+                              style: Theme.of(context).textTheme.titleMedium
                                   ?.copyWith(fontWeight: FontWeight.bold),
                               maxLines: 1,
                               overflow: TextOverflow.ellipsis,
@@ -197,16 +180,12 @@ class HomePage extends ConsumerWidget {
                         children: [
                           Text(
                             '${deck.learnedCount}',
-                            style: Theme.of(context)
-                                .textTheme
-                                .titleMedium
+                            style: Theme.of(context).textTheme.titleMedium
                                 ?.copyWith(fontWeight: FontWeight.bold),
                           ),
                           Text(
                             ' / ${deck.totalCount}',
-                            style: Theme.of(context)
-                                .textTheme
-                                .bodyMedium
+                            style: Theme.of(context).textTheme.bodyMedium
                                 ?.copyWith(color: colorScheme.onSurfaceVariant),
                           ),
                           const SizedBox(width: 14),
@@ -330,10 +309,7 @@ class HomePage extends ConsumerWidget {
 }
 
 class _DeckCounter extends StatelessWidget {
-  const _DeckCounter({
-    required this.value,
-    required this.label,
-  });
+  const _DeckCounter({required this.value, required this.label});
 
   final String value;
   final String label;
@@ -347,16 +323,14 @@ class _DeckCounter extends StatelessWidget {
       children: [
         Text(
           value,
-          style: Theme.of(context).textTheme.headlineSmall?.copyWith(
-                fontWeight: FontWeight.bold,
-              ),
+          style: Theme.of(context).textTheme.headlineSmall
+              ?.copyWith(fontWeight: FontWeight.bold),
         ),
         const SizedBox(height: 2),
         Text(
           label,
-          style: Theme.of(context).textTheme.bodySmall?.copyWith(
-                color: colorScheme.onSurfaceVariant,
-              ),
+          style: Theme.of(context).textTheme.bodySmall
+              ?.copyWith(color: colorScheme.onSurfaceVariant),
         ),
       ],
     );
@@ -388,15 +362,12 @@ class _MetricTile extends StatelessWidget {
           Text(
             value,
             style: Theme.of(context).textTheme.headlineSmall?.copyWith(
-                  fontWeight: FontWeight.bold,
-                  color: colorScheme.primary,
-                ),
+              fontWeight: FontWeight.bold,
+              color: colorScheme.primary,
+            ),
           ),
           const SizedBox(height: 4),
-          Text(
-            label,
-            style: Theme.of(context).textTheme.bodySmall,
-          ),
+          Text(label, style: Theme.of(context).textTheme.bodySmall),
         ],
       ),
     );

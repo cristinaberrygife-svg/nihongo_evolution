@@ -4,7 +4,7 @@ import 'package:go_router/go_router.dart';
 import 'package:nihongo_evolution/features/vocab/vocab_page.dart';
 import 'package:nihongo_evolution/features/home/home_page.dart';
 import 'package:nihongo_evolution/features/jlpt/jlpt_page.dart';
-import 'package:nihongo_evolution/features/reading/reading_page.dart';
+
 /// 全局路由 Provider
 final appRouterProvider = Provider<GoRouter>((ref) {
   return GoRouter(
@@ -15,7 +15,7 @@ final appRouterProvider = Provider<GoRouter>((ref) {
           return _MainShellPage(navigationShell: navigationShell);
         },
         branches: [
-                    StatefulShellBranch(
+          StatefulShellBranch(
             routes: [
               GoRoute(
                 path: '/home',
@@ -24,18 +24,10 @@ final appRouterProvider = Provider<GoRouter>((ref) {
             ],
           ),
           StatefulShellBranch(
-  routes: [
-    GoRoute(
-      path: '/vocab',
-      builder: (context, state) => const VocabPage(),
-    ),
-  ],
-),
-          StatefulShellBranch(
             routes: [
               GoRoute(
-                path: '/reading',
-                builder: (context, state) => const ReadingPage(),
+                path: '/vocab',
+                builder: (context, state) => const VocabPage(),
               ),
             ],
           ),
@@ -65,7 +57,7 @@ final appRouterProvider = Provider<GoRouter>((ref) {
   );
 });
 
-/// 带底部 5 标签导航栏的主容器
+/// 带底部 4 标签导航栏的主容器
 class _MainShellPage extends StatelessWidget {
   const _MainShellPage({required this.navigationShell});
 
@@ -93,11 +85,6 @@ class _MainShellPage extends StatelessWidget {
             icon: Icon(Icons.style_outlined),
             selectedIcon: Icon(Icons.style_rounded),
             label: '背词',
-          ),
-          NavigationDestination(
-            icon: Icon(Icons.menu_book_outlined),
-            selectedIcon: Icon(Icons.menu_book_rounded),
-            label: '精读',
           ),
           NavigationDestination(
             icon: Icon(Icons.assignment_outlined),
@@ -135,21 +122,11 @@ class _PlaceholderPage extends StatelessWidget {
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            Icon(
-              icon,
-              size: 64,
-              color: Theme.of(context).colorScheme.primary,
-            ),
+            Icon(icon, size: 64, color: Theme.of(context).colorScheme.primary),
             const SizedBox(height: 16),
-            Text(
-              title,
-              style: Theme.of(context).textTheme.headlineSmall,
-            ),
+            Text(title, style: Theme.of(context).textTheme.headlineSmall),
             const SizedBox(height: 8),
-            Text(
-              subtitle,
-              style: Theme.of(context).textTheme.bodyMedium,
-            ),
+            Text(subtitle, style: Theme.of(context).textTheme.bodyMedium),
           ],
         ),
       ),

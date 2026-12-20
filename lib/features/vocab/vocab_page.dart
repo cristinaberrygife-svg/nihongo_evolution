@@ -6,6 +6,7 @@ import 'package:nihongo_evolution/features/home/home_page.dart';
 import 'package:nihongo_evolution/features/vocab/deck_list_page.dart';
 import 'package:nihongo_evolution/features/vocab/srs_calculator.dart';
 import 'package:nihongo_evolution/features/vocab/vocab_repository.dart';
+
 import 'vocab_ai_section.dart';
 import 'study_settings_dialog.dart';
 import 'study_settings_service.dart';
@@ -47,10 +48,14 @@ class _VocabPageState extends ConsumerState<VocabPage> {
     final stats = await repo.getTodayStats();
 
     // 按今日剩余配额与单次复习数量筛选本轮队列
-    var remainingNew =
-        (settings.dailyNewLimit - stats.newWordsCount).clamp(0, settings.dailyNewLimit);
-    var remainingReview =
-        (settings.dailyReviewLimit - stats.reviewCount).clamp(0, settings.dailyReviewLimit);
+    var remainingNew = (settings.dailyNewLimit - stats.newWordsCount).clamp(
+      0,
+      settings.dailyNewLimit,
+    );
+    var remainingReview = (settings.dailyReviewLimit - stats.reviewCount).clamp(
+      0,
+      settings.dailyReviewLimit,
+    );
 
     final filtered = <VocabStudyCard>[];
     for (final card in rawCards) {
@@ -109,10 +114,7 @@ class _VocabPageState extends ConsumerState<VocabPage> {
       if (rating == ReviewRating.again) {
         // 选“忘记”时放回本轮队尾，当场巩固，不计入本轮已完成
         _queue.add(
-          VocabStudyCard(
-            item: currentCard.item,
-            progress: updatedProgress,
-          ),
+          VocabStudyCard(item: currentCard.item, progress: updatedProgress),
         );
       } else {
         _sessionCompleted++;
@@ -174,9 +176,9 @@ class _VocabPageState extends ConsumerState<VocabPage> {
             Text(
               '$_sessionCompleted/$_sessionTotal',
               style: Theme.of(context).textTheme.bodySmall?.copyWith(
-                    color: colorScheme.onSurfaceVariant,
-                    fontWeight: FontWeight.w600,
-                  ),
+                color: colorScheme.onSurfaceVariant,
+                fontWeight: FontWeight.w600,
+              ),
             ),
           ],
         ),
@@ -207,8 +209,8 @@ class _VocabPageState extends ConsumerState<VocabPage> {
                 child: _isLoading
                     ? const Center(child: CircularProgressIndicator())
                     : _queue.isEmpty
-                        ? _buildCompletedView(colorScheme, currentLevel)
-                        : _buildDictionaryCard(_queue.first, colorScheme),
+                    ? _buildCompletedView(colorScheme, currentLevel)
+                    : _buildDictionaryCard(_queue.first, colorScheme),
               ),
               const SizedBox(height: 14),
               if (!_isLoading && _queue.isNotEmpty)
@@ -243,13 +245,10 @@ class _VocabPageState extends ConsumerState<VocabPage> {
                 Expanded(
                   child: RichText(
                     text: TextSpan(
-                      style: Theme.of(context)
-                          .textTheme
-                          .displaySmall
-                          ?.copyWith(
-                            fontWeight: FontWeight.bold,
-                            color: colorScheme.primary,
-                          ),
+                      style: Theme.of(context).textTheme.displaySmall?.copyWith(
+                        fontWeight: FontWeight.bold,
+                        color: colorScheme.primary,
+                      ),
                       children: [
                         TextSpan(text: item.word),
                         if (item.pitchAccent != null &&
@@ -285,21 +284,18 @@ class _VocabPageState extends ConsumerState<VocabPage> {
             // 假名 + 罗马音（翻卡后显示，避免提前剧透读音）
             if (_isRevealed) ...[
               Text(
-                romaji.isEmpty
-                    ? item.reading
-                    : '${item.reading} · $romaji',
+                romaji.isEmpty ? item.reading : '${item.reading} · $romaji',
                 style: Theme.of(context).textTheme.titleMedium?.copyWith(
-                      color: colorScheme.onSurfaceVariant,
-                      letterSpacing: 0.4,
-                    ),
+                  color: colorScheme.onSurfaceVariant,
+                  letterSpacing: 0.4,
+                ),
               ),
               const SizedBox(height: 14),
             ] else ...[
               Text(
                 '先尝试回忆读音与含义，也可先听发音',
-                style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-                      color: colorScheme.onSurfaceVariant,
-                    ),
+                style: Theme.of(context).textTheme.bodyMedium
+                    ?.copyWith(color: colorScheme.onSurfaceVariant),
               ),
               const SizedBox(height: 14),
             ],
@@ -348,9 +344,8 @@ class _VocabPageState extends ConsumerState<VocabPage> {
                       const SizedBox(height: 10),
                       Text(
                         '点击此处或下方按钮查看完整词条',
-                        style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-                              color: colorScheme.onSurfaceVariant,
-                            ),
+                        style: Theme.of(context).textTheme.bodyMedium
+                            ?.copyWith(color: colorScheme.onSurfaceVariant),
                       ),
                     ],
                   ),
@@ -371,14 +366,11 @@ class _VocabPageState extends ConsumerState<VocabPage> {
               ),
               if (item.meaningJp != null && item.meaningJp!.isNotEmpty) ...[
                 const SizedBox(height: 12),
-                _MeaningRow(
-                  tag: '日文',
-                  content: item.meaningJp!,
-                ),
+                _MeaningRow(tag: '日文', content: item.meaningJp!),
               ],
 
-            const SizedBox(height: 26),
-            VocabAiSection(
+              const SizedBox(height: 26),
+              VocabAiSection(
                 vocabId: item.id,
                 word: item.word,
                 reading: item.reading,
@@ -408,9 +400,8 @@ class _VocabPageState extends ConsumerState<VocabPage> {
               if (item.exampleJp != null && item.exampleJp!.isNotEmpty) ...[
                 Text(
                   item.exampleJp!,
-                  style: Theme.of(context).textTheme.titleMedium?.copyWith(
-                        height: 1.5,
-                      ),
+                  style: Theme.of(context).textTheme.titleMedium
+                      ?.copyWith(height: 1.5),
                 ),
                 if (item.exampleCn != null && item.exampleCn!.isNotEmpty) ...[
                   const SizedBox(height: 8),
@@ -426,11 +417,11 @@ class _VocabPageState extends ConsumerState<VocabPage> {
                       Expanded(
                         child: Text(
                           item.exampleCn!,
-                          style:
-                              Theme.of(context).textTheme.bodyMedium?.copyWith(
-                                    color: colorScheme.onSurfaceVariant,
-                                    height: 1.4,
-                                  ),
+                          style: Theme.of(context).textTheme.bodyMedium
+                              ?.copyWith(
+                                color: colorScheme.onSurfaceVariant,
+                                height: 1.4,
+                              ),
                         ),
                       ),
                     ],
@@ -446,9 +437,8 @@ class _VocabPageState extends ConsumerState<VocabPage> {
                   ),
                   child: Text(
                     '该词条暂未收录例句（下一步将支持批量补全与 AI 生成）。',
-                    style: Theme.of(context).textTheme.bodySmall?.copyWith(
-                          color: colorScheme.onSurfaceVariant,
-                        ),
+                    style: Theme.of(context).textTheme.bodySmall
+                        ?.copyWith(color: colorScheme.onSurfaceVariant),
                   ),
                 ),
               ],
@@ -460,9 +450,8 @@ class _VocabPageState extends ConsumerState<VocabPage> {
                 const SizedBox(height: 10),
                 Text(
                   item.memoryTip!,
-                  style: Theme.of(context).textTheme.bodyLarge?.copyWith(
-                        height: 1.5,
-                      ),
+                  style: Theme.of(context).textTheme.bodyLarge
+                      ?.copyWith(height: 1.5),
                 ),
               ],
             ],
@@ -546,9 +535,8 @@ class _VocabPageState extends ConsumerState<VocabPage> {
           const SizedBox(height: 8),
           Text(
             '今日新学 ${_stats.newWordsCount}/${settings.dailyNewLimit} 词 · 复习 ${_stats.reviewCount}/${settings.dailyReviewLimit} 次',
-            style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-                  color: colorScheme.onSurfaceVariant,
-                ),
+            style: Theme.of(context).textTheme.bodyMedium
+                ?.copyWith(color: colorScheme.onSurfaceVariant),
           ),
           const SizedBox(height: 24),
           if (_sessionCards.isNotEmpty) ...[
@@ -652,10 +640,8 @@ class _MeaningRow extends StatelessWidget {
           child: Text(
             content,
             style: isPrimary
-                ? Theme.of(context).textTheme.titleMedium?.copyWith(
-                      fontWeight: FontWeight.w600,
-                      height: 1.4,
-                    )
+                ? Theme.of(context).textTheme.titleMedium
+                      ?.copyWith(fontWeight: FontWeight.w600, height: 1.4)
                 : Theme.of(context).textTheme.bodyLarge?.copyWith(height: 1.5),
           ),
         ),
@@ -665,10 +651,7 @@ class _MeaningRow extends StatelessWidget {
 }
 
 class _SectionTitle extends StatelessWidget {
-  const _SectionTitle({
-    required this.title,
-    this.trailing,
-  });
+  const _SectionTitle({required this.title, this.trailing});
 
   final String title;
   final Widget? trailing;
@@ -684,17 +667,13 @@ class _SectionTitle extends StatelessWidget {
           padding: const EdgeInsets.only(bottom: 4),
           decoration: BoxDecoration(
             border: Border(
-              bottom: BorderSide(
-                color: colorScheme.primary,
-                width: 2.5,
-              ),
+              bottom: BorderSide(color: colorScheme.primary, width: 2.5),
             ),
           ),
           child: Text(
             title,
-            style: Theme.of(context).textTheme.titleMedium?.copyWith(
-                  fontWeight: FontWeight.bold,
-                ),
+            style: Theme.of(context).textTheme.titleMedium
+                ?.copyWith(fontWeight: FontWeight.bold),
           ),
         ),
         ?trailing,
@@ -762,14 +741,8 @@ class _RatingButton extends StatelessWidget {
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            Text(
-              label,
-              style: const TextStyle(fontWeight: FontWeight.bold),
-            ),
-            Text(
-              subLabel,
-              style: const TextStyle(fontSize: 11),
-            ),
+            Text(label, style: const TextStyle(fontWeight: FontWeight.bold)),
+            Text(subLabel, style: const TextStyle(fontSize: 11)),
           ],
         ),
       ),
