@@ -469,7 +469,7 @@ class TtsService {
         _activeSpeakCompleter != null && !_activeSpeakCompleter!.isCompleted;
     _finishActiveSpeak();
 
-    if (kIsWeb) {
+    if (kIsWeb && canSpeakWithWebEdgeTts(text: trimmed, voice: _edgeVoiceForSpeaker(speaker))) {
       stopWebEdgeTts();
       if (wasSpeaking) {
         await _tts.stop();

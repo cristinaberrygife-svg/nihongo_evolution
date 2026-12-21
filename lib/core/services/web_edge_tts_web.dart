@@ -2,6 +2,9 @@ import 'dart:js_interop';
 
 import 'package:flutter/foundation.dart';
 
+@JS('__nihongoEdgeTts.canSpeak')
+external JSBoolean _jsCanSpeak(JSString text, JSString voice);
+
 @JS('__nihongoEdgeTts.speak')
 external JSPromise<JSBoolean> _jsSpeak(
   JSString text,
@@ -13,6 +16,17 @@ external JSPromise<JSBoolean> _jsSpeak(
 
 @JS('__nihongoEdgeTts.stop')
 external void _jsStop();
+
+bool canSpeakWithWebEdgeTts({
+  required String text,
+  required String voice,
+}) {
+  try {
+    return _jsCanSpeak(text.toJS, voice.toJS).toDart;
+  } catch (_) {
+    return false;
+  }
+}
 
 Future<bool> speakWithWebEdgeTts({
   required String text,

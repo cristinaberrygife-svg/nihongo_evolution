@@ -1,36 +1,11 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-  <!--
-    If you are serving your web app in a path other than the root, change the
-    href value below to reflect the base path you are serving from.
-
-    The path provided below has to start and end with a slash "/" in order for
-    it to work correctly.
-
-    For more details:
-- https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
-
-    This is a placeholder for base href that will be replaced by the value of
-    the `--base-href` argument provided to `flutter build`.
-  -->
   <base href="$FLUTTER_BASE_HREF">
 
   <meta charset="UTF-8">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
   <meta name="description" content="A new Flutter project.">
-
-  <!--
-    Uncomment the tag below to lay the app out underneath the parts of the
-    screen that the device obstructs, such as a display cutout, the rounded
-    corners of the screen, or a home indicator.
-
-    Without it, the browser keeps the app clear of them, and `SafeArea` and
-    `MediaQuery.paddingOf` report no padding. With it, the app covers the whole
-    screen, and it is up to the app to keep its own content out of the way,
-    which is what `SafeArea` is for.
-  -->
-  <!-- <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"> -->
 
   <!-- iOS meta tags & icons -->
   <meta name="mobile-web-app-capable" content="yes">
@@ -47,21 +22,102 @@
 <body>
   <script>
     window.__nihongoEdgeTts = (() => {
+      const STATIC_BASE = 'https://cristinaberrygife-svg.github.io/nihongo-tts-audio';
       const BASE_URL = 'https://cloudflare-edge-tts.cristinaberrygife.workers.dev/tts';
+      const HEALTH_URL = 'https://cloudflare-edge-tts.cristinaberrygife.workers.dev/health';
       const SILENT_WAV =
         'data:audio/wav;base64,UklGRigAAABXQVZFZm10IBIAAAABAAEARKwAAIhYAQACABAAAABkYXRhAgAAAAEA';
-      const MAX_CACHE = 150;
-      const FETCH_TIMEOUT_MS = 10000;
+      const CACHE_NAME = 'nihongo-tts-audio-v1';
+      const MAX_MEM_CACHE = 150;
+      const PROBE_TIMEOUT_MS = 2500;
+      const FETCH_TIMEOUT_MS = 4500;
 
       const audio = new Audio();
       audio.playsInline = true;
       audio.preload = 'auto';
 
-      const cache = new Map(); // key -> blobUrl
+      const textEncoder = new TextEncoder();
+      const memCache = new Map();
+      const staticHashes = new Set();
       let unlocked = false;
+      let edgeAvailable = false;
+      let probing = false;
       let currentSeq = 0;
       let activeController = null;
       let activeResolve = null;
+
+      function hashKey(voice, text) {
+        const bytes = textEncoder.encode(`${voice}|${text.trim()}`);
+        let h = 0xcbf29ce484222325n;
+        const prime = 0x100000001b3n;
+        const mask = 0xffffffffffffffffn;
+        for (let i = 0; i < bytes.length; i++) {
+          h ^= BigInt(bytes[i]);
+          h = (h * prime) & mask;
+        }
+        return h.toString(16).padStart(16, '0');
+      }
+
+      async function loadStaticIndex() {
+        const indexUrl = `${STATIC_BASE}/index.txt`;
+        let text = null;
+        try {
+          const res = await fetch(indexUrl, { cache: 'no-cache' });
+          if (res.ok) {
+            text = await res.text();
+            if ('caches' in window) {
+              const c = await caches.open(CACHE_NAME);
+              await c.put(indexUrl, new Response(text, { headers: { 'Content-Type': 'text/plain' } }));
+            }
+          }
+        } catch (_) {
+          if ('caches' in window) {
+            try {
+              const c = await caches.open(CACHE_NAME);
+              const cached = await c.match(indexUrl);
+              if (cached) text = await cached.text();
+            } catch (_) {}
+          }
+        }
+        if (text) {
+          staticHashes.clear();
+          for (const line of text.split(/\r?\n/)) {
+            const h = line.trim();
+            if (h) staticHashes.add(h);
+          }
+        }
+      }
+
+      async function probeHealth() {
+        if (probing) return;
+        probing = true;
+        const controller = new AbortController();
+        const timer = setTimeout(() => controller.abort(), PROBE_TIMEOUT_MS);
+        try {
+          const res = await fetch(HEALTH_URL, {
+            method: 'GET',
+            cache: 'no-store',
+            signal: controller.signal,
+          });
+          clearTimeout(timer);
+          edgeAvailable = res.ok;
+        } catch (_) {
+          clearTimeout(timer);
+          edgeAvailable = false;
+        } finally {
+          probing = false;
+        }
+      }
+
+      loadStaticIndex();
+      probeHealth();
+      window.addEventListener('online', () => {
+        loadStaticIndex();
+        probeHealth();
+      });
+      document.addEventListener('visibilitychange', () => {
+        if (!document.hidden) probeHealth();
+      });
 
       function unlockAudio() {
         if (unlocked) return;
@@ -89,18 +145,18 @@
       window.addEventListener('pointerdown', unlockAudio, { capture: true, passive: true });
       window.addEventListener('click', unlockAudio, { capture: true, passive: true });
 
-      function putCache(key, blobUrl) {
-        if (cache.has(key)) {
-          cache.delete(key);
-        } else if (cache.size >= MAX_CACHE) {
-          const oldestKey = cache.keys().next().value;
-          const oldestUrl = cache.get(oldestKey);
-          cache.delete(oldestKey);
+      function putMemCache(key, blobUrl) {
+        if (memCache.has(key)) {
+          memCache.delete(key);
+        } else if (memCache.size >= MAX_MEM_CACHE) {
+          const oldestKey = memCache.keys().next().value;
+          const oldestUrl = memCache.get(oldestKey);
+          memCache.delete(oldestKey);
           try {
             URL.revokeObjectURL(oldestUrl);
           } catch (_) {}
         }
-        cache.set(key, blobUrl);
+        memCache.set(key, blobUrl);
       }
 
       function clearAudioHandlers() {
@@ -194,15 +250,50 @@
         });
       }
 
+      function canSpeak(text, voice) {
+        const h = hashKey(voice, text);
+        if (memCache.has(h) || staticHashes.has(h)) return true;
+        return edgeAvailable;
+      }
+
+      async function fetchStaticBlob(h, signal) {
+        const url = `${STATIC_BASE}/audio/${h.slice(0, 2)}/${h}.mp3`;
+        if ('caches' in window) {
+          try {
+            const c = await caches.open(CACHE_NAME);
+            const cached = await c.match(url);
+            if (cached) {
+              const buf = await cached.arrayBuffer();
+              if (buf && buf.byteLength >= 200) {
+                return new Blob([buf], { type: 'audio/mpeg' });
+              }
+            }
+          } catch (_) {}
+        }
+
+        const res = await fetch(url, { signal });
+        if (!res.ok) return null;
+        const buf = await res.arrayBuffer();
+        if (!buf || buf.byteLength < 200) return null;
+
+        if ('caches' in window) {
+          try {
+            const c = await caches.open(CACHE_NAME);
+            await c.put(url, new Response(buf.slice(0), { headers: { 'Content-Type': 'audio/mpeg' } }));
+          } catch (_) {}
+        }
+        return new Blob([buf], { type: 'audio/mpeg' });
+      }
+
       async function speak(text, voice, playbackRate, onStart, onProgress) {
         stop();
         const seq = currentSeq;
-        const cacheKey = `${voice}|${text}`;
+        const h = hashKey(voice, text);
         const rate = playbackRate || 1.0;
 
-        if (cache.has(cacheKey)) {
-          const cachedUrl = cache.get(cacheKey);
-          putCache(cacheKey, cachedUrl);
+        if (memCache.has(h)) {
+          const cachedUrl = memCache.get(h);
+          putMemCache(h, cachedUrl);
           return playSrc(cachedUrl, seq, text.length, rate, onStart, onProgress);
         }
 
@@ -211,23 +302,39 @@
         const timer = setTimeout(() => controller.abort(), FETCH_TIMEOUT_MS);
 
         try {
-          const res = await fetch(BASE_URL, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ text, voice }),
-            signal: controller.signal,
-          });
+          let blob = null;
+
+          // 1. 优先读同源静态 MP3（含离线缓存）
+          if (staticHashes.has(h)) {
+            try {
+              blob = await fetchStaticBlob(h, controller.signal);
+            } catch (_) {}
+          }
+
+          // 2. 静态库没有时，若 Cloudflare 可用则走在线合成
+          if (!blob && edgeAvailable && seq === currentSeq) {
+            const res = await fetch(BASE_URL, {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ text, voice }),
+              signal: controller.signal,
+            });
+            if (res.ok) {
+              const buf = await res.arrayBuffer();
+              if (buf && buf.byteLength >= 200) {
+                blob = new Blob([buf], { type: 'audio/mpeg' });
+              }
+            } else {
+              edgeAvailable = false;
+            }
+          }
+
           clearTimeout(timer);
           if (seq !== currentSeq) return true;
-          if (!res.ok) return false;
+          if (!blob) return false;
 
-          const buf = await res.arrayBuffer();
-          if (seq !== currentSeq) return true;
-          if (!buf || buf.byteLength < 200) return false;
-
-          const blob = new Blob([buf], { type: 'audio/mpeg' });
           const blobUrl = URL.createObjectURL(blob);
-          putCache(cacheKey, blobUrl);
+          putMemCache(h, blobUrl);
           return playSrc(blobUrl, seq, text.length, rate, onStart, onProgress);
         } catch (_) {
           clearTimeout(timer);
@@ -240,17 +347,9 @@
         }
       }
 
-      return { speak, stop };
+      return { canSpeak, speak, stop };
     })();
   </script>
-  <!--
-    You can customize the "flutter_bootstrap.js" script.
-    This is useful to provide a custom configuration to the Flutter loader
-    or to give the user feedback during the initialization process.
-
-    For more details:
-- https://docs.flutter.dev/platform-integration/web/initialization
-  -->
   <script src="flutter_bootstrap.js" async></script>
 </body>
 </html>
