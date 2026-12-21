@@ -351,6 +351,180 @@
       return { canSpeak, speak, stop };
     })();
   </script>
+    <script>
+    window.__nihongoJlptAudio = (() => {
+      const CACHE_NAME = 'nihongo-tts-audio-v3';
+      const SILENT_WAV =
+        'data:audio/wav;base64,UklGRigAAABXQVZFZm10IBIAAAABAAEARKwAAIhYAQACABAAAABkYXRhAgAAAAEA';
+      const audio = new Audio();
+      audio.playsInline = true;
+      audio.preload = 'auto';
+
+      let unlocked = false;
+      let activeToken = 0;
+      let activeController = null;
+      let activeBlobUrl = null;
+      let activeResolve = null;
+
+      function unlockAudio() {
+        if (unlocked) return;
+        unlocked = true;
+        if (activeToken !== 0) return;
+        try {
+          audio.src = SILENT_WAV;
+          const p = audio.play();
+          if (p && typeof p.then === 'function') {
+            p.then(() => {
+              if (activeToken === 0 && audio.src === SILENT_WAV) {
+                audio.pause();
+                audio.currentTime = 0;
+              }
+            }).catch(() => {
+              if (activeToken === 0) unlocked = false;
+            });
+          }
+        } catch (_) {
+          if (activeToken === 0) unlocked = false;
+        }
+      }
+
+      window.addEventListener('touchstart', unlockAudio, { capture: true, passive: true });
+      window.addEventListener('pointerdown', unlockAudio, { capture: true, passive: true });
+      window.addEventListener('click', unlockAudio, { capture: true, passive: true });
+
+      function clearHandlers() {
+        audio.onloadedmetadata = null;
+        audio.onplay = null;
+        audio.onended = null;
+        audio.onerror = null;
+      }
+
+      function revokeBlob() {
+        if (activeBlobUrl) {
+          try { URL.revokeObjectURL(activeBlobUrl); } catch (_) {}
+          activeBlobUrl = null;
+        }
+      }
+
+      function applyRate(rate) {
+        try {
+          audio.preservesPitch = true;
+          audio.webkitPreservesPitch = true;
+          audio.playbackRate = rate;
+        } catch (_) {}
+      }
+
+      function stop() {
+        activeToken++;
+        if (activeController) {
+          try { activeController.abort(); } catch (_) {}
+          activeController = null;
+        }
+        clearHandlers();
+        try {
+          audio.pause();
+          audio.currentTime = 0;
+        } catch (_) {}
+        revokeBlob();
+        if (activeResolve) {
+          const r = activeResolve;
+          activeResolve = null;
+          r(true);
+        }
+      }
+
+      async function play(url, rate, onStart, onEnded) {
+        stop();
+        const token = activeToken;
+        const playbackRate = rate || 1.0;
+        const controller = new AbortController();
+        activeController = controller;
+
+        let src = url;
+        try {
+          let buf = null;
+          if ('caches' in window) {
+            try {
+              const c = await caches.open(CACHE_NAME);
+              const cached = await c.match(url);
+              if (cached) {
+                const b = await cached.arrayBuffer();
+                if (b && b.byteLength >= 200) buf = b;
+              }
+            } catch (_) {}
+          }
+          if (!buf) {
+            const res = await fetch(url, { signal: controller.signal, cache: 'no-cache' });
+            if (!res.ok) return token !== activeToken;
+            const b = await res.arrayBuffer();
+            if (!b || b.byteLength < 200) return token !== activeToken;
+            buf = b;
+            if ('caches' in window) {
+              try {
+                const c = await caches.open(CACHE_NAME);
+                await c.put(url, new Response(buf.slice(0), { headers: { 'Content-Type': 'audio/mpeg' } }));
+              } catch (_) {}
+            }
+          }
+          if (token !== activeToken) return true;
+          revokeBlob();
+          activeBlobUrl = URL.createObjectURL(new Blob([buf], { type: 'audio/mpeg' }));
+          src = activeBlobUrl;
+        } catch (_) {
+          return token !== activeToken;
+        } finally {
+          if (activeController === controller) activeController = null;
+        }
+
+        if (token !== activeToken) return true;
+
+        return new Promise((resolve) => {
+          if (token !== activeToken) {
+            resolve(true);
+            return;
+          }
+          activeResolve = resolve;
+          clearHandlers();
+          let started = false;
+
+          const finish = (ok) => {
+            if (activeResolve === resolve) activeResolve = null;
+            clearHandlers();
+            if (ok && token === activeToken && typeof onEnded === 'function') {
+              try { onEnded(); } catch (_) {}
+            }
+            resolve(ok);
+          };
+
+          audio.onloadedmetadata = () => applyRate(playbackRate);
+          audio.onplay = () => {
+            applyRate(playbackRate);
+            if (!started && token === activeToken) {
+              started = true;
+              if (typeof onStart === 'function') {
+                try { onStart(); } catch (_) {}
+              }
+            }
+          };
+          audio.onended = () => finish(true);
+          audio.onerror = () => finish(false);
+
+          try {
+            audio.src = src;
+            applyRate(playbackRate);
+            const p = audio.play();
+            if (p && typeof p.catch === 'function') {
+              p.catch(() => finish(false));
+            }
+          } catch (_) {
+            finish(false);
+          }
+        });
+      }
+
+      return { play, stop };
+    })();
+  </script>
   <script src="flutter_bootstrap.js" async></script>
 </body>
 </html>

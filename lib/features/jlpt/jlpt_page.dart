@@ -1,5 +1,6 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
+
 import 'jlpt_quiz_page.dart';
 import 'jlpt_repository.dart';
 
@@ -11,26 +12,7 @@ class JlptPage extends ConsumerStatefulWidget {
 }
 
 class _JlptPageState extends ConsumerState<JlptPage> {
-  String _selectedLevel = 'N5';
-  String _selectedSession = '全部真题';
-  bool _wrongOnlyCurrentLevel = false;
-
-  void _openQuiz({
-    required String title,
-    required List<JlptQuestion> questions,
-  }) {
-    if (questions.isEmpty) {
-      ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(content: Text('当前筛选条件下暂无题目')),
-      );
-      return;
-    }
-    Navigator.of(context).push(
-      MaterialPageRoute(
-        builder: (_) => JlptQuizPage(title: title, questions: questions),
-      ),
-    );
-  }
+  String _wrongLevel = 'N5';
 
   Future<void> _showSyncDialog(JlptBankState bank) async {
     final urlCtrl = TextEditingController(text: bank.remoteUrl);
@@ -66,7 +48,7 @@ class _JlptPageState extends ConsumerState<JlptPage> {
                 ),
                 const SizedBox(height: 8),
                 Text(
-                  '配置后每次启动 App 会每 24 小时自动检查更新，也可随时点击下方立即同步。',
+                  '配置后每次启动 App 会每 24 小时自动检查更新，也可随时点击保存并同步。',
                   style: Theme.of(context).textTheme.bodySmall,
                 ),
               ],
@@ -97,6 +79,35 @@ class _JlptPageState extends ConsumerState<JlptPage> {
     urlCtrl.dispose();
   }
 
+  void _openLevelWorkspace(String level) {
+    Navigator.of(context).push(
+      MaterialPageRoute(
+        builder: (_) => JlptLevelPage(level: level),
+      ),
+    );
+  }
+
+  void _openWrongBookQuiz(String level, List<JlptQuestion> questions) {
+    final locked = questions.where((q) => q.level == level).toList();
+    if (locked.isEmpty) {
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(content: Text('$level 暂无错题')),
+      );
+      return;
+    }
+    Navigator.of(context).push(
+      MaterialPageRoute(
+        builder: (_) => JlptQuizPage(
+          title: '$level · 错题重刷',
+          questions: locked,
+          lockedLevel: level,
+          mode: JlptQuizMode.wrongBook,
+          isExamMode: false,
+        ),
+      ),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     final bank = ref.watch(jlptBankProvider);
@@ -108,7 +119,7 @@ class _JlptPageState extends ConsumerState<JlptPage> {
       child: Scaffold(
         appBar: AppBar(
           title: const Text(
-            'JLPT 真题库',
+            '日语备考模考',
             style: TextStyle(fontWeight: FontWeight.bold),
           ),
           actions: [
@@ -126,14 +137,14 @@ class _JlptPageState extends ConsumerState<JlptPage> {
           ],
           bottom: TabBar(
             tabs: [
-              const Tab(text: '真题刷题'),
+              const Tab(text: '级别考场'),
               Tab(text: wrongTotal > 0 ? '错题本 ($wrongTotal)' : '错题本'),
             ],
           ),
         ),
         body: TabBarView(
           children: [
-            _buildPracticeTab(context, bank, progress),
+            _buildLevelEntryTab(context, bank, progress),
             _buildWrongBookTab(context, bank, progress),
           ],
         ),
@@ -141,25 +152,16 @@ class _JlptPageState extends ConsumerState<JlptPage> {
     );
   }
 
-  Widget _buildPracticeTab(
+  Widget _buildLevelEntryTab(
     BuildContext context,
     JlptBankState bank,
     JlptProgressState progress,
   ) {
     final colorScheme = Theme.of(context).colorScheme;
-    final sessions = ['全部真题', ...bank.sessionsForLevel(_selectedLevel)];
-    final activeSession =
-        sessions.contains(_selectedSession) ? _selectedSession : '全部真题';
-
-    final allFiltered = bank.filter(
-      level: _selectedLevel,
-      examSession: activeSession,
-    );
 
     return ListView(
       padding: const EdgeInsets.all(16),
       children: [
-        // 同步提示条
         if (bank.syncMessage != null) ...[
           Container(
             padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
@@ -189,114 +191,161 @@ class _JlptPageState extends ConsumerState<JlptPage> {
             ),
           ),
         ],
-
-        // 1. 选择级别
-        Text(
-          '1. 选择考试级别',
-          style: Theme.of(context).textTheme.titleSmall?.copyWith(
-                fontWeight: FontWeight.bold,
+        Container(
+          padding: const EdgeInsets.all(14),
+          margin: const EdgeInsets.only(bottom: 16),
+          decoration: BoxDecoration(
+            color: colorScheme.surfaceContainerLow,
+            borderRadius: BorderRadius.circular(14),
+            border: Border.all(color: colorScheme.outlineVariant),
+          ),
+          child: Row(
+            children: [
+              Icon(Icons.lock_rounded, size: 20, color: colorScheme.primary),
+              const SizedBox(width: 10),
+              Expanded(
+                child: Text(
+                  '请先选定一个考试级别进入独立专区。进入后仅显示该级别的模拟整卷与专项板块，避免题目与听力串台。',
+                  style: TextStyle(
+                    fontSize: 13,
+                    height: 1.45,
+                    color: colorScheme.onSurfaceVariant,
+                  ),
+                ),
               ),
-        ),
-        const SizedBox(height: 10),
-        Wrap(
-          spacing: 8,
-          runSpacing: 8,
-          children: JlptBankNotifier.levels.map((level) {
-            final selected = level == _selectedLevel;
-            return ChoiceChip(
-              label: Text(level),
-              selected: selected,
-              onSelected: (_) {
-                setState(() {
-                  _selectedLevel = level;
-                  _selectedSession = '全部真题';
-                });
-              },
-            );
-          }).toList(),
-        ),
-        const SizedBox(height: 18),
-
-        // 2. 选择真题时间
-        Text(
-          '2. 选择真题时间',
-          style: Theme.of(context).textTheme.titleSmall?.copyWith(
-                fontWeight: FontWeight.bold,
-              ),
-        ),
-        const SizedBox(height: 10),
-        Wrap(
-          spacing: 8,
-          runSpacing: 8,
-          children: sessions.map((session) {
-            final selected = session == activeSession;
-            return ChoiceChip(
-              label: Text(session),
-              selected: selected,
-              onSelected: (_) {
-                setState(() => _selectedSession = session);
-              },
-            );
-          }).toList(),
-        ),
-        const SizedBox(height: 20),
-
-        // 3. 分板块刷题
-        Text(
-          '3. 按板块专项训练',
-          style: Theme.of(context).textTheme.titleSmall?.copyWith(
-                fontWeight: FontWeight.bold,
-              ),
-        ),
-        const SizedBox(height: 10),
-        GridView.count(
-          crossAxisCount: 2,
-          shrinkWrap: true,
-          physics: const NeverScrollableScrollPhysics(),
-          mainAxisSpacing: 10,
-          crossAxisSpacing: 10,
-          childAspectRatio: 1.65,
-          children: JlptCategory.values.map((cat) {
-            final catQuestions = bank.filter(
-              level: _selectedLevel,
-              examSession: activeSession,
-              category: cat,
-            );
-            final mastered = catQuestions
-                .where((q) => progress.masteredIds.contains(q.id))
-                .length;
-
-            return _CategoryCard(
-              category: cat,
-              totalCount: catQuestions.length,
-              masteredCount: mastered,
-              onTap: () => _openQuiz(
-                title: '$_selectedLevel · $activeSession · ${cat.label}',
-                questions: catQuestions,
-              ),
-            );
-          }).toList(),
-        ),
-        const SizedBox(height: 20),
-
-        // 整套综合刷题按钮
-        SizedBox(
-          height: 52,
-          child: FilledButton.icon(
-            onPressed: allFiltered.isEmpty
-                ? null
-                : () => _openQuiz(
-                      title: '$_selectedLevel · $activeSession 综合训练',
-                      questions: allFiltered,
-                    ),
-            icon: const Icon(Icons.play_arrow_rounded),
-            label: Text(
-              allFiltered.isEmpty
-                  ? '该条件下暂无题目'
-                  : '开始综合刷题（共 ${allFiltered.length} 题）',
-            ),
+            ],
           ),
         ),
+        ...JlptBankNotifier.levels.map((level) {
+          final papers = bank.papersForLevel(level);
+          final levelQuestions = bank.questions
+              .where((q) => q.level == level)
+              .toList();
+          final total = levelQuestions.length;
+          final mastered = levelQuestions
+              .where((q) => progress.masteredIds.contains(q.id))
+              .length;
+          final wrong = levelQuestions
+              .where((q) => progress.wrongCounts.containsKey(q.id))
+              .length;
+          final ratio = total == 0 ? 0.0 : (mastered / total).clamp(0.0, 1.0);
+
+          return Padding(
+            padding: const EdgeInsets.only(bottom: 12),
+            child: Card(
+              elevation: 0,
+              color: colorScheme.surface,
+              shape: RoundedRectangleBorder(
+                borderRadius: BorderRadius.circular(16),
+                side: BorderSide(color: colorScheme.outlineVariant),
+              ),
+              child: InkWell(
+                borderRadius: BorderRadius.circular(16),
+                onTap: () => _openLevelWorkspace(level),
+                child: Padding(
+                  padding: const EdgeInsets.all(16),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Row(
+                        children: [
+                          Container(
+                            width: 48,
+                            height: 48,
+                            alignment: Alignment.center,
+                            decoration: BoxDecoration(
+                              color: colorScheme.primaryContainer,
+                              borderRadius: BorderRadius.circular(12),
+                            ),
+                            child: Text(
+                              level,
+                              style: TextStyle(
+                                fontSize: 17,
+                                fontWeight: FontWeight.bold,
+                                color: colorScheme.onPrimaryContainer,
+                              ),
+                            ),
+                          ),
+                          const SizedBox(width: 14),
+                          Expanded(
+                            child: Column(
+                              crossAxisAlignment: CrossAxisAlignment.start,
+                              children: [
+                                Text(
+                                  '$level 备考专区',
+                                  style: const TextStyle(
+                                    fontSize: 16,
+                                    fontWeight: FontWeight.bold,
+                                  ),
+                                ),
+                                const SizedBox(height: 3),
+                                Text(
+                                  total == 0
+                                      ? '题库加载中或暂无题目'
+                                      : '${papers.length} 套模拟卷 · 共 $total 题',
+                                  style: TextStyle(
+                                    fontSize: 13,
+                                    color: colorScheme.onSurfaceVariant,
+                                  ),
+                                ),
+                              ],
+                            ),
+                          ),
+                          if (wrong > 0)
+                            Container(
+                              padding: const EdgeInsets.symmetric(
+                                horizontal: 8,
+                                vertical: 3,
+                              ),
+                              margin: const EdgeInsets.only(right: 6),
+                              decoration: BoxDecoration(
+                                color: Colors.red.withValues(alpha: 0.12),
+                                borderRadius: BorderRadius.circular(8),
+                              ),
+                              child: Text(
+                                '错 $wrong',
+                                style: TextStyle(
+                                  fontSize: 12,
+                                  fontWeight: FontWeight.bold,
+                                  color: Colors.red.shade700,
+                                ),
+                              ),
+                            ),
+                          Icon(
+                            Icons.chevron_right_rounded,
+                            color: colorScheme.onSurfaceVariant,
+                          ),
+                        ],
+                      ),
+                      const SizedBox(height: 12),
+                      Row(
+                        children: [
+                          Expanded(
+                            child: ClipRRect(
+                              borderRadius: BorderRadius.circular(6),
+                              child: LinearProgressIndicator(
+                                value: ratio,
+                                minHeight: 6,
+                              ),
+                            ),
+                          ),
+                          const SizedBox(width: 10),
+                          Text(
+                            '已掌握 $mastered/$total',
+                            style: TextStyle(
+                              fontSize: 12,
+                              color: colorScheme.onSurfaceVariant,
+                            ),
+                          ),
+                        ],
+                      ),
+                    ],
+                  ),
+                ),
+              ),
+            ),
+          );
+        }),
       ],
     );
   }
@@ -309,16 +358,21 @@ class _JlptPageState extends ConsumerState<JlptPage> {
     final colorScheme = Theme.of(context).colorScheme;
     final wrongMap = progress.wrongCounts;
 
-    final wrongQuestions = bank.questions.where((q) {
-      if (!wrongMap.containsKey(q.id)) return false;
-      if (_wrongOnlyCurrentLevel && q.level != _selectedLevel) return false;
-      return true;
-    }).toList()
-      ..sort((a, b) {
-        final countA = wrongMap[a.id] ?? 0;
-        final countB = wrongMap[b.id] ?? 0;
-        return countB.compareTo(countA);
-      });
+    final wrongCountByLevel = <String, int>{
+      for (final lv in JlptBankNotifier.levels) lv: 0,
+    };
+    for (final q in bank.questions) {
+      if (wrongMap.containsKey(q.id)) {
+        wrongCountByLevel[q.level] = (wrongCountByLevel[q.level] ?? 0) + 1;
+      }
+    }
+
+    final wrongQuestions = bank.questions
+        .where((q) => q.level == _wrongLevel && wrongMap.containsKey(q.id))
+        .toList()
+      ..sort(
+        (a, b) => (wrongMap[b.id] ?? 0).compareTo(wrongMap[a.id] ?? 0),
+      );
 
     if (wrongMap.isEmpty) {
       return Center(
@@ -336,16 +390,16 @@ class _JlptPageState extends ConsumerState<JlptPage> {
               Text(
                 '错题本空空如也',
                 style: Theme.of(context).textTheme.titleMedium?.copyWith(
-                      fontWeight: FontWeight.bold,
-                    ),
+                  fontWeight: FontWeight.bold,
+                ),
               ),
               const SizedBox(height: 6),
               Text(
-                '刷题时做错的语法、词汇、阅读和听力会自动收录到这里，方便反复拆解。',
+                '做题时答错的题目会自动按级别收录到这里，重刷时一次只刷一个级别。',
                 textAlign: TextAlign.center,
                 style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-                      color: colorScheme.onSurfaceVariant,
-                    ),
+                  color: colorScheme.onSurfaceVariant,
+                ),
               ),
             ],
           ),
@@ -354,26 +408,35 @@ class _JlptPageState extends ConsumerState<JlptPage> {
     }
 
     return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         Padding(
           padding: const EdgeInsets.fromLTRB(16, 12, 16, 8),
-          child: Row(
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              FilterChip(
-                label: Text('仅看 $_selectedLevel'),
-                selected: _wrongOnlyCurrentLevel,
-                onSelected: (v) => setState(() => _wrongOnlyCurrentLevel = v),
+              Wrap(
+                spacing: 8,
+                runSpacing: 8,
+                children: JlptBankNotifier.levels.map((lv) {
+                  final cnt = wrongCountByLevel[lv] ?? 0;
+                  return ChoiceChip(
+                    label: Text(cnt > 0 ? '$lv ($cnt)' : lv),
+                    selected: lv == _wrongLevel,
+                    onSelected: (_) => setState(() => _wrongLevel = lv),
+                  );
+                }).toList(),
               ),
-              const Spacer(),
-              FilledButton.tonalIcon(
-                onPressed: wrongQuestions.isEmpty
-                    ? null
-                    : () => _openQuiz(
-                          title: '错题本重刷（${wrongQuestions.length}题）',
-                          questions: wrongQuestions,
-                        ),
-                icon: const Icon(Icons.replay_rounded, size: 18),
-                label: Text('重刷 (${wrongQuestions.length})'),
+              const SizedBox(height: 10),
+              Align(
+                alignment: Alignment.centerRight,
+                child: FilledButton.tonalIcon(
+                  onPressed: wrongQuestions.isEmpty
+                      ? null
+                      : () => _openWrongBookQuiz(_wrongLevel, wrongQuestions),
+                  icon: const Icon(Icons.replay_rounded, size: 18),
+                  label: Text('重刷 $_wrongLevel 错题 (${wrongQuestions.length})'),
+                ),
               ),
             ],
           ),
@@ -382,7 +445,7 @@ class _JlptPageState extends ConsumerState<JlptPage> {
           child: wrongQuestions.isEmpty
               ? Center(
                   child: Text(
-                    '$_selectedLevel 暂无错题，试试关闭上方筛选查看其他级别。',
+                    '$_wrongLevel 暂无错题，请点选其他级别查看。',
                     style: TextStyle(color: colorScheme.onSurfaceVariant),
                   ),
                 )
@@ -402,6 +465,365 @@ class _JlptPageState extends ConsumerState<JlptPage> {
                     );
                   },
                 ),
+        ),
+      ],
+    );
+  }
+}
+
+/// 单个级别专属考场页：硬锁定到 widget.level，不允许直接切往其他级别
+class JlptLevelPage extends ConsumerStatefulWidget {
+  final String level;
+
+  const JlptLevelPage({super.key, required this.level});
+
+  @override
+  ConsumerState<JlptLevelPage> createState() => _JlptLevelPageState();
+}
+
+class _JlptLevelPageState extends ConsumerState<JlptLevelPage> {
+  int _modeIndex = 0; // 0 = 模拟整卷, 1 = 专项板块
+  String? _selectedSectionPaperId; // null 表示当前级别全部套卷
+
+  void _openPaper(JlptPaperInfo paper, {required bool isExamMode}) {
+    final questions = ref
+        .read(jlptBankProvider)
+        .questionsForPaper(level: widget.level, paperId: paper.paperId);
+    if (questions.isEmpty) {
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(content: Text('该套试卷暂无题目')),
+      );
+      return;
+    }
+    Navigator.of(context).push(
+      MaterialPageRoute(
+        builder: (_) => JlptQuizPage(
+          title: '${widget.level} · ${paper.title}',
+          questions: questions,
+          lockedLevel: widget.level,
+          lockedPaperId: paper.paperId,
+          mode: JlptQuizMode.paper,
+          isExamMode: isExamMode,
+          examDurationMinutes: paper.recommendedMinutes,
+        ),
+      ),
+    );
+  }
+
+  void _openSection(JlptCategory category, String scopeTitle) {
+    final questions = ref
+        .read(jlptBankProvider)
+        .questionsForLevelSection(
+          level: widget.level,
+          category: category,
+          paperId: _selectedSectionPaperId,
+        );
+    if (questions.isEmpty) {
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(content: Text('${widget.level}「${category.label}」暂无题目')),
+      );
+      return;
+    }
+    Navigator.of(context).push(
+      MaterialPageRoute(
+        builder: (_) => JlptQuizPage(
+          title: '${widget.level} · $scopeTitle · ${category.label}',
+          questions: questions,
+          lockedLevel: widget.level,
+          lockedPaperId: _selectedSectionPaperId,
+          lockedCategory: category,
+          mode: JlptQuizMode.section,
+          isExamMode: false,
+        ),
+      ),
+    );
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final bank = ref.watch(jlptBankProvider);
+    final progress = ref.watch(jlptProgressProvider);
+    final colorScheme = Theme.of(context).colorScheme;
+
+    final papers = bank.papersForLevel(widget.level);
+    final validPaperIds = papers.map((e) => e.paperId).toSet();
+    if (_selectedSectionPaperId != null &&
+        !validPaperIds.contains(_selectedSectionPaperId)) {
+      _selectedSectionPaperId = null;
+    }
+
+    final levelQuestions = bank.questions
+        .where((q) => q.level == widget.level)
+        .toList();
+    final masteredTotal = levelQuestions
+        .where((q) => progress.masteredIds.contains(q.id))
+        .length;
+
+    return Scaffold(
+      appBar: AppBar(
+        title: Text(
+          '${widget.level} 备考专区',
+          style: const TextStyle(fontWeight: FontWeight.bold),
+        ),
+      ),
+      body: ListView(
+        padding: const EdgeInsets.all(16),
+        children: [
+          // 顶部锁定状态提示条
+          Container(
+            padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
+            decoration: BoxDecoration(
+              color: colorScheme.primaryContainer.withValues(alpha: 0.55),
+              borderRadius: BorderRadius.circular(14),
+            ),
+            child: Row(
+              children: [
+                Icon(Icons.lock_rounded, size: 18, color: colorScheme.primary),
+                const SizedBox(width: 8),
+                Expanded(
+                  child: Text(
+                    '已锁定 ${widget.level} · ${papers.length} 套试卷 · ${levelQuestions.length} 题（已掌握 $masteredTotal）',
+                    style: TextStyle(
+                      fontSize: 13,
+                      fontWeight: FontWeight.w600,
+                      color: colorScheme.onPrimaryContainer,
+                    ),
+                  ),
+                ),
+              ],
+            ),
+          ),
+          const SizedBox(height: 16),
+
+          // 二选一模式：模拟整卷 / 专项板块
+          SegmentedButton<int>(
+            segments: const [
+              ButtonSegment(
+                value: 0,
+                icon: Icon(Icons.assignment_outlined, size: 18),
+                label: Text('模拟整卷'),
+              ),
+              ButtonSegment(
+                value: 1,
+                icon: Icon(Icons.dashboard_outlined, size: 18),
+                label: Text('专项板块'),
+              ),
+            ],
+            selected: {_modeIndex},
+            onSelectionChanged: (sel) => setState(() => _modeIndex = sel.first),
+          ),
+          const SizedBox(height: 18),
+
+          if (_modeIndex == 0)
+            _buildPapersView(context, papers, progress)
+          else
+            _buildSectionsView(context, bank, papers, progress),
+        ],
+      ),
+    );
+  }
+
+  Widget _buildPapersView(
+    BuildContext context,
+    List<JlptPaperInfo> papers,
+    JlptProgressState progress,
+  ) {
+    final colorScheme = Theme.of(context).colorScheme;
+    if (papers.isEmpty) {
+      return Padding(
+        padding: const EdgeInsets.symmetric(vertical: 48),
+        child: Center(
+          child: Text(
+            '${widget.level} 暂未录入模拟卷',
+            style: TextStyle(color: colorScheme.onSurfaceVariant),
+          ),
+        ),
+      );
+    }
+
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: papers.map((paper) {
+        final result = progress.paperResults[paper.paperId];
+        return Padding(
+          padding: const EdgeInsets.only(bottom: 12),
+          child: Card(
+            elevation: 0,
+            color: colorScheme.surface,
+            shape: RoundedRectangleBorder(
+              borderRadius: BorderRadius.circular(16),
+              side: BorderSide(color: colorScheme.outlineVariant),
+            ),
+            child: Padding(
+              padding: const EdgeInsets.all(16),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Row(
+                    children: [
+                      Expanded(
+                        child: Text(
+                          '${widget.level} · ${paper.title}',
+                          style: const TextStyle(
+                            fontSize: 16,
+                            fontWeight: FontWeight.bold,
+                          ),
+                        ),
+                      ),
+                      Container(
+                        padding: const EdgeInsets.symmetric(
+                          horizontal: 8,
+                          vertical: 3,
+                        ),
+                        decoration: BoxDecoration(
+                          color: colorScheme.secondaryContainer,
+                          borderRadius: BorderRadius.circular(8),
+                        ),
+                        child: Text(
+                          '共 ${paper.totalCount} 题 · 约 ${paper.recommendedMinutes} 分钟',
+                          style: TextStyle(
+                            fontSize: 11.5,
+                            fontWeight: FontWeight.w600,
+                            color: colorScheme.onSecondaryContainer,
+                          ),
+                        ),
+                      ),
+                    ],
+                  ),
+                  const SizedBox(height: 10),
+                  Wrap(
+                    spacing: 8,
+                    runSpacing: 6,
+                    children: JlptCategory.values.map((cat) {
+                      final count = paper.countsByCategory[cat] ?? 0;
+                      if (count == 0) return const SizedBox.shrink();
+                      return Text(
+                        '${cat.label} $count',
+                        style: TextStyle(
+                          fontSize: 12.5,
+                          color: colorScheme.onSurfaceVariant,
+                        ),
+                      );
+                    }).toList(),
+                  ),
+                  if (result != null) ...[
+                    const SizedBox(height: 8),
+                    Text(
+                      '上次模考：答对 ${result.correctCount}/${result.totalCount}（${result.accuracyPercent}%）',
+                      style: TextStyle(
+                        fontSize: 12.5,
+                        fontWeight: FontWeight.w600,
+                        color: colorScheme.primary,
+                      ),
+                    ),
+                  ],
+                  const SizedBox(height: 14),
+                  Row(
+                    children: [
+                      Expanded(
+                        child: FilledButton.icon(
+                          onPressed: () => _openPaper(paper, isExamMode: true),
+                          icon: const Icon(Icons.timer_outlined, size: 18),
+                          label: const Text('开始模考'),
+                        ),
+                      ),
+                      const SizedBox(width: 10),
+                      OutlinedButton.icon(
+                        onPressed: () => _openPaper(paper, isExamMode: false),
+                        icon: const Icon(Icons.edit_note_rounded, size: 18),
+                        label: const Text('逐题精练'),
+                      ),
+                    ],
+                  ),
+                ],
+              ),
+            ),
+          ),
+        );
+      }).toList(),
+    );
+  }
+
+  Widget _buildSectionsView(
+    BuildContext context,
+    JlptBankState bank,
+    List<JlptPaperInfo> papers,
+    JlptProgressState progress,
+  ) {
+    final colorScheme = Theme.of(context).colorScheme;
+    final scopeTitle = _selectedSectionPaperId == null
+        ? '本级全部'
+        : papers
+              .firstWhere(
+                (p) => p.paperId == _selectedSectionPaperId,
+                orElse: () => papers.first,
+              )
+              .title;
+
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        if (papers.length > 1) ...[
+          Text(
+            '限定题卷范围（仅 ${widget.level}）',
+            style: Theme.of(context).textTheme.labelLarge?.copyWith(
+              color: colorScheme.onSurfaceVariant,
+            ),
+          ),
+          const SizedBox(height: 8),
+          Wrap(
+            spacing: 8,
+            runSpacing: 8,
+            children: [
+              ChoiceChip(
+                label: const Text('本级全部'),
+                selected: _selectedSectionPaperId == null,
+                onSelected: (_) =>
+                    setState(() => _selectedSectionPaperId = null),
+              ),
+              ...papers.map((p) {
+                return ChoiceChip(
+                  label: Text(p.title),
+                  selected: _selectedSectionPaperId == p.paperId,
+                  onSelected: (_) =>
+                      setState(() => _selectedSectionPaperId = p.paperId),
+                );
+              }),
+            ],
+          ),
+          const SizedBox(height: 16),
+        ],
+        GridView.count(
+          crossAxisCount: 2,
+          shrinkWrap: true,
+          physics: const NeverScrollableScrollPhysics(),
+          mainAxisSpacing: 12,
+          crossAxisSpacing: 12,
+          childAspectRatio: 1.45,
+          children: JlptCategory.values.map((cat) {
+            final catQuestions = bank.questionsForLevelSection(
+              level: widget.level,
+              category: cat,
+              paperId: _selectedSectionPaperId,
+            );
+            final mastered = catQuestions
+                .where((q) => progress.masteredIds.contains(q.id))
+                .length;
+            return _CategoryCard(
+              category: cat,
+              totalCount: catQuestions.length,
+              masteredCount: mastered,
+              onTap: () => _openSection(cat, scopeTitle),
+            );
+          }).toList(),
+        ),
+        const SizedBox(height: 14),
+        Text(
+          '点击任意板块后将仅加载 ${widget.level} 该板块题目；返回本页后才能进入其他板块。',
+          style: TextStyle(
+            fontSize: 12.5,
+            color: colorScheme.onSurfaceVariant,
+          ),
         ),
       ],
     );
@@ -438,6 +860,7 @@ class _CategoryCard extends StatelessWidget {
   Widget build(BuildContext context) {
     final colorScheme = Theme.of(context).colorScheme;
     final hasQuestions = totalCount > 0;
+    final ratio = hasQuestions ? (masteredCount / totalCount).clamp(0.0, 1.0) : 0.0;
 
     return Card(
       elevation: 0,
@@ -461,21 +884,35 @@ class _CategoryCard extends StatelessWidget {
                 children: [
                   Icon(_icon, size: 20, color: colorScheme.primary),
                   const SizedBox(width: 8),
-                  Text(
-                    category.label,
-                    style: const TextStyle(
-                      fontSize: 15,
-                      fontWeight: FontWeight.bold,
+                  Expanded(
+                    child: Text(
+                      category.label,
+                      style: const TextStyle(
+                        fontSize: 15,
+                        fontWeight: FontWeight.bold,
+                      ),
                     ),
                   ),
                 ],
               ),
-              Text(
-                hasQuestions ? '已掌握 $masteredCount / $totalCount 题' : '暂无题目',
-                style: TextStyle(
-                  fontSize: 12.5,
-                  color: colorScheme.onSurfaceVariant,
-                ),
+              Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    hasQuestions
+                        ? '已掌握 $masteredCount / $totalCount 题'
+                        : '暂无题目',
+                    style: TextStyle(
+                      fontSize: 12.5,
+                      color: colorScheme.onSurfaceVariant,
+                    ),
+                  ),
+                  const SizedBox(height: 6),
+                  ClipRRect(
+                    borderRadius: BorderRadius.circular(4),
+                    child: LinearProgressIndicator(value: ratio, minHeight: 5),
+                  ),
+                ],
               ),
             ],
           ),
@@ -499,7 +936,9 @@ class _WrongQuestionCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final colorScheme = Theme.of(context).colorScheme;
-    final correctAnswer = question.options[question.correctIndex];
+    final correctAnswer = question.options.isEmpty
+        ? ''
+        : question.options[question.correctIndex];
 
     return Card(
       elevation: 0,

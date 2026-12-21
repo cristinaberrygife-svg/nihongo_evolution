@@ -6,13 +6,14 @@ import 'package:http/http.dart' as http;
 import 'package:shared_preferences/shared_preferences.dart';
 
 enum JlptCategory {
-  vocab('文字词汇'),
-  grammar('语法'),
-  reading('阅读'),
-  listening('听力');
+  vocab('文字词汇', 0),
+  grammar('语法', 1),
+  reading('阅读', 2),
+  listening('听力', 3);
 
   final String label;
-  const JlptCategory(this.label);
+  final int examOrder;
+  const JlptCategory(this.label, this.examOrder);
 
   static JlptCategory fromKey(String key) {
     return JlptCategory.values.firstWhere(
@@ -22,33 +23,59 @@ enum JlptCategory {
   }
 }
 
+class JlptAudioTurn {
+  final String role; // male / female / narrator
+  final String text;
+
+  const JlptAudioTurn({required this.role, required this.text});
+
+  factory JlptAudioTurn.fromJson(Map<String, dynamic> json) {
+    return JlptAudioTurn(
+      role: (json['role'] ?? 'female').toString().trim(),
+      text: (json['text'] ?? '').toString().trim(),
+    );
+  }
+
+  Map<String, dynamic> toJson() => {'role': role, 'text': text};
+}
+
 class JlptQuestion {
+  static final RegExp _optionPrefixRe = RegExp(r'^[A-Da-d]\s*[:：\.、\)]\s*');
+
   final String id;
   final String level; // N5, N4, N3, N2, N1
-  final String examSession; // 如：2024年7月、精选模拟
+  final String paperId; // 所属套卷 ID（旧题自动由 level + examSession 推导）
+  final String examSession; // 套卷展示名，如：模拟卷 01、精选模拟
   final JlptCategory category;
+  final String? subType; // 细分题型，如：star_order、task_comprehension
   final String? passage; // 阅读短文
-  final String? audioScript; // 听力原文（可配合 TTS 朗读与错后查看）
-  final String? audioUrl; // 预留远程真题音频链接
+  final String? audioScript; // 听力原文（可配合 TTS 朗读与错后/交卷后查看）
+  final List<JlptAudioTurn>? audioTurns; // 结构化多角色对话
+  final String? audioUrl; // 整段双人听力 MP3 链接
   final String prompt;
   final List<String> options;
   final int correctIndex;
 
   // 基础解析 + 语法/考点深度拆解
   final String explanation;
-  final String? grammarPoint; // 核心考点 / 语法词条
-  final String? connection; // 接续方法
-  final String? usage; // 正确用途与语境
-  final String? similarComparison; // 易混语法/词汇辨析
-  final String? exampleSentence; // 典型例句
+  final String? grammarPoint;
+  final String? connection;
+  final String? usage;
+  final String? similarComparison;
+  final String? exampleSentence;
+  final String? qaStatus;
+  final String? source;
 
   const JlptQuestion({
     required this.id,
     required this.level,
+    required this.paperId,
     required this.examSession,
     required this.category,
+    this.subType,
     this.passage,
     this.audioScript,
+    this.audioTurns,
     this.audioUrl,
     required this.prompt,
     required this.options,
@@ -59,26 +86,53 @@ class JlptQuestion {
     this.usage,
     this.similarComparison,
     this.exampleSentence,
+    this.qaStatus,
+    this.source,
   });
 
   factory JlptQuestion.fromJson(Map<String, dynamic> json) {
+    final level = (json['level'] ?? 'N5').toString().trim().toUpperCase();
+    final examSession = ((json['examSession'] as String?) ?? '精选模拟').trim();
+    final rawPaperId = json['paperId']?.toString().trim() ?? '';
+    final effectivePaperId = rawPaperId.isNotEmpty
+        ? rawPaperId
+        : '${level.toLowerCase()}_$examSession';
+
     final rawOptions = (json['options'] as List<dynamic>? ?? const [])
-        .map((e) => e.toString())
+        .map((e) => e.toString().trim().replaceFirst(_optionPrefixRe, '').trim())
         .toList();
     final rawIndex = (json['correctIndex'] as num?)?.toInt() ?? 0;
     final safeIndex = rawOptions.isEmpty
         ? 0
         : rawIndex.clamp(0, rawOptions.length - 1);
 
+    final rawTurns = json['audioTurns'];
+    final parsedTurns = rawTurns is List
+        ? rawTurns
+              .whereType()
+              .map((e) => JlptAudioTurn.fromJson(Map<String, dynamic>.from(e)))
+              .where((t) => t.text.isNotEmpty)
+              .toList()
+        : null;
+
+    final rawAudioUrl = (json['audioUrl'] as String?)?.trim();
+
     return JlptQuestion(
-      id: (json['id'] ?? '').toString(),
-      level: (json['level'] ?? 'N5').toString(),
-      examSession: (json['examSession'] as String?) ?? '精选模拟',
+      id: (json['id'] ?? '').toString().trim(),
+      level: level,
+      paperId: effectivePaperId,
+      examSession: examSession.isEmpty ? '精选模拟' : examSession,
       category: JlptCategory.fromKey((json['category'] as String?) ?? 'vocab'),
+      subType: json['subType'] as String?,
       passage: json['passage'] as String?,
       audioScript: json['audioScript'] as String?,
-      audioUrl: json['audioUrl'] as String?,
-      prompt: (json['prompt'] ?? '').toString(),
+      audioTurns: (parsedTurns == null || parsedTurns.isEmpty)
+          ? null
+          : parsedTurns,
+      audioUrl: (rawAudioUrl == null || rawAudioUrl.isEmpty)
+          ? null
+          : rawAudioUrl,
+      prompt: (json['prompt'] ?? '').toString().trim(),
       options: rawOptions,
       correctIndex: safeIndex,
       explanation: (json['explanation'] as String?) ?? '',
@@ -87,6 +141,8 @@ class JlptQuestion {
       usage: json['usage'] as String?,
       similarComparison: json['similarComparison'] as String?,
       exampleSentence: json['exampleSentence'] as String?,
+      qaStatus: json['qaStatus'] as String?,
+      source: json['source'] as String?,
     );
   }
 
@@ -94,10 +150,13 @@ class JlptQuestion {
     return {
       'id': id,
       'level': level,
+      'paperId': paperId,
       'examSession': examSession,
       'category': category.name,
+      'subType': subType,
       'passage': passage,
       'audioScript': audioScript,
+      'audioTurns': audioTurns?.map((e) => e.toJson()).toList(),
       'audioUrl': audioUrl,
       'prompt': prompt,
       'options': options,
@@ -108,21 +167,83 @@ class JlptQuestion {
       'usage': usage,
       'similarComparison': similarComparison,
       'exampleSentence': exampleSentence,
+      'qaStatus': qaStatus,
+      'source': source,
     };
   }
 }
 
-/// 错题本与刷题进度（本地持久化）
-class JlptProgressState {
-  /// questionId -> 答错次数（>0 表示在错题本中）
-  final Map<String, int> wrongCounts;
+class JlptPaperInfo {
+  final String level;
+  final String paperId;
+  final String title;
+  final List<JlptQuestion> questions;
+  final Map<JlptCategory, int> countsByCategory;
+  final int recommendedMinutes;
 
-  /// 已做对掌握的题目 ID
+  const JlptPaperInfo({
+    required this.level,
+    required this.paperId,
+    required this.title,
+    required this.questions,
+    required this.countsByCategory,
+    required this.recommendedMinutes,
+  });
+
+  int get totalCount => questions.length;
+}
+
+class JlptPaperResult {
+  final String paperId;
+  final String level;
+  final int correctCount;
+  final int answeredCount;
+  final int totalCount;
+  final int submittedAtMs;
+
+  const JlptPaperResult({
+    required this.paperId,
+    required this.level,
+    required this.correctCount,
+    required this.answeredCount,
+    required this.totalCount,
+    required this.submittedAtMs,
+  });
+
+  int get accuracyPercent =>
+      totalCount == 0 ? 0 : ((correctCount / totalCount) * 100).round();
+
+  factory JlptPaperResult.fromJson(Map<String, dynamic> json) {
+    return JlptPaperResult(
+      paperId: (json['paperId'] ?? '').toString(),
+      level: (json['level'] ?? '').toString(),
+      correctCount: (json['correctCount'] as num?)?.toInt() ?? 0,
+      answeredCount: (json['answeredCount'] as num?)?.toInt() ?? 0,
+      totalCount: (json['totalCount'] as num?)?.toInt() ?? 0,
+      submittedAtMs: (json['submittedAtMs'] as num?)?.toInt() ?? 0,
+    );
+  }
+
+  Map<String, dynamic> toJson() => {
+    'paperId': paperId,
+    'level': level,
+    'correctCount': correctCount,
+    'answeredCount': answeredCount,
+    'totalCount': totalCount,
+    'submittedAtMs': submittedAtMs,
+  };
+}
+
+/// 错题本、已掌握题目与套卷模考成绩（本地持久化）
+class JlptProgressState {
+  final Map<String, int> wrongCounts;
   final Set<String> masteredIds;
+  final Map<String, JlptPaperResult> paperResults;
 
   const JlptProgressState({
     this.wrongCounts = const {},
     this.masteredIds = const {},
+    this.paperResults = const {},
   });
 
   Set<String> get wrongIds => wrongCounts.keys.toSet();
@@ -130,10 +251,12 @@ class JlptProgressState {
   JlptProgressState copyWith({
     Map<String, int>? wrongCounts,
     Set<String>? masteredIds,
+    Map<String, JlptPaperResult>? paperResults,
   }) {
     return JlptProgressState(
       wrongCounts: wrongCounts ?? this.wrongCounts,
       masteredIds: masteredIds ?? this.masteredIds,
+      paperResults: paperResults ?? this.paperResults,
     );
   }
 }
@@ -141,6 +264,7 @@ class JlptProgressState {
 class JlptProgressNotifier extends Notifier<JlptProgressState> {
   static const String _keyWrongMap = 'jlpt_wrong_counts_v2';
   static const String _keyMasteredIds = 'jlpt_mastered_question_ids_v2';
+  static const String _keyPaperResults = 'jlpt_paper_results_v1';
 
   @override
   JlptProgressState build() {
@@ -152,18 +276,36 @@ class JlptProgressNotifier extends Notifier<JlptProgressState> {
     final prefs = await SharedPreferences.getInstance();
     final rawMap = prefs.getString(_keyWrongMap);
     final mastered = prefs.getStringList(_keyMasteredIds) ?? const [];
+    final rawPapers = prefs.getString(_keyPaperResults);
 
     final parsedWrong = <String, int>{};
     if (rawMap != null && rawMap.isNotEmpty) {
-      final decoded = jsonDecode(rawMap) as Map<String, dynamic>;
-      decoded.forEach((k, v) {
-        if (v is int && v > 0) parsedWrong[k] = v;
-      });
+      try {
+        final decoded = jsonDecode(rawMap) as Map<String, dynamic>;
+        decoded.forEach((k, v) {
+          if (v is num && v > 0) parsedWrong[k] = v.toInt();
+        });
+      } catch (_) {}
+    }
+
+    final parsedPapers = <String, JlptPaperResult>{};
+    if (rawPapers != null && rawPapers.isNotEmpty) {
+      try {
+        final decoded = jsonDecode(rawPapers) as Map<String, dynamic>;
+        decoded.forEach((k, v) {
+          if (v is Map) {
+            parsedPapers[k] = JlptPaperResult.fromJson(
+              Map<String, dynamic>.from(v),
+            );
+          }
+        });
+      } catch (_) {}
     }
 
     state = JlptProgressState(
       wrongCounts: parsedWrong,
       masteredIds: mastered.toSet(),
+      paperResults: parsedPapers,
     );
   }
 
@@ -171,22 +313,39 @@ class JlptProgressNotifier extends Notifier<JlptProgressState> {
     required String questionId,
     required bool isCorrect,
   }) async {
+    await recordBatchAnswers({questionId: isCorrect});
+  }
+
+  Future<void> recordBatchAnswers(Map<String, bool> results) async {
+    if (results.isEmpty) return;
     final nextWrong = Map<String, int>.from(state.wrongCounts);
     final nextMastered = Set<String>.from(state.masteredIds);
 
-    if (isCorrect) {
-      nextWrong.remove(questionId);
-      nextMastered.add(questionId);
-    } else {
-      nextWrong[questionId] = (nextWrong[questionId] ?? 0) + 1;
-      nextMastered.remove(questionId);
-    }
+    results.forEach((qid, isCorrect) {
+      if (isCorrect) {
+        nextWrong.remove(qid);
+        nextMastered.add(qid);
+      } else {
+        nextWrong[qid] = (nextWrong[qid] ?? 0) + 1;
+        nextMastered.remove(qid);
+      }
+    });
 
     state = state.copyWith(wrongCounts: nextWrong, masteredIds: nextMastered);
 
     final prefs = await SharedPreferences.getInstance();
     await prefs.setString(_keyWrongMap, jsonEncode(nextWrong));
     await prefs.setStringList(_keyMasteredIds, nextMastered.toList());
+  }
+
+  Future<void> recordPaperResult(JlptPaperResult result) async {
+    final nextPapers = Map<String, JlptPaperResult>.from(state.paperResults);
+    nextPapers[result.paperId] = result;
+    state = state.copyWith(paperResults: nextPapers);
+
+    final encoded = nextPapers.map((k, v) => MapEntry(k, v.toJson()));
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.setString(_keyPaperResults, jsonEncode(encoded));
   }
 
   Future<void> removeWrong(String questionId) async {
@@ -204,7 +363,7 @@ final jlptProgressProvider =
       JlptProgressNotifier.new,
     );
 
-/// 题库状态（支持本地内置题 + assets/data/jlpt_bank.json + 远程 JSON 自动更新缓存）
+/// 题库状态（支持本地打包 assets/data/jlpt_bank.json + 远程 JSON 自动更新缓存）
 class JlptBankState {
   final List<JlptQuestion> questions;
   final String version;
@@ -240,7 +399,89 @@ class JlptBankState {
     );
   }
 
-  /// 获取某个级别下的全部套题/年份列表（按名称倒序）
+  int countForLevel(String level) =>
+      questions.where((q) => q.level == level).length;
+
+  /// 获取某级别下全部套卷（严格按 level 隔离，题序固定：词汇 -> 语法 -> 阅读 -> 听力）
+  List<JlptPaperInfo> papersForLevel(String level) {
+    final grouped = <String, List<JlptQuestion>>{};
+    for (final q in questions) {
+      if (q.level != level) continue;
+      grouped.putIfAbsent(q.paperId, () => []).add(q);
+    }
+
+    final papers = grouped.entries.map((entry) {
+      final list = List<JlptQuestion>.from(entry.value)
+        ..sort((a, b) {
+          final byCat = a.category.examOrder.compareTo(b.category.examOrder);
+          if (byCat != 0) return byCat;
+          return a.id.compareTo(b.id);
+        });
+
+      final counts = <JlptCategory, int>{
+        for (final cat in JlptCategory.values) cat: 0,
+      };
+      var minutes = 0;
+      for (final q in list) {
+        counts[q.category] = (counts[q.category] ?? 0) + 1;
+        minutes +=
+            (q.category == JlptCategory.reading ||
+                q.category == JlptCategory.listening)
+            ? 2
+            : 1;
+      }
+
+      return JlptPaperInfo(
+        level: level,
+        paperId: entry.key,
+        title: list.first.examSession,
+        questions: list,
+        countsByCategory: counts,
+        recommendedMinutes: minutes.clamp(10, 120),
+      );
+    }).toList();
+
+    papers.sort((a, b) {
+      final aIsMock = a.title.contains('模拟卷');
+      final bIsMock = b.title.contains('模拟卷');
+      if (aIsMock != bIsMock) return aIsMock ? -1 : 1;
+      return a.title.compareTo(b.title);
+    });
+    return papers;
+  }
+
+  List<JlptQuestion> questionsForPaper({
+    required String level,
+    required String paperId,
+  }) {
+    final list = questions
+        .where((q) => q.level == level && q.paperId == paperId)
+        .toList();
+    list.sort((a, b) {
+      final byCat = a.category.examOrder.compareTo(b.category.examOrder);
+      if (byCat != 0) return byCat;
+      return a.id.compareTo(b.id);
+    });
+    return list;
+  }
+
+  List<JlptQuestion> questionsForLevelSection({
+    required String level,
+    required JlptCategory category,
+    String? paperId,
+  }) {
+    final list = questions.where((q) {
+      if (q.level != level) return false;
+      if (q.category != category) return false;
+      if (paperId != null && paperId.isNotEmpty && q.paperId != paperId) {
+        return false;
+      }
+      return true;
+    }).toList();
+    list.sort((a, b) => a.id.compareTo(b.id));
+    return list;
+  }
+
   List<String> sessionsForLevel(String level) {
     final set = questions
         .where((q) => q.level == level)
@@ -254,13 +495,18 @@ class JlptBankState {
   List<JlptQuestion> filter({
     required String level,
     String? examSession,
+    String? paperId,
     JlptCategory? category,
     Set<String>? onlyIds,
   }) {
     return questions.where((q) {
       if (q.level != level) return false;
+      if (paperId != null && paperId.isNotEmpty && q.paperId != paperId) {
+        return false;
+      }
       if (examSession != null &&
           examSession != '全部真题' &&
+          examSession != '全部题组' &&
           q.examSession != examSession) {
         return false;
       }
@@ -284,7 +530,7 @@ class JlptBankNotifier extends Notifier<JlptBankState> {
   @override
   JlptBankState build() {
     _init();
-    return const JlptBankState(questions: _seedQuestions);
+    return const JlptBankState(questions: []);
   }
 
   Future<void> _init() async {
@@ -297,16 +543,18 @@ class JlptBankNotifier extends Notifier<JlptBankState> {
         ? null
         : DateTime.fromMillisecondsSinceEpoch(lastSyncedMs);
 
-    // 1. 优先加载本地打包的 assets/data/jlpt_bank.json，并与内置种子题合并
+    // 1. 优先加载 assets/data/jlpt_bank.json；仅在其为空/缺失时回退内置兜底题（避免混入单题场次）
     final assetResult = await _loadAssetBank();
-    _bundledQuestions = _mergeQuestions(_seedQuestions, assetResult.questions);
+    _bundledQuestions = assetResult.questions.isNotEmpty
+        ? assetResult.questions
+        : _seedQuestions;
     if (assetResult.version != null &&
         assetResult.version!.isNotEmpty &&
         cachedRaw == null) {
       version = assetResult.version!;
     }
 
-    // 2. 合并已缓存的远程题库
+    // 2. 合并远程缓存题库
     var loaded = _bundledQuestions;
     if (cachedRaw != null && cachedRaw.isNotEmpty) {
       try {
@@ -317,9 +565,7 @@ class JlptBankNotifier extends Notifier<JlptBankState> {
             .where((q) => q.id.isNotEmpty && q.options.isNotEmpty)
             .toList();
         loaded = _mergeQuestions(_bundledQuestions, remoteList);
-      } catch (_) {
-        // 缓存损坏时自动回退到本地题库
-      }
+      } catch (_) {}
     }
 
     state = state.copyWith(
@@ -329,7 +575,6 @@ class JlptBankNotifier extends Notifier<JlptBankState> {
       lastSyncedAt: lastSynced,
     );
 
-    // 3. 若配置了远程题库地址且距上次同步超过 24 小时，自动后台更新
     if (remoteUrl.isNotEmpty) {
       final shouldAutoSync =
           lastSynced == null ||
@@ -367,7 +612,6 @@ class JlptBankNotifier extends Notifier<JlptBankState> {
           .toList();
       return (questions: parsed, version: assetVersion);
     } catch (_) {
-      // 尚未生成 assets/data/jlpt_bank.json 时静默回退到内置种子题
       return (questions: const <JlptQuestion>[], version: null);
     }
   }
@@ -379,8 +623,6 @@ class JlptBankNotifier extends Notifier<JlptBankState> {
     state = state.copyWith(remoteUrl: trimmed);
   }
 
-  /// 从远程 JSON 拉取并合并最新题库
-  /// 远程 JSON 格式：{"version": "2026.12", "questions": [ ... ]}
   Future<bool> syncFromRemote({String? overrideUrl}) async {
     final targetUrl = (overrideUrl ?? state.remoteUrl).trim();
     if (targetUrl.isEmpty) {
@@ -456,18 +698,17 @@ class JlptBankNotifier extends Notifier<JlptBankState> {
       map[q.id] = q;
     }
     for (final q in incoming) {
-      map[q.id] = q; // 同 ID 题目优先覆盖，支持在线勘误
+      map[q.id] = q;
     }
     return map.values.toList();
   }
 
-  /// 内置种子题库（兜底题，完整题库由 assets/data/jlpt_bank.json 提供）
   static const List<JlptQuestion> _seedQuestions = [
-    // ===== N5 =====
     JlptQuestion(
-      id: 'n5_2024_07_v01',
+      id: 'n5_seed_v01',
       level: 'N5',
-      examSession: '2024年7月',
+      paperId: 'n5_seed',
+      examSession: '示例模拟卷',
       category: JlptCategory.vocab,
       prompt: 'まいあさ 7じに （  ）ます。',
       options: ['おき', 'ね', 'あるき', 'のみ'],
@@ -478,56 +719,10 @@ class JlptBankNotifier extends Notifier<JlptBankState> {
       exampleSentence: 'あしたは 6じに おきます。（明天6点起床。）',
     ),
     JlptQuestion(
-      id: 'n5_2024_07_g01',
-      level: 'N5',
-      examSession: '2024年7月',
-      category: JlptCategory.grammar,
-      prompt: 'えき（  ）ともだちを まちます。',
-      options: ['で', 'に', 'へ', 'を'],
-      correctIndex: 0,
-      explanation: '动作发生的场所用助词「で」。“在车站等朋友”应为「駅で」。',
-      grammarPoint: '场所名词 + で',
-      connection: '表示场所的名词 + で + 动作动词',
-      usage: '提示具体动作进行的地点（吃、喝、等、学习、工作等动态行为）。',
-      similarComparison: '「に」用于表示静态存在（います／あります）或移动目的地；「で」用于动态动作的发生地。',
-      exampleSentence: 'としょかんで べんきょうします。（在图书馆学习。）',
-    ),
-    JlptQuestion(
-      id: 'n5_2024_07_r01',
-      level: 'N5',
-      examSession: '2024年7月',
-      category: JlptCategory.reading,
-      passage: 'わたしは まいにち バスで がっこうへ いきます。うちから がっこうまで 30ぷん かかります。きのうは あめでしたから、ちちの くるまで いきました。',
-      prompt: 'きのう、どうやって がっこうへ いきましたか。',
-      options: ['バスで いきました', 'あるいて いきました', 'ちちの くるまで いきました', 'でんしゃで いきました'],
-      correctIndex: 2,
-      explanation: '文中明确写到「きのうは あめでしたから、ちちの くるまで いきました」。',
-    ),
-    JlptQuestion(
-      id: 'n5_2024_07_l01',
-      level: 'N5',
-      examSession: '2024年7月',
-      category: JlptCategory.listening,
-      audioScript: 'おとこのひと：すみません、えきは どこですか。おんなのひと：まっすぐ いって、ふたつめの かどを みぎに まがってください。ひだりがわに あります。',
-      prompt: 'えきは どこに ありますか。',
-      options: [
-        'ひとつめの かどを みぎ',
-        'ふたつめの かどを みぎ、ひだりがわ',
-        'ふたつめの かどを ひだり',
-        'まっすぐ いって みぎがわ',
-      ],
-      correctIndex: 1,
-      explanation: '听力关键信息：ふたつめの かどを みぎに まがる（第二个拐角右转）→ ひだりがわに あります（在左侧）。',
-      grammarPoint: '～て、～てください',
-      connection: '动词て形 + ください',
-      usage: '用于礼貌地请求或指路说明先后动作。',
-    ),
-
-    // ===== N3 =====
-    JlptQuestion(
-      id: 'n3_2024_07_g01',
+      id: 'n3_seed_g01',
       level: 'N3',
-      examSession: '2024年7月',
+      paperId: 'n3_seed',
+      examSession: '示例模拟卷',
       category: JlptCategory.grammar,
       prompt: '日本に来てから、もう三年になる（  ）、まだ敬語がうまく使えない。',
       options: ['のに', 'ので', 'から', 'ため'],
@@ -535,66 +730,19 @@ class JlptBankNotifier extends Notifier<JlptBankState> {
       explanation: '前后构成意外转折，“明明已经三年了却还用不好敬语”，选「のに」。',
       grammarPoint: '～のに',
       connection: '动词/い形容词普通形 + のに；な形容词词干/名词 + な + のに',
-      usage: '表示与前项预期相反的结果，常带有说话人的惊讶、遗憾或不满情绪。',
-      similarComparison: '「のに」后项一般不能接命令、请求、意志等主观表达；而「けど／が」限制较少。',
-      exampleSentence: '約束したのに、彼は来なかった。（明明约好了，他却没来。）',
+      usage: '表示与前项预期相反的结果。',
     ),
     JlptQuestion(
-      id: 'n3_2023_12_l01',
-      level: 'N3',
-      examSession: '2023年12月',
-      category: JlptCategory.listening,
-      audioScript: '女：あしたの会議、午後二時からでしたよね。男：あ、さっき部長から連絡があって、三時に変更になったんです。資料のコピーはもう終わっています。',
-      prompt: 'あしたの会議は何時から始まりますか。',
-      options: ['午後一時', '午後二時', '午後三時', '午後四時'],
-      correctIndex: 2,
-      explanation: '原定2点，但部长刚通知改为3点（三時に変更になった）。',
-    ),
-
-    // ===== N2 =====
-    JlptQuestion(
-      id: 'n2_2024_07_g01',
+      id: 'n2_seed_g01',
       level: 'N2',
-      examSession: '2024年7月',
+      paperId: 'n2_seed',
+      examSession: '示例模拟卷',
       category: JlptCategory.grammar,
       prompt: '彼は忙しい（  ）、毎週欠かさずボランティア活動に参加している。',
       options: ['にもかかわらず', 'にあたって', 'に際して', 'をもとに'],
       correctIndex: 0,
       explanation: '「にもかかわらず」表示强烈的逆接“尽管……却……”。',
       grammarPoint: '～にもかかわらず',
-      connection: '动词/い形容词普通形 + にもかかわらず；な形容词词干/名词（+ である）+ にもかかわらず',
-      usage: '书面语色彩较强，表示不受前项不利条件限制，后项依然发生了出人意料的结果。',
-      similarComparison: '比「のに」更正式、书面；和「～ても」不同，「にもかかわらず」前项通常是既成事实而非假设。',
-      exampleSentence: '大雨にもかかわらず、大勢の観客が集まった。（尽管下着大雨，还是聚集了很多观众。）',
-    ),
-    JlptQuestion(
-      id: 'n2_2023_12_v01',
-      level: 'N2',
-      examSession: '2023年12月',
-      category: JlptCategory.vocab,
-      prompt: '新しいシステムを導入したことで、作業効率が大幅に（  ）した。',
-      options: ['向上', '低下', '停滞', '放棄'],
-      correctIndex: 0,
-      explanation: '「向上（こうじょう）」意为“提高、提升”。导入新系统后作业效率大幅提升。',
-      grammarPoint: '向上（こうじょう）',
-      usage: '常与「効率・品質・レベル・意識」搭配，表示水平或质量朝好的方向提升。',
-    ),
-
-    // ===== N1 =====
-    JlptQuestion(
-      id: 'n1_2024_07_g01',
-      level: 'N1',
-      examSession: '2024年7月',
-      category: JlptCategory.grammar,
-      prompt: 'どれほど困難な課題で（  ）、最後までやり抜く覚悟がある。',
-      options: ['あろうと', 'あるまいし', 'あれども', 'ありつつ'],
-      correctIndex: 0,
-      explanation: '「どれほど～（で）あろうと」表示让步条件“无论多么……都……”。',
-      grammarPoint: '～（よう）と / ～であろうと',
-      connection: '动词意志形 + と；い形容词「～かろうと」；な形容词词干/名词 + であろうと',
-      usage: '书面语，常与「どんなに・どれほど・たとえ」呼应，强调无论前项条件如何极端，后项结论或决心都不变。',
-      similarComparison: '「～あるまいし」意为“又不是……（责备语气）”；「～あれども」表既定事实转折，不表极端假设。',
-      exampleSentence: 'たとえ失敗しようと、挑戦する価値はある。（即使失败，也值得挑战。）',
     ),
   ];
 }
