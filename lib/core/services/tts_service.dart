@@ -49,7 +49,7 @@ class _VoiceInfo {
 
 enum _SetVoiceStatus { confirmedSuccess, unconfirmedNull, failed }
 
-/// 日语语音朗读服务：支持高质量声线识别、角色音色与精准起止/进度回调
+/// 全站统一日语语音朗读服务
 class TtsService {
   final FlutterTts _tts = FlutterTts();
   bool _initialized = false;
@@ -67,7 +67,8 @@ class TtsService {
 
   double _rateFor({required bool slow}) {
     if (kIsWeb) {
-      return slow ? 0.68 : 0.98;
+      // iOS Safari 语速过慢会拉扯发虚，0.78~0.95 最自然
+      return slow ? 0.78 : 0.95;
     }
     return slow ? 0.34 : 0.52;
   }
@@ -95,6 +96,8 @@ class TtsService {
   }
 
   double _pitchForSpeaker(String? speaker) {
+    // Web 端（尤其是 iOS Safari）严禁变调，否则声音会发扁变机械
+    if (kIsWeb) return 1.0;
     if (speaker == null || speaker.isEmpty) return 1.0;
     return _isMaleSpeaker(speaker) ? 0.92 : 1.05;
   }
@@ -165,6 +168,7 @@ class TtsService {
         lowerName.contains('kyoko') ||
         lowerName.contains('otoya') ||
         lowerName.contains('hattori') ||
+        lowerName.contains('o-ren') ||
         lowerName.contains('nanami') ||
         lowerName.contains('keita') ||
         lowerName.contains('aoi') ||
@@ -174,27 +178,75 @@ class TtsService {
         lowerName.contains('sayaka');
   }
 
-  /// 仅保留原始 quality 值，不对未经验证的数字或未知字符串做等级假设。
+  /// 是否明确为高音质/神经/优化版声线（排除 compact 精简版与旧桌面版）
+  bool _isExplicitHighQuality(_VoiceInfo voice) {
+    final combined =
+        '${voice.name} ${voice.quality ?? ''} ${voice.identifier ?? ''}'
+            .toLowerCase();
+
+    if (combined.contains('compact') ||
+        combined.contains('desktop') ||
+        combined.contains('haruka') ||
+        combined.contains('ayumi')) {
+      return false;
+    }
+
+    return combined.contains('premium') ||
+        combined.contains('enhanced') ||
+        combined.contains('optimized') ||
+        combined.contains('natural') ||
+        combined.contains('neural') ||
+        combined.contains('siri') ||
+        combined.contains('优化') ||
+        combined.contains('增强') ||
+        combined.contains('高级') ||
+        combined.contains('自然');
+  }
+
   int _qualitySortHint(_VoiceInfo voice) {
     final rawQuality = voice.quality?.trim();
     if (rawQuality == null || rawQuality.isEmpty) return 0;
 
     final lower = rawQuality.toLowerCase();
-    if (lower.contains('premium')) return 3;
-    if (lower.contains('enhanced') || lower.contains('optimized')) return 2;
-    if (lower.contains('default') || lower.contains('normal')) return 1;
+    if (lower.contains('premium') ||
+        lower.contains('siri') ||
+        lower.contains('高级')) {
+      return 3;
+    }
+    if (lower.contains('enhanced') ||
+        lower.contains('optimized') ||
+        lower.contains('优化') ||
+        lower.contains('增强')) {
+      return 2;
+    }
+    if (lower.contains('default') ||
+        lower.contains('normal') ||
+        lower.contains('默认') ||
+        lower.contains('标准')) {
+      return 1;
+    }
     return 0;
   }
 
   int _voiceScore(_VoiceInfo voice) {
-    var score = _qualitySortHint(voice) * 50;
+    var score = _qualitySortHint(voice) * 60;
     final n = voice.name.toLowerCase();
     final id = (voice.identifier ?? '').toLowerCase();
 
-    if (n.contains('kyoko')) score += 120;
-    if (n.contains('natural') || n.contains('neural')) score += 80;
-    if (n.contains('premium') || n.contains('enhanced')) score += 50;
-    if (id.contains('premium') || id.contains('enhanced')) score += 30;
+    if (n.contains('siri') || id.contains('siri')) score += 160;
+    if (n.contains('premium') || id.contains('premium') || n.contains('高级')) {
+      score += 130;
+    }
+    if (n.contains('enhanced') ||
+        id.contains('enhanced') ||
+        n.contains('优化') ||
+        n.contains('增强')) {
+      score += 110;
+    }
+    if (n.contains('natural') || n.contains('neural') || n.contains('自然')) {
+      score += 100;
+    }
+    if (n.contains('kyoko')) score += 60;
     if (n.contains('otoya') ||
         n.contains('nanami') ||
         n.contains('keita') ||
@@ -202,13 +254,13 @@ class TtsService {
       score += 20;
     }
     if (n.contains('online')) score += 15;
+    if (id.contains('compact') || n.contains('compact')) score -= 100;
     if (n.contains('desktop') || n.contains('haruka') || n.contains('ayumi')) {
-      score -= 15;
+      score -= 30;
     }
     return score;
   }
 
-  /// 男女声判断优先依据实际返回的 gender 字段；缺失时再回退到 name 与 identifier。
   bool? _genderFromField(_VoiceInfo voice) {
     final g = voice.gender?.toLowerCase().trim();
     if (g == null || g.isEmpty) return null;
@@ -273,10 +325,9 @@ class TtsService {
     for (var attempt = 0; attempt < 3; attempt++) {
       try {
         rawVoices = await _tts.getVoices;
-      } catch (e, st) {
+      } catch (e) {
         if (kDebugMode) {
           debugPrint('[TTS][Diag] getVoices 异常 (attempt=${attempt + 1}): $e');
-          debugPrint('[TTS][Diag] stack: $st');
         }
         rawVoices = null;
       }
@@ -284,33 +335,13 @@ class TtsService {
       await Future<void>.delayed(const Duration(milliseconds: 250));
     }
 
-    if (rawVoices is! List || rawVoices.isEmpty) {
-      if (kDebugMode) {
-        debugPrint('[TTS][Diag] getVoices 未返回有效列表: $rawVoices');
-      }
-      return;
-    }
+    if (rawVoices is! List || rawVoices.isEmpty) return;
 
     final voices = <_VoiceInfo>[];
-    for (var i = 0; i < rawVoices.length; i++) {
-      final entry = rawVoices[i];
+    for (final entry in rawVoices) {
       final parsed = _parseVoiceEntry(entry);
       if (parsed == null || !_isJapaneseVoice(parsed)) continue;
-
       voices.add(parsed);
-      if (kDebugMode) {
-        final rawMap = entry is Map
-            ? Map<String, dynamic>.fromEntries(
-                entry.entries.map((e) => MapEntry(e.key.toString(), e.value)),
-              )
-            : <String, dynamic>{'raw': entry};
-        debugPrint(
-          '[TTS][Diag] JA Voice[$i]: name=${parsed.name} | '
-          'locale=${parsed.locale} | quality=${parsed.quality ?? '<null>'} | '
-          'gender=${parsed.gender ?? '<null>'} | identifier=${parsed.identifier ?? '<null>'} | '
-          'score=${_voiceScore(parsed)} | raw=$rawMap',
-        );
-      }
     }
 
     voices.sort((a, b) {
@@ -319,17 +350,8 @@ class TtsService {
       return a.cacheKey.compareTo(b.cacheKey);
     });
     _jaVoices = voices;
-
-    if (kDebugMode && _jaVoices.isNotEmpty) {
-      debugPrint(
-        '[TTS] 可用日语声线前 3 名: '
-        '${_jaVoices.take(3).map((v) => '${v.name}(q=${v.quality ?? '<null>'},id=${v.identifier ?? '<null>'})').join(' | ')}',
-      );
-    }
   }
 
-  /// flutter_tts 在部分平台/版本上 setVoice 可能返回 1/true 或 null（无法确认是否生效）。
-  /// 仅在明确返回成功标识时视为 confirmedSuccess；返回 null 标记为 unconfirmedNull 且不写入缓存。
   _SetVoiceStatus _classifySetVoiceResult(dynamic result) {
     if (result == null) return _SetVoiceStatus.unconfirmedNull;
     if (result is bool) {
@@ -358,23 +380,13 @@ class TtsService {
     try {
       final result = await _tts.setVoice(payload);
       final status = _classifySetVoiceResult(result);
-      if (kDebugMode) {
-        debugPrint(
-          '[TTS][Diag] setVoice payload=$payload -> result=$result (status=$status)',
-        );
-      }
       if (status == _SetVoiceStatus.confirmedSuccess) {
         _activeVoiceKey = voice.cacheKey;
-      } else if (status == _SetVoiceStatus.unconfirmedNull && kDebugMode) {
-        debugPrint(
-          '[TTS][Diag] setVoice 返回 null/无法确认生效，未写入缓存: ${voice.cacheKey}',
-        );
       }
       return status;
-    } catch (e, st) {
+    } catch (e) {
       if (kDebugMode) {
         debugPrint('[TTS][Diag] setVoice 异常 payload=$payload: $e');
-        debugPrint('[TTS][Diag] stack: $st');
       }
       return _SetVoiceStatus.failed;
     }
@@ -383,6 +395,24 @@ class TtsService {
   Future<void> _applyVoiceForSpeaker(String? speaker) async {
     if (_jaVoices.isEmpty) return;
 
+    // Web 端策略：
+    // 1. 只有浏览器明确暴露了高音质日语声线（如 Kyoko 优化版 / Siri / Edge Nanami Natural）才显式 setVoice；
+    // 2. 否则不调用 setVoice，直接依赖 setLanguage('ja-JP')，让 iOS Safari 使用你在系统设置里选的日语声线，
+    //    避免把精简版 Kyoko 强行覆盖上去。
+    if (kIsWeb) {
+      final highQuality = _jaVoices.where(_isExplicitHighQuality).toList();
+      if (highQuality.isEmpty) return;
+
+      final chosen = highQuality.firstWhere(
+        (v) => v.name.toLowerCase().contains('kyoko'),
+        orElse: () => highQuality.first,
+      );
+      if (_activeVoiceKey == chosen.cacheKey) return;
+      await _trySetVoice(chosen, preferId: false);
+      return;
+    }
+
+    // 原生端策略：按角色与声线分数优选
     final hasExplicitSpeaker = speaker != null && speaker.trim().isNotEmpty;
     final preferMale = _isMaleSpeaker(speaker);
 
@@ -399,10 +429,7 @@ class TtsService {
       );
     } else {
       chosen = _jaVoices.firstWhere(
-        (v) {
-          if (_isMaleVoice(v)) return false;
-          return v.name.toLowerCase().contains('kyoko');
-        },
+        (v) => !_isMaleVoice(v) && v.name.toLowerCase().contains('kyoko'),
         orElse: () => _jaVoices.firstWhere(
           (v) => _genderFromField(v) == false,
           orElse: () => _jaVoices.first,
@@ -410,16 +437,7 @@ class TtsService {
       );
     }
 
-    if (kDebugMode) {
-      debugPrint(
-        '[TTS][Diag] 最终选择声线: ${chosen.toString()} '
-        '(cacheKey=${chosen.cacheKey}, speaker=$speaker, preferMale=$preferMale)',
-      );
-    }
-
-    if (_activeVoiceKey == chosen.cacheKey) {
-      return;
-    }
+    if (_activeVoiceKey == chosen.cacheKey) return;
 
     var status = _SetVoiceStatus.failed;
     if (_isIos) {
@@ -438,34 +456,27 @@ class TtsService {
     if (status != _SetVoiceStatus.confirmedSuccess &&
         chosen.cacheKey != _jaVoices.first.cacheKey) {
       final fallback = _jaVoices.first;
-      if (kDebugMode) {
-        debugPrint(
-          '[TTS][Diag] 主选声线未确认生效 (status=$status)，回退至候补声线: ${fallback.toString()}',
-        );
-      }
-      var fallbackStatus = _SetVoiceStatus.failed;
       if (_isIos &&
           fallback.identifier != null &&
           fallback.identifier!.trim().isNotEmpty) {
-        fallbackStatus = await _trySetVoice(fallback, preferId: true);
+        status = await _trySetVoice(fallback, preferId: true);
       }
-      if (fallbackStatus != _SetVoiceStatus.confirmedSuccess) {
-        fallbackStatus = await _trySetVoice(fallback, preferId: false);
+      if (status != _SetVoiceStatus.confirmedSuccess) {
+        await _trySetVoice(fallback, preferId: false);
       }
-      if (fallbackStatus != _SetVoiceStatus.confirmedSuccess) {
-        if (kDebugMode) {
-          debugPrint(
-            '[TTS][Diag] 回退声线设置失败 (status=$fallbackStatus)，不更新缓存: ${fallback.cacheKey}',
-          );
-        }
-        return;
-      }
-      status = fallbackStatus;
     }
+  }
 
-    if (kDebugMode && status == _SetVoiceStatus.confirmedSuccess) {
-      debugPrint('[TTS] 当前已确认生效声线标识: $_activeVoiceKey');
-    }
+  /// 排查用：返回当前浏览器/系统暴露的全部日语声线
+  Future<String> debugJapaneseVoices() async {
+    await _ensureInitialized();
+    if (_jaVoices.isEmpty) return '未获取到任何日语声线';
+    return _jaVoices
+        .map(
+          (v) =>
+              '${v.name} [${v.locale}] hq=${_isExplicitHighQuality(v)} score=${_voiceScore(v)}',
+        )
+        .join('\n');
   }
 
   /// 朗读日语文本，并在语音真正播完时返回（支持实时起播与逐词位置回调）
@@ -487,6 +498,8 @@ class TtsService {
     await _ensureInitialized();
     if (_speakSeq != seq) return;
 
+    // 每次都强制声明日语，避免 Web 端切换页面或汉字文本时回退到中文/英文
+    await _tts.setLanguage('ja-JP');
     await _applyVoiceForSpeaker(speaker);
     if (_speakSeq != seq) return;
 
@@ -502,7 +515,6 @@ class TtsService {
       _currentPitch = targetPitch;
     }
 
-    // 切句时先清空旧语音；Web 端留出 60ms 间隔防止触发 SpeechSynthesisErrorEvent
     if (wasSpeaking || !kIsWeb) {
       await _tts.stop();
       if (kIsWeb) {
