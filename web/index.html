@@ -27,7 +27,8 @@
       const HEALTH_URL = 'https://cloudflare-edge-tts.cristinaberrygife.workers.dev/health';
       const SILENT_WAV =
         'data:audio/wav;base64,UklGRigAAABXQVZFZm10IBIAAAABAAEARKwAAIhYAQACABAAAABkYXRhAgAAAAEA';
-      const CACHE_NAME = 'nihongo-tts-audio-v2';
+      const CACHE_NAME = 'nihongo-tts-audio-v3';
+      if ('caches' in window) { caches.keys().then((ks) => ks.forEach((k) => { if (k.startsWith('nihongo-tts-audio-') && k !== CACHE_NAME) caches.delete(k); })).catch(() => {}); }
       const MAX_MEM_CACHE = 150;
       const PROBE_TIMEOUT_MS = 2500;
       const FETCH_TIMEOUT_MS = 4500;
@@ -257,7 +258,7 @@
       }
 
       async function fetchStaticBlob(h, signal) {
-        const url = `${STATIC_BASE}/audio/${h.slice(0, 2)}/${h}.mp3`;
+        const url = `${STATIC_BASE}/audio/${h.slice(0, 2)}/${h}.mp3?v=3`;
         if ('caches' in window) {
           try {
             const c = await caches.open(CACHE_NAME);
@@ -271,7 +272,7 @@
           } catch (_) {}
         }
 
-        const res = await fetch(url, { signal });
+        const res = await fetch(url, { signal, cache: 'no-cache' });
         if (!res.ok) return null;
         const buf = await res.arrayBuffer();
         if (!buf || buf.byteLength < 200) return null;
