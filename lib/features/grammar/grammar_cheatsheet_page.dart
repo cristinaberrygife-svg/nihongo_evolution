@@ -1,16 +1,19 @@
 import 'dart:convert';
 
-import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:material_ui/material_ui.dart';
+import 'package:nihongo_evolution/core/services/tts_service.dart';
 
-class GrammarCheatsheetPage extends StatefulWidget {
+class GrammarCheatsheetPage extends ConsumerStatefulWidget {
   const GrammarCheatsheetPage({super.key});
 
   @override
-  State<GrammarCheatsheetPage> createState() => _GrammarCheatsheetPageState();
+  ConsumerState<GrammarCheatsheetPage> createState() =>
+      _GrammarCheatsheetPageState();
 }
 
-class _GrammarCheatsheetPageState extends State<GrammarCheatsheetPage> {
+class _GrammarCheatsheetPageState extends ConsumerState<GrammarCheatsheetPage> {
   final TextEditingController _searchController = TextEditingController();
   String _query = '';
   String _adverbCategory = '全部';
@@ -22,6 +25,8 @@ class _GrammarCheatsheetPageState extends State<GrammarCheatsheetPage> {
   List<dynamic> _adverbs = [];
   List<dynamic> _confusables = [];
 
+  VoidCallback? _stopTts;
+
   @override
   void initState() {
     super.initState();
@@ -30,8 +35,17 @@ class _GrammarCheatsheetPageState extends State<GrammarCheatsheetPage> {
 
   @override
   void dispose() {
+    _stopTts?.call();
     _searchController.dispose();
     super.dispose();
+  }
+
+  Future<void> _speak(String text) async {
+    final cleaned = text.replaceAll('／', '。').trim();
+    if (cleaned.isEmpty) return;
+    final tts = ref.read(ttsServiceProvider);
+    _stopTts = () => tts.stop();
+    await tts.speak(cleaned);
   }
 
   Future<void> _loadData() async {
@@ -166,7 +180,7 @@ class _GrammarCheatsheetPageState extends State<GrammarCheatsheetPage> {
             child: Padding(
               padding: const EdgeInsets.all(12),
               child: Text(
-                '口诀：长着二类（一段）脸（词尾为 い段/え段 + る），却按一类（五段）变形（ます→ります，て→って，ない→らない）。共 ${filtered.length} 条。',
+                '口诀：长着二类（一段）脸（词尾为 い段/え段 + る），却按一类（五段）变形（ます→ります，て→って，ない→らない）。点击喇叭或变形标签即可朗读，共 ${filtered.length} 条。',
                 style: TextStyle(color: cs.onPrimaryContainer, height: 1.4),
               ),
             ),
@@ -174,6 +188,11 @@ class _GrammarCheatsheetPageState extends State<GrammarCheatsheetPage> {
         }
 
         final v = filtered[index - 1] as Map;
+        final word = '${v['word']}';
+        final masu = '${v['masu']}';
+        final te = '${v['te']}';
+        final nai = '${v['nai']}';
+
         return Card(
           margin: const EdgeInsets.only(bottom: 8),
           child: Padding(
@@ -184,7 +203,7 @@ class _GrammarCheatsheetPageState extends State<GrammarCheatsheetPage> {
                 Row(
                   children: [
                     Text(
-                      '${v['word']}',
+                      word,
                       style: const TextStyle(
                         fontSize: 18,
                         fontWeight: FontWeight.bold,
@@ -195,20 +214,27 @@ class _GrammarCheatsheetPageState extends State<GrammarCheatsheetPage> {
                       '（${v['reading']}）',
                       style: TextStyle(color: cs.primary, fontSize: 14),
                     ),
+                    IconButton(
+                      tooltip: '朗读单词',
+                      visualDensity: VisualDensity.compact,
+                      iconSize: 20,
+                      onPressed: () => _speak(word),
+                      icon: Icon(Icons.volume_up_rounded, color: cs.primary),
+                    ),
                     const Spacer(),
                     _levelBadge(cs, '${v['level']}'),
                   ],
                 ),
-                const SizedBox(height: 4),
+                const SizedBox(height: 2),
                 Text('${v['meaning']}', style: const TextStyle(fontSize: 15)),
                 const SizedBox(height: 8),
                 Wrap(
                   spacing: 6,
                   runSpacing: 6,
                   children: [
-                    _chip(cs, 'ます形: ${v['masu']}'),
-                    _chip(cs, 'て形: ${v['te']}'),
-                    _chip(cs, 'ない形: ${v['nai']}'),
+                    _speakableChip(cs, 'ます形: $masu', masu),
+                    _speakableChip(cs, 'て形: $te', te),
+                    _speakableChip(cs, 'ない形: $nai', nai),
                   ],
                 ),
                 if ((v['trap'] as String? ?? '').isNotEmpty) ...[
@@ -275,6 +301,7 @@ class _GrammarCheatsheetPageState extends State<GrammarCheatsheetPage> {
             itemCount: filtered.length,
             itemBuilder: (context, index) {
               final a = filtered[index] as Map;
+              final exampleJp = '${a['exampleJp']}';
               return Card(
                 margin: const EdgeInsets.only(bottom: 8),
                 child: Padding(
@@ -309,24 +336,44 @@ class _GrammarCheatsheetPageState extends State<GrammarCheatsheetPage> {
                       const SizedBox(height: 8),
                       Container(
                         width: double.infinity,
-                        padding: const EdgeInsets.all(10),
+                        padding: const EdgeInsets.fromLTRB(10, 8, 4, 8),
                         decoration: BoxDecoration(
                           color: cs.surfaceContainerHighest,
                           borderRadius: BorderRadius.circular(8),
                         ),
-                        child: Column(
+                        child: Row(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            Text(
-                              '${a['exampleJp']}',
-                              style: const TextStyle(fontSize: 14, height: 1.4),
+                            Expanded(
+                              child: Column(
+                                crossAxisAlignment: CrossAxisAlignment.start,
+                                children: [
+                                  Text(
+                                    exampleJp,
+                                    style: const TextStyle(
+                                      fontSize: 14,
+                                      height: 1.4,
+                                    ),
+                                  ),
+                                  const SizedBox(height: 3),
+                                  Text(
+                                    '${a['exampleCn']}',
+                                    style: TextStyle(
+                                      fontSize: 13,
+                                      color: cs.onSurfaceVariant,
+                                    ),
+                                  ),
+                                ],
+                              ),
                             ),
-                            const SizedBox(height: 3),
-                            Text(
-                              '${a['exampleCn']}',
-                              style: TextStyle(
-                                fontSize: 13,
-                                color: cs.onSurfaceVariant,
+                            IconButton(
+                              tooltip: '朗读例句',
+                              visualDensity: VisualDensity.compact,
+                              iconSize: 20,
+                              onPressed: () => _speak(exampleJp),
+                              icon: Icon(
+                                Icons.volume_up_rounded,
+                                color: cs.primary,
                               ),
                             ),
                           ],
@@ -383,10 +430,11 @@ class _GrammarCheatsheetPageState extends State<GrammarCheatsheetPage> {
             childrenPadding: const EdgeInsets.fromLTRB(12, 0, 12, 12),
             children: items.map((raw) {
               final it = raw as Map;
+              final example = '${it['example']}';
               return Container(
                 width: double.infinity,
                 margin: const EdgeInsets.only(top: 8),
-                padding: const EdgeInsets.all(10),
+                padding: const EdgeInsets.fromLTRB(10, 10, 4, 8),
                 decoration: BoxDecoration(
                   color: cs.surfaceContainerHighest,
                   borderRadius: BorderRadius.circular(8),
@@ -403,17 +451,36 @@ class _GrammarCheatsheetPageState extends State<GrammarCheatsheetPage> {
                       ),
                     ),
                     const SizedBox(height: 4),
-                    Text(
-                      '${it['point']}',
-                      style: const TextStyle(fontSize: 13.5, height: 1.4),
-                    ),
-                    const SizedBox(height: 4),
-                    Text(
-                      '例：${it['example']}',
-                      style: TextStyle(
-                        fontSize: 13,
-                        color: cs.onSurfaceVariant,
+                    Padding(
+                      padding: const EdgeInsets.only(right: 6),
+                      child: Text(
+                        '${it['point']}',
+                        style: const TextStyle(fontSize: 13.5, height: 1.4),
                       ),
+                    ),
+                    const SizedBox(height: 2),
+                    Row(
+                      children: [
+                        Expanded(
+                          child: Text(
+                            '例：$example',
+                            style: TextStyle(
+                              fontSize: 13,
+                              color: cs.onSurfaceVariant,
+                            ),
+                          ),
+                        ),
+                        IconButton(
+                          tooltip: '朗读例句',
+                          visualDensity: VisualDensity.compact,
+                          iconSize: 19,
+                          onPressed: () => _speak(example),
+                          icon: Icon(
+                            Icons.volume_up_rounded,
+                            color: cs.primary,
+                          ),
+                        ),
+                      ],
                     ),
                   ],
                 ),
@@ -443,14 +510,29 @@ class _GrammarCheatsheetPageState extends State<GrammarCheatsheetPage> {
     );
   }
 
-  Widget _chip(ColorScheme cs, String text) {
-    return Container(
-      padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
-      decoration: BoxDecoration(
-        color: cs.surfaceContainerHighest,
+  Widget _speakableChip(ColorScheme cs, String label, String speechText) {
+    return Material(
+      color: cs.surfaceContainerHighest,
+      borderRadius: BorderRadius.circular(6),
+      child: InkWell(
         borderRadius: BorderRadius.circular(6),
+        onTap: () => _speak(speechText),
+        child: Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+          child: Row(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              Text(label, style: const TextStyle(fontSize: 12.5)),
+              const SizedBox(width: 4),
+              Icon(
+                Icons.volume_up_rounded,
+                size: 14,
+                color: cs.onSurfaceVariant,
+              ),
+            ],
+          ),
+        ),
       ),
-      child: Text(text, style: const TextStyle(fontSize: 12.5)),
     );
   }
 }
