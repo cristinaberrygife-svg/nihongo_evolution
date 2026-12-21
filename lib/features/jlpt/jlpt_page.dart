@@ -1,6 +1,7 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
+import 'jlpt_import_sheet.dart';
 import 'jlpt_quiz_page.dart';
 import 'jlpt_repository.dart';
 
@@ -123,6 +124,11 @@ class _JlptPageState extends ConsumerState<JlptPage> {
             style: TextStyle(fontWeight: FontWeight.bold),
           ),
           actions: [
+            IconButton(
+              tooltip: '手机导入试卷（Gemini）',
+              onPressed: () => showJlptImportSheet(context),
+              icon: const Icon(Icons.note_add_rounded),
+            ),
             IconButton(
               tooltip: '题库自动更新设置',
               onPressed: bank.isSyncing ? null : () => _showSyncDialog(bank),
@@ -565,6 +571,13 @@ class _JlptLevelPageState extends ConsumerState<JlptLevelPage> {
           '${widget.level} 备考专区',
           style: const TextStyle(fontWeight: FontWeight.bold),
         ),
+        actions: [
+          IconButton(
+            tooltip: '导入 ${widget.level} 新试卷',
+            onPressed: () => showJlptImportSheet(context, initialLevel: widget.level),
+            icon: const Icon(Icons.note_add_rounded),
+          ),
+        ],
       ),
       body: ListView(
         padding: const EdgeInsets.all(16),

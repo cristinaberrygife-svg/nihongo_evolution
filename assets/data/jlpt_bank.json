@@ -23,7 +23,9 @@
       "connection": null,
       "usage": null,
       "similarComparison": null,
-      "exampleSentence": "私はごはんを食べました。意思：我吃了饭。"
+      "exampleSentence": "私はごはんを食べました。意思：我吃了饭。",
+      "paperId": "n5_starter",
+      "source": "legacy"
     },
     {
       "id": "n5_sim_v_0002",
@@ -46,7 +48,9 @@
       "connection": null,
       "usage": null,
       "similarComparison": null,
-      "exampleSentence": "入浴後、お風呂から出てきました。意思：洗完澡后出来了。"
+      "exampleSentence": "入浴後、お風呂から出てきました。意思：洗完澡后出来了。",
+      "paperId": "n5_starter",
+      "source": "legacy"
     },
     {
       "id": "n5_sim_v_0003",
@@ -69,7 +73,9 @@
       "connection": null,
       "usage": null,
       "similarComparison": null,
-      "exampleSentence": "今日は医者に行きました。意思：今天去看医生了。"
+      "exampleSentence": "今日は医者に行きました。意思：今天去看医生了。",
+      "paperId": "n5_starter",
+      "source": "legacy"
     },
     {
       "id": "n5_sim_v_0004",
@@ -92,7 +98,9 @@
       "connection": null,
       "usage": null,
       "similarComparison": null,
-      "exampleSentence": "買い物に行ってきました。意思：我去了购物。"
+      "exampleSentence": "買い物に行ってきました。意思：我去了购物。",
+      "paperId": "n5_starter",
+      "source": "legacy"
     },
     {
       "id": "n5_sim_v_0005",
@@ -115,7 +123,9 @@
       "connection": null,
       "usage": null,
       "similarComparison": null,
-      "exampleSentence": "今から寝ます。意思：我现在去睡觉。"
+      "exampleSentence": "今から寝ます。意思：我现在去睡觉。",
+      "paperId": "n5_starter",
+      "source": "legacy"
     },
     {
       "id": "n5_sim_g_0001",
@@ -138,7 +148,9 @@
       "connection": "主语接续为「が」，用于表示主语的角色。",
       "usage": "常用于句子开头，表示某事物是主语。",
       "similarComparison": "「へ」用于目标方向，如「学校へ」。",
-      "exampleSentence": "友達が来ます。 朋友来了。"
+      "exampleSentence": "友達が来ます。 朋友来了。",
+      "paperId": "n5_starter",
+      "source": "legacy"
     },
     {
       "id": "n5_sim_g_0002",
@@ -150,10 +162,10 @@
       "audioUrl": null,
       "prompt": "田中さんは元気（  ）ですか。",
       "options": [
-        "A: よ",
-        "B: が",
-        "C: に",
-        "D: で"
+        "よ",
+        "が",
+        "に",
+        "で"
       ],
       "correctIndex": 0,
       "explanation": "正确答案是A: よ，因为这是表示提问状态的常用接续。B: が表示主语，C: に表示对象，D: で表示方式，均不适用于此句。",
@@ -161,7 +173,9 @@
       "connection": "用于提问状态",
       "usage": null,
       "similarComparison": null,
-      "exampleSentence": "田中さんは元気よ。= 田中さんは元気です。 （田中先生很健康。）"
+      "exampleSentence": "田中さんは元気よ。= 田中さんは元気です。 （田中先生很健康。）",
+      "paperId": "n5_starter",
+      "source": "legacy"
     },
     {
       "id": "n5_sim_g_0003",
@@ -173,10 +187,10 @@
       "audioUrl": null,
       "prompt": "今朝は早起き（  ）いいですね。",
       "options": [
-        "A: が",
-        "B: に",
-        "C: の",
-        "D: よ"
+        "が",
+        "に",
+        "の",
+        "よ"
       ],
       "correctIndex": 1,
       "explanation": "正确答案是B: に，因为这是表示原因的接续。A: が表示主语，C: の表示所属，D: よ表示感叹，均不适用于此句。",
@@ -184,7 +198,9 @@
       "connection": "表示原因",
       "usage": null,
       "similarComparison": null,
-      "exampleSentence": "今朝は早起きにいいですね。= 今朝、早起きはいいですね。 （今天早上早起真好。）"
+      "exampleSentence": "今朝は早起きにいいですね。= 今朝、早起きはいいですね。 （今天早上早起真好。）",
+      "paperId": "n5_starter",
+      "source": "legacy"
     },
     {
       "id": "n5_sim_g_0004",
@@ -196,10 +212,10 @@
       "audioUrl": null,
       "prompt": "この本は難しい（  ）読みます。",
       "options": [
-        "A: が",
-        "B: から",
-        "C: に",
-        "D: て"
+        "が",
+        "から",
+        "に",
+        "て"
       ],
       "correctIndex": 3,
       "explanation": "正确答案是D: て，因为这是表示动作的结果或方式的接续。A: が表示主语，B: から表示原因，C: に表示对象，均不适用于此句。",
@@ -207,7 +223,9 @@
       "connection": "表示动作的结果或方式",
       "usage": null,
       "similarComparison": null,
-      "exampleSentence": "この本は難しいて読みます。= この本は難しいて読むことができます。 （这本书很难读。）"
+      "exampleSentence": "この本は難しいて読みます。= この本は難しいて読むことができます。 （这本书很难读。）",
+      "paperId": "n5_starter",
+      "source": "legacy"
     },
     {
       "id": "n5_sim_g_0005",
@@ -219,10 +237,10 @@
       "audioUrl": null,
       "prompt": "学校は遠い（  ）行きます。",
       "options": [
-        "A: が",
-        "B: から",
-        "C: に",
-        "D: て"
+        "が",
+        "から",
+        "に",
+        "て"
       ],
       "correctIndex": 2,
       "explanation": "正确答案是C: に，因为这是表示目的地或方向的接续。A: が表示主语，B: から表示原因，D: て表示动作的结果或方式，均不适用于此句。",
@@ -230,7 +248,9 @@
       "connection": "表示目的地或方向",
       "usage": null,
       "similarComparison": null,
-      "exampleSentence": "学校は遠いに行きます。= 学校は遠くに行きます。 （学校很远，我们去了。）"
+      "exampleSentence": "学校は遠いに行きます。= 学校は遠くに行きます。 （学校很远，我们去了。）",
+      "paperId": "n5_starter",
+      "source": "legacy"
     },
     {
       "id": "n5_sim_r_0001",
@@ -253,7 +273,9 @@
       "connection": null,
       "usage": null,
       "similarComparison": null,
-      "exampleSentence": null
+      "exampleSentence": null,
+      "paperId": "n5_starter",
+      "source": "legacy"
     },
     {
       "id": "n5_sim_r_0002",
@@ -276,7 +298,9 @@
       "connection": null,
       "usage": null,
       "similarComparison": null,
-      "exampleSentence": null
+      "exampleSentence": null,
+      "paperId": "n5_starter",
+      "source": "legacy"
     },
     {
       "id": "n5_sim_r_0003",
@@ -299,7 +323,9 @@
       "connection": null,
       "usage": null,
       "similarComparison": null,
-      "exampleSentence": "りんごを買いました。りんごは赤い。りんごを食べたい。"
+      "exampleSentence": "りんごを買いました。りんごは赤い。りんごを食べたい。",
+      "paperId": "n5_starter",
+      "source": "legacy"
     },
     {
       "id": "n5_sim_r_0004",
@@ -322,7 +348,9 @@
       "connection": null,
       "usage": null,
       "similarComparison": null,
-      "exampleSentence": "猫はねこの声が好きです。ねこが鳴くと、猫は元気になります。"
+      "exampleSentence": "猫はねこの声が好きです。ねこが鳴くと、猫は元気になります。",
+      "paperId": "n5_starter",
+      "source": "legacy"
     },
     {
       "id": "n5_sim_r_0005",
@@ -345,7 +373,9 @@
       "connection": null,
       "usage": null,
       "similarComparison": null,
-      "exampleSentence": "学校は朝8時からです。学校は5時までやります。"
+      "exampleSentence": "学校は朝8時からです。学校は5時までやります。",
+      "paperId": "n5_starter",
+      "source": "legacy"
     },
     {
       "id": "n5_sim_l_0001",
@@ -357,10 +387,10 @@
       "audioUrl": null,
       "prompt": "男对女说什么？",
       "options": [
-        "A: 寿司が来ましたよ。",
-        "B: うーん、美味しいですね。",
-        "C: ありがとう。",
-        "D: ちょっと食べてもいいですか？"
+        "寿司が来ましたよ。",
+        "うーん、美味しいですね。",
+        "ありがとう。",
+        "ちょっと食べてもいいですか？"
       ],
       "correctIndex": 1,
       "explanation": "正确答案是 B，因为对话中男的回答是‘うーん、美味しいですね。’。A 是女的话，C 和 D 与对话内容不符。",
@@ -368,7 +398,9 @@
       "connection": null,
       "usage": null,
       "similarComparison": null,
-      "exampleSentence": null
+      "exampleSentence": null,
+      "paperId": "n5_starter",
+      "source": "legacy"
     },
     {
       "id": "n5_sim_l_0002",
@@ -380,10 +412,10 @@
       "audioUrl": null,
       "prompt": "女告诉男什么？",
       "options": [
-        "A: 本を借りてください。",
-        "B: 次の週までに返してください。",
-        "C: 本を返さなくていいです。",
-        "D: すぐに返してね。"
+        "本を借りてください。",
+        "次の週までに返してください。",
+        "本を返さなくていいです。",
+        "すぐに返してね。"
       ],
       "correctIndex": 1,
       "explanation": "正确答案是 B，因为女告诉男可以用到下周再还书。A 和 C 与对话内容不符，D 是男的语气。",
@@ -391,7 +423,9 @@
       "connection": null,
       "usage": null,
       "similarComparison": null,
-      "exampleSentence": null
+      "exampleSentence": null,
+      "paperId": "n5_starter",
+      "source": "legacy"
     },
     {
       "id": "n5_sim_l_0003",
@@ -403,10 +437,10 @@
       "audioUrl": null,
       "prompt": "女对男说什么？",
       "options": [
-        "A: 明日は午前中だけ会社にいます。",
-        "B: そうなんだ。でも、午後の仕事はどうなりますか？",
-        "C: 明日は午後から休みたいと思います。",
-        "D: すみません、明日は休まずにいてください。"
+        "明日は午前中だけ会社にいます。",
+        "そうなんだ。でも、午後の仕事はどうなりますか？",
+        "明日は午後から休みたいと思います。",
+        "すみません、明日は休まずにいてください。"
       ],
       "correctIndex": 1,
       "explanation": "正确答案是 B，因为女回答说‘そうなんだ。でも、午後の仕事はどうなりますか？’。A 和 C 是男的话，D 是女不希望男休息的说法。",
@@ -414,7 +448,9 @@
       "connection": null,
       "usage": null,
       "similarComparison": null,
-      "exampleSentence": null
+      "exampleSentence": null,
+      "paperId": "n5_starter",
+      "source": "legacy"
     },
     {
       "id": "n5_sim_l_0004",
@@ -426,10 +462,10 @@
       "audioUrl": null,
       "prompt": "男の人が今晩は何をしますか。",
       "options": [
-        "A. お風呂に入る",
-        "B. テレビを見る",
-        "C. 睡眠する",
-        "D. 食事をする"
+        "お風呂に入る",
+        "テレビを見る",
+        "睡眠する",
+        "食事をする"
       ],
       "correctIndex": 1,
       "explanation": "男の人は「今晩はテレビを見に行きます」と言っていますから、正解は「B. テレビを見る」です。女は「今晩はもうお風呂に入っています」と言っていますから、女はお風呂に入る予定です。",
@@ -437,7 +473,9 @@
       "connection": null,
       "usage": null,
       "similarComparison": null,
-      "exampleSentence": null
+      "exampleSentence": null,
+      "paperId": "n5_starter",
+      "source": "legacy"
     },
     {
       "id": "n5_sim_l_0005",
@@ -449,10 +487,10 @@
       "audioUrl": null,
       "prompt": "男性が金曜日のどの時間からバイトをする予定ですか。",
       "options": [
-        "A. 午前9時から",
-        "B. 午前10時から",
-        "C. 午後4時から",
-        "D. 午後5時から"
+        "午前9時から",
+        "午前10時から",
+        "午後4時から",
+        "午後5時から"
       ],
       "correctIndex": 2,
       "explanation": "男の人は「今週金曜日は午後4時からバイトをします」と言っていますから、正解は「C. 午後4時から」です。他の時間は女が言及していません。",
@@ -460,7 +498,9 @@
       "connection": null,
       "usage": null,
       "similarComparison": null,
-      "exampleSentence": null
+      "exampleSentence": null,
+      "paperId": "n5_starter",
+      "source": "legacy"
     },
     {
       "id": "n4_sim_v_0001",
@@ -483,7 +523,9 @@
       "connection": "null",
       "usage": "null",
       "similarComparison": "null",
-      "exampleSentence": "新しいプロジェクトが始まる前にお手伝いをお願いする挨拶をしました。"
+      "exampleSentence": "新しいプロジェクトが始まる前にお手伝いをお願いする挨拶をしました。",
+      "paperId": "n4_starter",
+      "source": "legacy"
     },
     {
       "id": "n4_sim_v_0002",
@@ -506,7 +548,9 @@
       "connection": "null",
       "usage": "null",
       "similarComparison": "null",
-      "exampleSentence": "今週の土曜日は雨が降りそうだ。"
+      "exampleSentence": "今週の土曜日は雨が降りそうだ。",
+      "paperId": "n4_starter",
+      "source": "legacy"
     },
     {
       "id": "n4_sim_v_0003",
@@ -529,7 +573,9 @@
       "connection": "null",
       "usage": "null",
       "similarComparison": "null",
-      "exampleSentence": "新しい仕事の指導をお願いします。"
+      "exampleSentence": "新しい仕事の指導をお願いします。",
+      "paperId": "n4_starter",
+      "source": "legacy"
     },
     {
       "id": "n4_sim_v_0004",
@@ -552,7 +598,9 @@
       "connection": "null",
       "usage": "null",
       "similarComparison": "null",
-      "exampleSentence": "明日は公園でランチの約束をしている。"
+      "exampleSentence": "明日は公園でランチの約束をしている。",
+      "paperId": "n4_starter",
+      "source": "legacy"
     },
     {
       "id": "n4_sim_v_0005",
@@ -575,7 +623,9 @@
       "connection": "null",
       "usage": "null",
       "similarComparison": "null",
-      "exampleSentence": "午後から雨が降る必要だ。"
+      "exampleSentence": "午後から雨が降る必要だ。",
+      "paperId": "n4_starter",
+      "source": "legacy"
     },
     {
       "id": "n4_sim_g_0001",
@@ -598,7 +648,9 @@
       "connection": "～ようにしろ + 否定形式",
       "usage": null,
       "similarComparison": null,
-      "exampleSentence": "家に帰るのが一番安全だようにしろ、出かけないでください。即使怎么想，也不要去，回家才是最安全的。"
+      "exampleSentence": "家に帰るのが一番安全だようにしろ、出かけないでください。即使怎么想，也不要去，回家才是最安全的。",
+      "paperId": "n4_starter",
+      "source": "legacy"
     },
     {
       "id": "n4_sim_g_0002",
@@ -621,7 +673,9 @@
       "connection": null,
       "usage": null,
       "similarComparison": null,
-      "exampleSentence": "明日は忙しいから、夜遅くまで帰るのでもいいです。因为明天很忙，所以即使很晚也可以回家。"
+      "exampleSentence": "明日は忙しいから、夜遅くまで帰るのでもいいです。因为明天很忙，所以即使很晚也可以回家。",
+      "paperId": "n4_starter",
+      "source": "legacy"
     },
     {
       "id": "n4_sim_g_0003",
@@ -644,7 +698,9 @@
       "connection": null,
       "usage": null,
       "similarComparison": null,
-      "exampleSentence": "行かないともかぎらないが、彼は来週アメリカに行くだろう。未必会不去，但很有可能他下周去美国。"
+      "exampleSentence": "行かないともかぎらないが、彼は来週アメリカに行くだろう。未必会不去，但很有可能他下周去美国。",
+      "paperId": "n4_starter",
+      "source": "legacy"
     },
     {
       "id": "n4_sim_g_0004",
@@ -667,7 +723,9 @@
       "connection": "～ても + 动词原形",
       "usage": null,
       "similarComparison": null,
-      "exampleSentence": "遅れるても、彼は決して遅刻しない。即使迟延，他也不会迟到。"
+      "exampleSentence": "遅れるても、彼は決して遅刻しない。即使迟延，他也不会迟到。",
+      "paperId": "n4_starter",
+      "source": "legacy"
     },
     {
       "id": "n4_sim_g_0005",
@@ -690,7 +748,9 @@
       "connection": null,
       "usage": null,
       "similarComparison": null,
-      "exampleSentence": "明日は天気が良いので、外に出るてもいいです。因为明天天气好，所以即使出去也可以。"
+      "exampleSentence": "明日は天気が良いので、外に出るてもいいです。因为明天天气好，所以即使出去也可以。",
+      "paperId": "n4_starter",
+      "source": "legacy"
     },
     {
       "id": "n4_sim_r_0001",
@@ -713,7 +773,9 @@
       "connection": null,
       "usage": null,
       "similarComparison": null,
-      "exampleSentence": null
+      "exampleSentence": null,
+      "paperId": "n4_starter",
+      "source": "legacy"
     },
     {
       "id": "n4_sim_r_0002",
@@ -736,7 +798,9 @@
       "connection": null,
       "usage": null,
       "similarComparison": null,
-      "exampleSentence": null
+      "exampleSentence": null,
+      "paperId": "n4_starter",
+      "source": "legacy"
     },
     {
       "id": "n4_sim_r_0003",
@@ -759,7 +823,9 @@
       "connection": null,
       "usage": null,
       "similarComparison": null,
-      "exampleSentence": null
+      "exampleSentence": null,
+      "paperId": "n4_starter",
+      "source": "legacy"
     },
     {
       "id": "n4_sim_r_0004",
@@ -782,7 +848,9 @@
       "connection": "～から",
       "usage": "この接続词用于表示原因。",
       "similarComparison": null,
-      "exampleSentence": "天気が良かったから、公園に連れて行きました。"
+      "exampleSentence": "天気が良かったから、公園に連れて行きました。",
+      "paperId": "n4_starter",
+      "source": "legacy"
     },
     {
       "id": "n4_sim_r_0005",
@@ -805,7 +873,9 @@
       "connection": null,
       "usage": "この表現は好む、好きという意味を表します。",
       "similarComparison": null,
-      "exampleSentence": "日本の料理が好きです。"
+      "exampleSentence": "日本の料理が好きです。",
+      "paperId": "n4_starter",
+      "source": "legacy"
     },
     {
       "id": "n4_sim_l_0001",
@@ -828,7 +898,9 @@
       "connection": "～やすい、～にくい",
       "usage": "用于描述事物的使用难易程度",
       "similarComparison": null,
-      "exampleSentence": "このソフトは使いやすいです。 (这个软件很容易使用。)"
+      "exampleSentence": "このソフトは使いやすいです。 (这个软件很容易使用。)",
+      "paperId": "n4_starter",
+      "source": "legacy"
     },
     {
       "id": "n4_sim_l_0002",
@@ -851,7 +923,9 @@
       "connection": "～かもしれない",
       "usage": "表示可能的状态或情况",
       "similarComparison": null,
-      "exampleSentence": "明日出かけるかどうかまだ決まっていません。 (明天是否出门还没有决定。)"
+      "exampleSentence": "明日出かけるかどうかまだ決まっていません。 (明天是否出门还没有决定。)",
+      "paperId": "n4_starter",
+      "source": "legacy"
     },
     {
       "id": "n4_sim_l_0003",
@@ -874,7 +948,9 @@
       "connection": "否定接续",
       "usage": "表示如果某个条件不满足，则会产生某种结果。",
       "similarComparison": "null",
-      "exampleSentence": "会議が11時からなら間に合います。（如果会议是11点开始，就能赶得上。）"
+      "exampleSentence": "会議が11時からなら間に合います。（如果会议是11点开始，就能赶得上。）",
+      "paperId": "n4_starter",
+      "source": "legacy"
     },
     {
       "id": "n4_sim_l_0004",
@@ -886,10 +962,10 @@
       "audioUrl": null,
       "prompt": "友達は何を送った？",
       "options": [
-        "A. 邀请函",
-        "B. 花束",
-        "C. 贺礼",
-        "D. 电话"
+        "邀请函",
+        "花束",
+        "贺礼",
+        "电话"
       ],
       "correctIndex": 1,
       "explanation": "正确答案是B，因为对话中提到“友達からLINEで「結婚式に来られなくなったから、この花束を送る」と連絡があったんだ”，说明友達送的是花束。选项A、C、D在对话中都没有提到。",
@@ -897,7 +973,9 @@
       "connection": "～ないと",
       "usage": "表示推测，但没有提到反面情况",
       "similarComparison": null,
-      "exampleSentence": null
+      "exampleSentence": null,
+      "paperId": "n4_starter",
+      "source": "legacy"
     },
     {
       "id": "n4_sim_l_0005",
@@ -909,10 +987,10 @@
       "audioUrl": null,
       "prompt": "会議开始的时间被改为什么时候？",
       "options": [
-        "A. 午前9时",
-        "B. 午后3时",
-        "C. 午前10时",
-        "D. 午后10时"
+        "午前9时",
+        "午后3时",
+        "午前10时",
+        "午后10时"
       ],
       "correctIndex": 2,
       "explanation": "正确答案是C，因为对话中提到“急に変更になって、午前10時から開催されるらしい”，说明会议开始时间被改为上午10点。选项A、B、D在对话中都没有提到。",
@@ -920,7 +998,9 @@
       "connection": "～から",
       "usage": "表示预期或计划",
       "similarComparison": null,
-      "exampleSentence": null
+      "exampleSentence": null,
+      "paperId": "n4_starter",
+      "source": "legacy"
     },
     {
       "id": "n3_sim_v_0001",
@@ -943,7 +1023,9 @@
       "connection": "表示对比",
       "usage": "用于表达与预期相反的情况",
       "similarComparison": null,
-      "exampleSentence": "遅刻のに、この会議はもう始まっている。 \n尽管迟到了，会议已经开始。"
+      "exampleSentence": "遅刻のに、この会議はもう始まっている。 \n尽管迟到了，会议已经开始。",
+      "paperId": "n3_starter",
+      "source": "legacy"
     },
     {
       "id": "n3_sim_v_0002",
@@ -966,7 +1048,9 @@
       "connection": "表示不能这样处理",
       "usage": "用于表达不能采取某种行动",
       "similarComparison": null,
-      "exampleSentence": "この問題を解決するできないわけにはいかない。 \n这个问题不能这样解决。"
+      "exampleSentence": "この問題を解決するできないわけにはいかない。 \n这个问题不能这样解决。",
+      "paperId": "n3_starter",
+      "source": "legacy"
     },
     {
       "id": "n3_sim_v_0003",
@@ -989,7 +1073,9 @@
       "connection": "表示因为某人的帮助或原因",
       "usage": "用于表示某人的帮助或原因",
       "similarComparison": null,
-      "exampleSentence": "友達からの教えおかげで、彼は試験に合格した。 \n因为得到了朋友的帮助，他通过了考试。"
+      "exampleSentence": "友達からの教えおかげで、彼は試験に合格した。 \n因为得到了朋友的帮助，他通过了考试。",
+      "paperId": "n3_starter",
+      "source": "legacy"
     },
     {
       "id": "n3_sim_v_0004",
@@ -1012,7 +1098,9 @@
       "connection": "表示决定做某事",
       "usage": "用于表达决定做某事",
       "similarComparison": null,
-      "exampleSentence": "この仕事は任せることにする。 \n决定将这项工作交给别人。"
+      "exampleSentence": "この仕事は任せることにする。 \n决定将这项工作交给别人。",
+      "paperId": "n3_starter",
+      "source": "legacy"
     },
     {
       "id": "n3_sim_v_0005",
@@ -1035,7 +1123,9 @@
       "connection": "表示对比",
       "usage": "用于表达与预期相反的情况",
       "similarComparison": null,
-      "exampleSentence": "明日は天気がいいのに、山に行こうと思います。 \n虽然天气好，但决定去爬山。"
+      "exampleSentence": "明日は天気がいいのに、山に行こうと思います。 \n虽然天气好，但决定去爬山。",
+      "paperId": "n3_starter",
+      "source": "legacy"
     },
     {
       "id": "n3_sim_g_0001",
@@ -1058,7 +1148,9 @@
       "connection": "表示原因，前后为因果关系",
       "usage": null,
       "similarComparison": null,
-      "exampleSentence": "休日が忙しいので、会社は休日も仕事をしなければならない。/ 因为休息日很忙，公司即使在休息日也需要工作。"
+      "exampleSentence": "休日が忙しいので、会社は休日も仕事をしなければならない。/ 因为休息日很忙，公司即使在休息日也需要工作。",
+      "paperId": "n3_starter",
+      "source": "legacy"
     },
     {
       "id": "n3_sim_g_0002",
@@ -1081,7 +1173,9 @@
       "connection": "表示原因，前后为因果关系",
       "usage": null,
       "similarComparison": null,
-      "exampleSentence": "このプロジェクトの成功には、同僚の努力がないわけだので、私の助けが必要です。/ 因为同僚没有努力，所以这个项目的成功需要我的帮助。"
+      "exampleSentence": "このプロジェクトの成功には、同僚の努力がないわけだので、私の助けが必要です。/ 因为同僚没有努力，所以这个项目的成功需要我的帮助。",
+      "paperId": "n3_starter",
+      "source": "legacy"
     },
     {
       "id": "n3_sim_g_0003",
@@ -1104,7 +1198,9 @@
       "connection": "表示结果，前后为因果关系",
       "usage": null,
       "similarComparison": null,
-      "exampleSentence": "彼の行動が賞に値するおかげで、彼は賞を受賞した。/ 因为他的行为值得奖励，他因此获奖。"
+      "exampleSentence": "彼の行動が賞に値するおかげで、彼は賞を受賞した。/ 因为他的行为值得奖励，他因此获奖。",
+      "paperId": "n3_starter",
+      "source": "legacy"
     },
     {
       "id": "n3_sim_g_0004",
@@ -1127,7 +1223,9 @@
       "connection": "表示决定，前后为决定内容",
       "usage": null,
       "similarComparison": null,
-      "exampleSentence": "新しいシステムは社長が提案するわけだので、決定が早くなる。/ 新的系统是由社长提议决定的，因此可以很快做出决定。"
+      "exampleSentence": "新しいシステムは社長が提案するわけだので、決定が早くなる。/ 新的系统是由社长提议决定的，因此可以很快做出决定。",
+      "paperId": "n3_starter",
+      "source": "legacy"
     },
     {
       "id": "n3_sim_g_0005",
@@ -1150,7 +1248,9 @@
       "connection": "表示原因，前后为因果关系",
       "usage": null,
       "similarComparison": null,
-      "exampleSentence": "彼は新しい仕事が始まるわけだので、毎日が楽しみだ。/ 因为新的工作即将开始，所以每天都很期待。"
+      "exampleSentence": "彼は新しい仕事が始まるわけだので、毎日が楽しみだ。/ 因为新的工作即将开始，所以每天都很期待。",
+      "paperId": "n3_starter",
+      "source": "legacy"
     },
     {
       "id": "n3_sim_r_0001",
@@ -1162,10 +1262,10 @@
       "audioUrl": null,
       "prompt": "文中の「～のに」の意味は何か？",
       "options": [
-        "A. いい加減なこと",
-        "B. 褒めていること",
-        "C. 怪しむこと",
-        "D. 悩んでいること"
+        "いい加減なこと",
+        "褒めていること",
+        "怪しむこと",
+        "悩んでいること"
       ],
       "correctIndex": 1,
       "explanation": "「～のに」在这里表示赞赏，友人是在称赞料理的日本料理技术。选项A、C、D在文中没有依据。",
@@ -1173,7 +1273,9 @@
       "connection": "用于表示赞同或强调某事",
       "usage": "他に「その料理は見た目にも美しく、味も絶品のことに感動しました。'",
       "similarComparison": null,
-      "exampleSentence": "彼の努力が報われたことに感謝の気持ちを表すのに、感謝状を贈りました。"
+      "exampleSentence": "彼の努力が報われたことに感謝の気持ちを表すのに、感謝状を贈りました。",
+      "paperId": "n3_starter",
+      "source": "legacy"
     },
     {
       "id": "n3_sim_r_0002",
@@ -1185,10 +1287,10 @@
       "audioUrl": null,
       "prompt": "文中の「～わけだ」の意味は何か？",
       "options": [
-        "A. 原因",
-        "B. 結果",
-        "C. 事情",
-        "D. 理由"
+        "原因",
+        "結果",
+        "事情",
+        "理由"
       ],
       "correctIndex": 3,
       "explanation": "「～わけだ」在这里表示一种理由，说明为什么觉得那辆车好用方便。选项A、B、C不符合文意。",
@@ -1196,7 +1298,9 @@
       "connection": "用于说明理由或原因",
       "usage": "彼の新しい携帯電話が使いやすくて便利なわけだ。",
       "similarComparison": null,
-      "exampleSentence": null
+      "exampleSentence": null,
+      "paperId": "n3_starter",
+      "source": "legacy"
     },
     {
       "id": "n3_sim_r_0003",
@@ -1208,10 +1312,10 @@
       "audioUrl": null,
       "prompt": "文中の「～ことにする」の意味は何か？",
       "options": [
-        "A. 决定",
-        "B. 建议",
-        "C. 希望",
-        "D. 想象"
+        "决定",
+        "建议",
+        "希望",
+        "想象"
       ],
       "correctIndex": 0,
       "explanation": "「～ことにする」在这里表示决定做某事，具体来说是决定再次去朋友家玩。选项B、C、D不符合文意。",
@@ -1219,7 +1323,9 @@
       "connection": "用于决定做某事",
       "usage": "新しい仕事に挑戦することに決めた。",
       "similarComparison": null,
-      "exampleSentence": null
+      "exampleSentence": null,
+      "paperId": "n3_starter",
+      "source": "legacy"
     },
     {
       "id": "n3_sim_r_0004",
@@ -1231,10 +1337,10 @@
       "audioUrl": null,
       "prompt": "文中の「～ OCDで」の意味は何か？",
       "options": [
-        "A. でかい",
-        "B. でかくて",
-        "C. でかいが",
-        "D. でかくて適している"
+        "でかい",
+        "でかくて",
+        "でかいが",
+        "でかくて適している"
       ],
       "correctIndex": 3,
       "explanation": "「～ OCDで」在这里表示“不仅大而且合适”，符合文意。选项A、B、C不符合文意。",
@@ -1242,7 +1348,9 @@
       "connection": "用于表示不仅大而且合适",
       "usage": "彼の部屋は広くて快適 OCDで、家に帰るのが楽しみ。",
       "similarComparison": null,
-      "exampleSentence": null
+      "exampleSentence": null,
+      "paperId": "n3_starter",
+      "source": "legacy"
     },
     {
       "id": "n3_sim_r_0005",
@@ -1254,10 +1362,10 @@
       "audioUrl": null,
       "prompt": "文中の「～ことに感謝するのに」の意味は何か？",
       "options": [
-        "A. 感謝",
-        "B. 感謝の気持ちを表現",
-        "C. 感謝の気持ちを表す",
-        "D. 感謝の気持ちを表すために"
+        "感謝",
+        "感謝の気持ちを表現",
+        "感謝の気持ちを表す",
+        "感謝の気持ちを表すために"
       ],
       "correctIndex": 3,
       "explanation": "「～ことに感謝するのに」表示为了表达感谢，符合文意。选项A、B、C都是表达感谢的一部分，但不够具体。",
@@ -1265,7 +1373,9 @@
       "connection": "用于表达感谢的具体行动",
       "usage": "彼の手伝いに感謝するのに、彼に一杯のコーヒーを淹れる。",
       "similarComparison": null,
-      "exampleSentence": null
+      "exampleSentence": null,
+      "paperId": "n3_starter",
+      "source": "legacy"
     },
     {
       "id": "n3_sim_l_0001",
@@ -1277,10 +1387,10 @@
       "audioUrl": null,
       "prompt": "「昨日の授業は10時からだったのに、今日は9時からになっちゃったよ。」から、女性はどのように感じているか？",
       "options": [
-        "A. 女性は時間の使い方が変わったと感じる",
-        "B. 女性は昨日の授業の時間に戻りたいと感じる",
-        "C. 女性は今日の授業の時間に満足している",
-        "D. 女性は昨日の授業の時間に戻ることを忘れていた"
+        "女性は時間の使い方が変わったと感じる",
+        "女性は昨日の授業の時間に戻りたいと感じる",
+        "女性は今日の授業の時間に満足している",
+        "女性は昨日の授業の時間に戻ることを忘れていた"
       ],
       "correctIndex": 3,
       "explanation": "正确答案是D，因为女性在对话中提到“忘れちゃった”（忘记了），说明她是在忘记昨日的时间导致今天时间变化的情况下说的。A、B、C选项与对话内容不符。",
@@ -1288,7 +1398,9 @@
       "connection": "表示对比",
       "usage": "用来表示前后对比的情况，强调某一种情况与另一种情况的不同。",
       "similarComparison": "与~わけだ类似，但~のに强调对比的程度不同。",
-      "exampleSentence": "日本語の試験は午後1時からなのに、朝8時から勉強しているのに、まだ準備が足りない。\n（日语考试是在下午1点开始的，可是从早上8点就开始学习了，仍然准备不足。）"
+      "exampleSentence": "日本語の試験は午後1時からなのに、朝8時から勉強しているのに、まだ準備が足りない。\n（日语考试是在下午1点开始的，可是从早上8点就开始学习了，仍然准备不足。）",
+      "paperId": "n3_starter",
+      "source": "legacy"
     },
     {
       "id": "n3_sim_l_0002",
@@ -1300,10 +1412,10 @@
       "audioUrl": null,
       "prompt": "「でも、これでは足りないわけだ。」から、女の意見は何ですか？",
       "options": [
-        "A. 予算はまだ十分だと考える",
-        "B. 予算が足りないと考える",
-        "C. 予算を減らすべきだと考える",
-        "D. 予算を固定すべきだと考える"
+        "予算はまだ十分だと考える",
+        "予算が足りないと考える",
+        "予算を減らすべきだと考える",
+        "予算を固定すべきだと考える"
       ],
       "correctIndex": 1,
       "explanation": "正确答案是B，因为女的话中明确表示了“足りないわけだ”（不够的意思），说明她认为目前的预算不够。A、C、D选项与对话内容不符。",
@@ -1311,7 +1423,9 @@
       "connection": "表示结论",
       "usage": "用来表示一种结论或理由，强调某件事情是理所当然的。",
       "similarComparison": "与~のに类似，但~わけだ更强调结果的必然性。",
-      "exampleSentence": "試験は明日行われるわけだ。だから準備をしなければならない。\n（考试明天会举行，所以必须做好准备。）"
+      "exampleSentence": "試験は明日行われるわけだ。だから準備をしなければならない。\n（考试明天会举行，所以必须做好准备。）",
+      "paperId": "n3_starter",
+      "source": "legacy"
     },
     {
       "id": "n3_sim_l_0003",
@@ -1323,10 +1437,10 @@
       "audioUrl": null,
       "prompt": "「今日の天気が良いおかげで、公園でピクニックをする予定です。」から、男の意見は何ですか？",
       "options": [
-        "A. 明日はピクニックをする予定です",
-        "B. 今日の天気が良いおかげでピクニックを予定しています",
-        "C. 明日は天気が良いですがピクニックは予定外です",
-        "D. 今日の天気が悪いためにピクニックを予定しています"
+        "明日はピクニックをする予定です",
+        "今日の天気が良いおかげでピクニックを予定しています",
+        "明日は天気が良いですがピクニックは予定外です",
+        "今日の天気が悪いためにピクニックを予定しています"
       ],
       "correctIndex": 1,
       "explanation": "正确答案是B，因为男的话中明确表示了“今日の天気が良いおかげで”（因为今天的天气好），说明他因为今天的天气好而计划去公园野餐。A、C、D选项与对话内容不符。",
@@ -1334,7 +1448,9 @@
       "connection": "表示原因",
       "usage": "用来表示某件事情是由于某种原因而发生的。",
       "similarComparison": "与~から类似，但~おかげで更强调原因的间接性。",
-      "exampleSentence": "友達の手伝いのおかげで、仕事が早く終わった。\n（因为朋友帮忙，所以工作提前结束了。）"
+      "exampleSentence": "友達の手伝いのおかげで、仕事が早く終わった。\n（因为朋友帮忙，所以工作提前结束了。）",
+      "paperId": "n3_starter",
+      "source": "legacy"
     },
     {
       "id": "n3_sim_l_0004",
@@ -1346,10 +1462,10 @@
       "audioUrl": null,
       "prompt": "「文面を何度も確認するようにしている。」から、男の意見は何ですか？",
       "options": [
-        "A. すぐにメールを送る",
-        "B. 文面を何度も確認する",
-        "C. 相談することにしている",
-        "D. 文面を確認しない"
+        "すぐにメールを送る",
+        "文面を何度も確認する",
+        "相談することにしている",
+        "文面を確認しない"
       ],
       "correctIndex": 1,
       "explanation": "正确答案是B，因为男的话中明确表示了“文面を何度も確認するようにしている”（会多次检查邮件内容），说明他习惯这样做。A、C、D选项与对话内容不符。",
@@ -1357,7 +1473,9 @@
       "connection": "表示决定",
       "usage": "用来表示决定或计划做某事。",
       "similarComparison": "与~つもりにする类似，但~ことにする更强调正式的决定。",
-      "exampleSentence": "明日の出張は天気がいいことにする。\n（明天的出差决定在天气好的情况下进行。）"
+      "exampleSentence": "明日の出張は天気がいいことにする。\n（明天的出差决定在天气好的情况下进行。）",
+      "paperId": "n3_starter",
+      "source": "legacy"
     },
     {
       "id": "n3_sim_l_0005",
@@ -1369,10 +1487,10 @@
       "audioUrl": null,
       "prompt": "「明日はちょっと雨が降るだけだから、飛行機は行くべきと感じる。」から、女の意見は何ですか？",
       "options": [
-        "A. 明日は飛行機に乗らない",
-        "B. 明日は飛行機に乗るべき",
-        "C. 明日は天気が悪いから飛行機に乗らない",
-        "D. 明日は飛行機を予約するのをやめる"
+        "明日は飛行機に乗らない",
+        "明日は飛行機に乗るべき",
+        "明日は天気が悪いから飛行機に乗らない",
+        "明日は飛行機を予約するのをやめる"
       ],
       "correctIndex": 1,
       "explanation": "正确答案是B，因为女的话中明确表示了“飛行機は行くべきと感じる”（感觉应该去乘飞机），说明她认为应该去。A、C、D选项与对话内容不符。",
@@ -1380,7 +1498,9 @@
       "connection": "表示义务或建议",
       "usage": "用来表示应该或者应当做某事。",
       "similarComparison": "与~必要だ类似，但~べき更强调应该。",
-      "exampleSentence": "天気がいい日は公園でピクニックするべきだ。\n（天气好的时候应该去公园野餐。）"
+      "exampleSentence": "天気がいい日は公園でピクニックするべきだ。\n（天气好的时候应该去公园野餐。）",
+      "paperId": "n3_starter",
+      "source": "legacy"
     },
     {
       "id": "n2_sim_v_0001",
@@ -1403,7 +1523,9 @@
       "connection": null,
       "usage": "例えば、「予定が変更になったにもかかわらず、諦めないで仕事を進めた。」",
       "similarComparison": null,
-      "exampleSentence": null
+      "exampleSentence": null,
+      "paperId": "n2_starter",
+      "source": "legacy"
     },
     {
       "id": "n2_sim_v_0002",
@@ -1426,7 +1548,9 @@
       "connection": null,
       "usage": "例えば、「仕事にあたって問題解決力を活かし、課題を解決した。」",
       "similarComparison": null,
-      "exampleSentence": null
+      "exampleSentence": null,
+      "paperId": "n2_starter",
+      "source": "legacy"
     },
     {
       "id": "n2_sim_v_0003",
@@ -1449,7 +1573,9 @@
       "connection": null,
       "usage": "例えば、「困難な状況にあっても、信念を貫くことが屈しないざるを得ない。」",
       "similarComparison": null,
-      "exampleSentence": null
+      "exampleSentence": null,
+      "paperId": "n2_starter",
+      "source": "legacy"
     },
     {
       "id": "n2_sim_v_0004",
@@ -1472,7 +1598,9 @@
       "connection": null,
       "usage": "例えば、「自分にとって望まない状況にもかかわらず、それを受け入れる必要があった。」",
       "similarComparison": null,
-      "exampleSentence": null
+      "exampleSentence": null,
+      "paperId": "n2_starter",
+      "source": "legacy"
     },
     {
       "id": "n2_sim_v_0005",
@@ -1495,7 +1623,9 @@
       "connection": "「にあたって」接在名词或动词连用形后，表示针对某个特定事项或情况。正确答案「問題」符合此用法。",
       "usage": "该句用于强调在处理某个问题时需要特别注意。",
       "similarComparison": null,
-      "exampleSentence": "安全運転にあたっては、常に集中する必要があります。"
+      "exampleSentence": "安全運転にあたっては、常に集中する必要があります。",
+      "paperId": "n2_starter",
+      "source": "legacy"
     },
     {
       "id": "n2_sim_g_0001",
@@ -1518,7 +1648,9 @@
       "connection": "～にあたって - にあたっての用法は、特定の状況や状況に対する反応を表現する際の接続詞として用いられます。",
       "usage": "この接続詞は、具体的な状況や問題に対する反応や行動を説明する際によく使用されます。",
       "similarComparison": "「～に」和「～にあたって」都是接续词，但「～に」用于表示时间、地点、原因等，而「～にあたって」则用于表示特定情况下的应对或反应。",
-      "exampleSentence": "人事異動にあたって、社員間の意見が大きく分かれました。- 在人事调动的情况下，员工间的看法产生了很大的分歧。"
+      "exampleSentence": "人事異動にあたって、社員間の意見が大きく分かれました。- 在人事调动的情况下，员工间的看法产生了很大的分歧。",
+      "paperId": "n2_starter",
+      "source": "legacy"
     },
     {
       "id": "n2_sim_g_0002",
@@ -1541,7 +1673,9 @@
       "connection": "～にもかかわらず - にかかわらずは、一方の状況や行動とその状況や行動に反する別の状況や行動を結びつける接続詞です。",
       "usage": "この接続詞は、反対の状況や行動が共存することを表現する際によく使用されます。",
       "similarComparison": "「～にもかかわらず」和「～にも拘わらず」是同义词，都表示尽管存在某种情况，但另一情况依然发生。",
-      "exampleSentence": "天候にもかかわらず、遠足は予定通りに実施されました。- 即使天气不好，远足还是按原计划进行。"
+      "exampleSentence": "天候にもかかわらず、遠足は予定通りに実施されました。- 即使天气不好，远足还是按原计划进行。",
+      "paperId": "n2_starter",
+      "source": "legacy"
     },
     {
       "id": "n2_sim_g_0003",
@@ -1564,7 +1698,9 @@
       "connection": "～にもかかわらず - にかかわらずは、一方の状況や行動とその状況や行動に反する別の状況や行動を結びつける接続詞です。",
       "usage": "この接続詞は、反対の状況や行動が共存することを表現する際によく使用されます。",
       "similarComparison": "「～にもかかわらず」和「～にも拘わらず」是同义词，都表示尽管存在某种情况，但另一情况依然发生。",
-      "exampleSentence": "天候にもかかわらず、遠足は予定通りに実施されました。- 即使天气不好，远足还是按原计划进行。"
+      "exampleSentence": "天候にもかかわらず、遠足は予定通りに実施されました。- 即使天气不好，远足还是按原计划进行。",
+      "paperId": "n2_starter",
+      "source": "legacy"
     },
     {
       "id": "n2_sim_g_0004",
@@ -1587,7 +1723,9 @@
       "connection": "～ものの - もののは、前半の状況や状況に対する反応を強調する際に使用されます。",
       "usage": "この接続詞は、前半の状況や状況に対する反応を強調する際に使用されます。",
       "similarComparison": "「～つつある」和「～ものの」都是连接词，但「～つつある」表示正在同时进行的状态，而「～ものの」则表示尽管存在某种情况。",
-      "exampleSentence": "安全面の懸念もあるものの、この新しい製品は大変人気が高い。- 尽管存在安全方面的担忧，但这种新产品非常受欢迎。"
+      "exampleSentence": "安全面の懸念もあるものの、この新しい製品は大変人気が高い。- 尽管存在安全方面的担忧，但这种新产品非常受欢迎。",
+      "paperId": "n2_starter",
+      "source": "legacy"
     },
     {
       "id": "n2_sim_g_0005",
@@ -1599,10 +1737,10 @@
       "audioUrl": null,
       "prompt": "（上司が忙しくて、部下が仕事を頼まれても）（  ）仕事を引き受けることができない。",
       "options": [
-        "A. かと言って",
-        "B. しかし",
-        "C. でも",
-        "D. なら"
+        "かと言って",
+        "しかし",
+        "でも",
+        "なら"
       ],
       "correctIndex": 0,
       "explanation": "「かと言って」表示“虽然……但是”，用来引出一个与前文所述情况相反的行为或状态。在这里，表示虽然上司很忙，但是部下也不能轻易地拒绝工作。'しかし'、'でも'表示转折，但没有强调“虽然”；'なら'表示条件，不符合句意。",
@@ -1610,7 +1748,9 @@
       "connection": "かと言って + （虽然……但是）",
       "usage": "表示虽然如何，但是",
       "similarComparison": "しかし（但是），でも（但是），なら（如果）",
-      "exampleSentence": "上司が忙しくて、部下が仕事を頼まれても、かと言って仕事を引き受けることができない。/ 虽然上司很忙，但是部下也不能轻易地拒绝工作。"
+      "exampleSentence": "上司が忙しくて、部下が仕事を頼まれても、かと言って仕事を引き受けることができない。/ 虽然上司很忙，但是部下也不能轻易地拒绝工作。",
+      "paperId": "n2_starter",
+      "source": "legacy"
     },
     {
       "id": "n2_sim_r_0001",
@@ -1633,7 +1773,9 @@
       "connection": "用于表示前后对比",
       "usage": "新系统与旧系统共存期间，尽管可能有不便，但也要进行充分的准备。",
       "similarComparison": null,
-      "exampleSentence": "新しいシステムの導入にもかかわらず、従業員の反応は良好でした。"
+      "exampleSentence": "新しいシステムの導入にもかかわらず、従業員の反応は良好でした。",
+      "paperId": "n2_starter",
+      "source": "legacy"
     },
     {
       "id": "n2_sim_r_0002",
@@ -1656,7 +1798,9 @@
       "connection": "表示具体事项",
       "usage": "新产品的开发过程中，必须准确捕捉消费者的需求。",
       "similarComparison": null,
-      "exampleSentence": "新製品の開発にあたっては、消費者のニーズを正確に捉えることが重要です。"
+      "exampleSentence": "新製品の開発にあたっては、消費者のニーズを正確に捉えることが重要です。",
+      "paperId": "n2_starter",
+      "source": "legacy"
     },
     {
       "id": "n2_sim_r_0003",
@@ -1679,7 +1823,9 @@
       "connection": "表示前后对比",
       "usage": "尽管公司的业绩在恶化，团队仍然要团结努力。",
       "similarComparison": null,
-      "exampleSentence": "会社の業績が悪化しているにもかかわらず、チームは前向きな姿勢を保つことが必要です。"
+      "exampleSentence": "会社の業績が悪化しているにもかかわらず、チームは前向きな姿勢を保つことが必要です。",
+      "paperId": "n2_starter",
+      "source": "legacy"
     },
     {
       "id": "n2_sim_r_0004",
@@ -1702,7 +1848,9 @@
       "connection": "表示不可避免",
       "usage": "人事部不得不根据新的方针来决定员工的评价和升迁。",
       "similarComparison": null,
-      "exampleSentence": "人事部は新しい方針に従って社員の評価と昇進を決定するしかありません。"
+      "exampleSentence": "人事部は新しい方針に従って社員の評価と昇進を決定するしかありません。",
+      "paperId": "n2_starter",
+      "source": "legacy"
     },
     {
       "id": "n2_sim_r_0005",
@@ -1725,7 +1873,9 @@
       "connection": "表示具体事项",
       "usage": "在进行新投资时，必须与财务部进行合作。",
       "similarComparison": null,
-      "exampleSentence": "新規の投資にあたっては、財務部との連携が重要です。"
+      "exampleSentence": "新規の投資にあたっては、財務部との連携が重要です。",
+      "paperId": "n2_starter",
+      "source": "legacy"
     },
     {
       "id": "n2_sim_l_0001",
@@ -1748,7 +1898,9 @@
       "connection": "～について",
       "usage": "関心のある内容について具体的な情報を求めているときに使用。",
       "similarComparison": null,
-      "exampleSentence": "私について詳しく知りたいです。 (我想多了解一些关于你的情况。)"
+      "exampleSentence": "私について詳しく知りたいです。 (我想多了解一些关于你的情况。)",
+      "paperId": "n2_starter",
+      "source": "legacy"
     },
     {
       "id": "n2_sim_l_0002",
@@ -1771,7 +1923,9 @@
       "connection": "～にもかかわらず",
       "usage": "即使发生某种情况，依然要坚持某事。",
       "similarComparison": null,
-      "exampleSentence": "試験に落ちたにもかかわらず、彼は前向きです。 (尽管考试失败了，他仍然很乐观。)"
+      "exampleSentence": "試験に落ちたにもかかわらず、彼は前向きです。 (尽管考试失败了，他仍然很乐观。)",
+      "paperId": "n2_starter",
+      "source": "legacy"
     },
     {
       "id": "n2_sim_l_0003",
@@ -1794,7 +1948,9 @@
       "connection": "～まで",
       "usage": "直到某人某事达到某个状态为止。",
       "similarComparison": null,
-      "exampleSentence": "彼は学校まで歩いて行きました。 (他步行直到学校。)"
+      "exampleSentence": "彼は学校まで歩いて行きました。 (他步行直到学校。)",
+      "paperId": "n2_starter",
+      "source": "legacy"
     },
     {
       "id": "n2_sim_l_0004",
@@ -1817,7 +1973,9 @@
       "connection": "～から～まで",
       "usage": "表示时间范围。",
       "similarComparison": null,
-      "exampleSentence": "会議は午前10時から午後1時まで行われます。 (会议从上午10点到下午1点进行。)"
+      "exampleSentence": "会議は午前10時から午後1時まで行われます。 (会议从上午10点到下午1点进行。)",
+      "paperId": "n2_starter",
+      "source": "legacy"
     },
     {
       "id": "n2_sim_l_0005",
@@ -1840,7 +1998,9 @@
       "connection": "～ても～ない必要がある",
       "usage": "即使某个情况发生，也必须保持某种状态或行为。",
       "similarComparison": null,
-      "exampleSentence": "病気になっても学校には行かなければならない。 (即使生病也必须去上学。)"
+      "exampleSentence": "病気になっても学校には行かなければならない。 (即使生病也必须去上学。)",
+      "paperId": "n2_starter",
+      "source": "legacy"
     },
     {
       "id": "n1_sim_v_0001",
@@ -1863,7 +2023,9 @@
       "connection": null,
       "usage": null,
       "similarComparison": null,
-      "exampleSentence": "その哲学的な概念は非常に難解で、多くの人にとって理解するのが難しい。- 那个哲学性概念非常难解，对很多人来说难以理解。"
+      "exampleSentence": "その哲学的な概念は非常に難解で、多くの人にとって理解するのが難しい。- 那个哲学性概念非常难解，对很多人来说难以理解。",
+      "paperId": "n1_starter",
+      "source": "legacy"
     },
     {
       "id": "n1_sim_v_0002",
@@ -1886,7 +2048,9 @@
       "connection": null,
       "usage": null,
       "similarComparison": null,
-      "exampleSentence": "彼の提案は会社にとって重大な影響を与える可能性がある。- 他的建议可能会给公司带来重要的影响。"
+      "exampleSentence": "彼の提案は会社にとって重大な影響を与える可能性がある。- 他的建议可能会给公司带来重要的影响。",
+      "paperId": "n1_starter",
+      "source": "legacy"
     },
     {
       "id": "n1_sim_v_0003",
@@ -1909,7 +2073,9 @@
       "connection": null,
       "usage": null,
       "similarComparison": null,
-      "exampleSentence": "彼はパブリック・スピーカーとしてのステータスを持つので、多くの場面で意見を表明しなければならない。- 因为他是公共演讲者，所以他必须在许多场合发表意见。"
+      "exampleSentence": "彼はパブリック・スピーカーとしてのステータスを持つので、多くの場面で意見を表明しなければならない。- 因为他是公共演讲者，所以他必须在许多场合发表意见。",
+      "paperId": "n1_starter",
+      "source": "legacy"
     },
     {
       "id": "n1_sim_v_0004",
@@ -1932,7 +2098,9 @@
       "connection": null,
       "usage": null,
       "similarComparison": null,
-      "exampleSentence": "彼の回復は奇跡のように見えた。- 他的康复看起来像是奇迹。"
+      "exampleSentence": "彼の回復は奇跡のように見えた。- 他的康复看起来像是奇迹。",
+      "paperId": "n1_starter",
+      "source": "legacy"
     },
     {
       "id": "n1_sim_v_0005",
@@ -1955,7 +2123,9 @@
       "connection": null,
       "usage": null,
       "similarComparison": null,
-      "exampleSentence": "契約書は両者間の権利と義務を定める重要な法律文書です。- 契约书是界定双方权利与义务的重要法律文件。"
+      "exampleSentence": "契約書は両者間の権利と義務を定める重要な法律文書です。- 契约书是界定双方权利与义务的重要法律文件。",
+      "paperId": "n1_starter",
+      "source": "legacy"
     },
     {
       "id": "n1_sim_g_0001",
@@ -1978,7 +2148,9 @@
       "connection": "〜だろうと/〜であろうと",
       "usage": null,
       "similarComparison": null,
-      "exampleSentence": "彼の意見を尊重する（あろうと）、自分の考えを述べます。"
+      "exampleSentence": "彼の意見を尊重する（あろうと）、自分の考えを述べます。",
+      "paperId": "n1_starter",
+      "source": "legacy"
     },
     {
       "id": "n1_sim_g_0002",
@@ -2001,7 +2173,9 @@
       "connection": "〜なら/〜とは",
       "usage": null,
       "similarComparison": null,
-      "exampleSentence": "その音楽性は（ならではの）クラシック音楽に匹敵する。"
+      "exampleSentence": "その音楽性は（ならではの）クラシック音楽に匹敵する。",
+      "paperId": "n1_starter",
+      "source": "legacy"
     },
     {
       "id": "n1_sim_g_0003",
@@ -2024,7 +2198,9 @@
       "connection": "〜であろうと",
       "usage": null,
       "similarComparison": null,
-      "exampleSentence": "彼の行動は（禁じ得ない）例外を含む。"
+      "exampleSentence": "彼の行動は（禁じ得ない）例外を含む。",
+      "paperId": "n1_starter",
+      "source": "legacy"
     },
     {
       "id": "n1_sim_g_0004",
@@ -2047,7 +2223,9 @@
       "connection": "〜を余儀なくされる",
       "usage": null,
       "similarComparison": null,
-      "exampleSentence": "状況が悪化すると、リスクを余儀なくされる。"
+      "exampleSentence": "状況が悪化すると、リスクを余儀なくされる。",
+      "paperId": "n1_starter",
+      "source": "legacy"
     },
     {
       "id": "n1_sim_g_0005",
@@ -2070,7 +2248,9 @@
       "connection": "〜禁じ得ない",
       "usage": null,
       "similarComparison": null,
-      "exampleSentence": "その光景は見事で禁じ得ない感動を与えた。"
+      "exampleSentence": "その光景は見事で禁じ得ない感動を与えた。",
+      "paperId": "n1_starter",
+      "source": "legacy"
     },
     {
       "id": "n1_sim_r_0001",
@@ -2093,7 +2273,9 @@
       "connection": "～ことができる",
       "usage": "料理教室に通うことで、料理の基本を学ぶことができる。",
       "similarComparison": null,
-      "exampleSentence": null
+      "exampleSentence": null,
+      "paperId": "n1_starter",
+      "source": "legacy"
     },
     {
       "id": "n1_sim_r_0002",
@@ -2116,7 +2298,9 @@
       "connection": "～を大切にする",
       "usage": "茶道では、敬虔さと心の平穏を大切にする。",
       "similarComparison": null,
-      "exampleSentence": null
+      "exampleSentence": null,
+      "paperId": "n1_starter",
+      "source": "legacy"
     },
     {
       "id": "n1_sim_r_0003",
@@ -2139,7 +2323,9 @@
       "connection": "～することで",
       "usage": "地方旅行では、歴史的な場所を実際に見学できる。",
       "similarComparison": null,
-      "exampleSentence": null
+      "exampleSentence": null,
+      "paperId": "n1_starter",
+      "source": "legacy"
     },
     {
       "id": "n1_sim_r_0004",
@@ -2162,7 +2348,9 @@
       "connection": "～に重点を置く",
       "usage": "日本の七夕祭りは、願い事を達成することに重点を置く。",
       "similarComparison": null,
-      "exampleSentence": null
+      "exampleSentence": null,
+      "paperId": "n1_starter",
+      "source": "legacy"
     },
     {
       "id": "n1_sim_r_0005",
@@ -2185,7 +2373,9 @@
       "connection": "～を余儀なくされる",
       "usage": "和歌は、日本の美意識を表現する抽象的な表現を余儀なくされる。",
       "similarComparison": null,
-      "exampleSentence": null
+      "exampleSentence": null,
+      "paperId": "n1_starter",
+      "source": "legacy"
     },
     {
       "id": "n1_sim_l_0001",
@@ -2197,10 +2387,10 @@
       "audioUrl": null,
       "prompt": "女の話から、田中さんがどのように感じていますか？",
       "options": [
-        "A: 忙しいと感じている",
-        "B: 待っているだけだと思っている",
-        "C: 大切なプロジェクトに巻き込まれている",
-        "D: 余儀なくされる仕事を引き受けている"
+        "忙しいと感じている",
+        "待っているだけだと思っている",
+        "大切なプロジェクトに巻き込まれている",
+        "余儀なくされる仕事を引き受けている"
       ],
       "correctIndex": 0,
       "explanation": "田中の話から、彼女は忙しいと説明しているので、Aが正解です。Bは文脈に合いません。CとDは文中に明確な情報がないため間違っています。",
@@ -2208,7 +2398,9 @@
       "connection": "〜を余儀なくされる",
       "usage": "忙しいから仕事を受けないという選択肢は、余儀なくされる状況を表す.",
       "similarComparison": null,
-      "exampleSentence": "このプロジェクトを進めるのは彼を余儀なくされる仕事だ。"
+      "exampleSentence": "このプロジェクトを進めるのは彼を余儀なくされる仕事だ。",
+      "paperId": "n1_starter",
+      "source": "legacy"
     },
     {
       "id": "n1_sim_l_0002",
@@ -2220,10 +2412,10 @@
       "audioUrl": null,
       "prompt": "男の話から、ラーメン屋さんに行くことについてどのように思っていますか？",
       "options": [
-        "A: 待ち時間が長いと感じている",
-        "B: 余儀なくされた行動だと思っている",
-        "C: 大切な人との約束だと思っている",
-        "D: 味を楽しみたいと思っている"
+        "待ち時間が長いと感じている",
+        "余儀なくされた行動だと思っている",
+        "大切な人との約束だと思っている",
+        "味を楽しみたいと思っている"
       ],
       "correctIndex": 3,
       "explanation": "男はラーメンの味を楽しみたいと思っているので、Dが正解です。Aは一部の可能性に過ぎず、BとCは文中に明確な情報がないため間違っています。",
@@ -2231,7 +2423,9 @@
       "connection": "〜ならではの",
       "usage": "绝品ラーメンならではの味を楽しみたい.",
       "similarComparison": null,
-      "exampleSentence": "新宿のラーメン屋さんならではの味を楽しみたいと思います。"
+      "exampleSentence": "新宿のラーメン屋さんならではの味を楽しみたいと思います。",
+      "paperId": "n1_starter",
+      "source": "legacy"
     },
     {
       "id": "n1_sim_l_0003",
@@ -2243,10 +2437,10 @@
       "audioUrl": null,
       "prompt": "女の話から、発表内容が難しい場合、どのように対処することが必要でしょうか？",
       "options": [
-        "A: 社員に理解を求めない",
-        "B: 社員の理解を助けるための工夫をする",
-        "C: 新製品を変更する",
-        "D: 会議を延期する"
+        "社員に理解を求めない",
+        "社員の理解を助けるための工夫をする",
+        "新製品を変更する",
+        "会議を延期する"
       ],
       "correctIndex": 1,
       "explanation": "女は社員の理解を助けるための工夫が必要だと説明しているので、Bが正解です。A、C、Dは文中に明確な情報がないため間違っています。",
@@ -2254,7 +2448,9 @@
       "connection": "〜を余儀なくされる",
       "usage": "理解を求める状況を余儀なくされる.",
       "similarComparison": null,
-      "exampleSentence": "説明が難しいので、社員の理解を助ける工夫を余儀なくされます。"
+      "exampleSentence": "説明が難しいので、社員の理解を助ける工夫を余儀なくされます。",
+      "paperId": "n1_starter",
+      "source": "legacy"
     },
     {
       "id": "n1_sim_l_0004",
@@ -2266,10 +2462,10 @@
       "audioUrl": null,
       "prompt": "男の話から、明日の天気についてどのように思っていますか？",
       "options": [
-        "A: 雨が降ると考えている",
-        "B: 余儀なくされる行動だと思っている",
-        "C: 天気が悪いと感じる",
-        "D: 予想外の天気だと思っている"
+        "雨が降ると考えている",
+        "余儀なくされる行動だと思っている",
+        "天気が悪いと感じる",
+        "予想外の天気だと思っている"
       ],
       "correctIndex": 0,
       "explanation": "男は明日雨が降る可能性があると考えているので、Aが正解です。Bは文中に明確な情報がないため間違っています。CとDは文中の説明に合いません。",
@@ -2277,7 +2473,9 @@
       "connection": "〜であろうと",
       "usage": "雨が降るであろうとピクニックを計画.",
       "similarComparison": null,
-      "exampleSentence": "明日は雨が降るであろうとピクニックを計画しています。"
+      "exampleSentence": "明日は雨が降るであろうとピクニックを計画しています。",
+      "paperId": "n1_starter",
+      "source": "legacy"
     },
     {
       "id": "n1_sim_l_0005",
@@ -2289,10 +2487,10 @@
       "audioUrl": null,
       "prompt": "女の話から、プロジェクトを成功させるために何が必要でしょうか？",
       "options": [
-        "A: 部分的な見解を尊重する",
-        "B: 全員の力を合わせる",
-        "C: 一部の社員を排除する",
-        "D: 会社の成長を諦める"
+        "部分的な見解を尊重する",
+        "全員の力を合わせる",
+        "一部の社員を排除する",
+        "会社の成長を諦める"
       ],
       "correctIndex": 1,
       "explanation": "女の話はプロジェクトを成功させるために全員の力を合わせる必要があると説明しているので、Bが正解です。A、C、Dは文中に明確な情報がないため間違っています。",
@@ -2300,7 +2498,9 @@
       "connection": "〜ならではの",
       "usage": "プロジェクトならではの成功を達成.",
       "similarComparison": null,
-      "exampleSentence": "プロジェクトならではの成功を達成するために全員の力を合わせる必要があります。"
+      "exampleSentence": "プロジェクトならではの成功を達成するために全員の力を合わせる必要があります。",
+      "paperId": "n1_starter",
+      "source": "legacy"
     }
   ]
 }

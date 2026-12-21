@@ -13,6 +13,27 @@ external JSPromise<JSBoolean> _jsPlay(
 @JS('__nihongoJlptAudio.stop')
 external void _jsStop();
 
+@JS('__nihongoEdgeTts.canSpeak')
+external JSBoolean _jsEdgeCanSpeak(JSString text, JSString voice);
+
+@JS('__nihongoEdgeTts.speak')
+external JSPromise<JSBoolean> _jsEdgeSpeak(
+  JSString text,
+  JSString voice,
+  JSNumber playbackRate,
+  JSFunction? onStart,
+  JSFunction? onProgress,
+);
+
+@JS('__nihongoEdgeTts.stop')
+external void _jsEdgeStop();
+
+String _voiceForRole(String role) {
+  final r = role.trim().toLowerCase();
+  if (r == 'male' || r.contains('男')) return 'ja-JP-KeitaNeural';
+  return 'ja-JP-NanamiNeural';
+}
+
 Future<bool> playJlptUrlAudio({
   required String url,
   double playbackRate = 1.0,
@@ -46,5 +67,41 @@ Future<bool> playJlptUrlAudio({
 void stopJlptUrlAudio() {
   try {
     _jsStop();
+  } catch (_) {}
+}
+
+bool canPlayLiveTtsTurn({
+  required String text,
+  required String role,
+}) {
+  try {
+    return _jsEdgeCanSpeak(text.toJS, _voiceForRole(role).toJS).toDart;
+  } catch (_) {
+    return false;
+  }
+}
+
+Future<bool> playLiveTtsTurn({
+  required String text,
+  required String role,
+  double playbackRate = 1.0,
+}) async {
+  try {
+    final result = await _jsEdgeSpeak(
+      text.toJS,
+      _voiceForRole(role).toJS,
+      playbackRate.toJS,
+      null,
+      null,
+    ).toDart;
+    return result.toDart;
+  } catch (_) {
+    return false;
+  }
+}
+
+void stopLiveTtsTurn() {
+  try {
+    _jsEdgeStop();
   } catch (_) {}
 }

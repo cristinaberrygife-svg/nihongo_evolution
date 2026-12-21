@@ -16,8 +16,21 @@ enum JlptCategory {
   const JlptCategory(this.label, this.examOrder);
 
   static JlptCategory fromKey(String key) {
+    final k = key.trim().toLowerCase();
+    if (k.contains('listen') || k.contains('聴') || k.contains('听')) {
+      return JlptCategory.listening;
+    }
+    if (k.contains('read') || k.contains('読') || k.contains('阅')) {
+      return JlptCategory.reading;
+    }
+    if (k.contains('gram') || k.contains('文') || k.contains('语')) {
+      return JlptCategory.grammar;
+    }
+    if (k.contains('vocab') || k.contains('語') || k.contains('词')) {
+      return JlptCategory.vocab;
+    }
     return JlptCategory.values.firstWhere(
-      (e) => e.name == key,
+      (e) => e.name == k,
       orElse: () => JlptCategory.vocab,
     );
   }
@@ -30,8 +43,17 @@ class JlptAudioTurn {
   const JlptAudioTurn({required this.role, required this.text});
 
   factory JlptAudioTurn.fromJson(Map<String, dynamic> json) {
+    final rawRole = (json['role'] ?? 'female').toString().trim().toLowerCase();
+    final role = (rawRole == 'male' || rawRole.contains('男') || rawRole == 'b')
+        ? 'male'
+        : ((rawRole == 'narrator' ||
+                  rawRole.contains('旁') ||
+                  rawRole.contains('質') ||
+                  rawRole.contains('問'))
+              ? 'narrator'
+              : 'female');
     return JlptAudioTurn(
-      role: (json['role'] ?? 'female').toString().trim(),
+      role: role,
       text: (json['text'] ?? '').toString().trim(),
     );
   }
@@ -39,24 +61,51 @@ class JlptAudioTurn {
   Map<String, dynamic> toJson() => {'role': role, 'text': text};
 }
 
+class JlptImportResult {
+  final bool ok;
+  final String message;
+  final String? level;
+  final String? paperId;
+  final String? title;
+  final int importedCount;
+  final int skippedCount;
+  final Map<JlptCategory, int> countsByCategory;
+
+  const JlptImportResult({
+    required this.ok,
+    required this.message,
+    this.level,
+    this.paperId,
+    this.title,
+    this.importedCount = 0,
+    this.skippedCount = 0,
+    this.countsByCategory = const {},
+  });
+}
+
 class JlptQuestion {
-  static final RegExp _optionPrefixRe = RegExp(r'^[A-Da-d]\s*[:：\.、\)]\s*');
+  static final RegExp _optionPrefixRe = RegExp(
+    r'^[A-Da-d1-4]\s*[:：\.、\)]\s*',
+  );
+  static final RegExp _turnSplitRe = RegExp(
+    r'(?=(?:男|女|男性|女性|男声|女声|質問|旁白|ナレーター|A|B)\s*[：:])',
+  );
+  static final RegExp _turnMatchRe = RegExp(r'^([^：:]+)[：:]\s*(.+)$');
 
   final String id;
   final String level; // N5, N4, N3, N2, N1
-  final String paperId; // 所属套卷 ID（旧题自动由 level + examSession 推导）
-  final String examSession; // 套卷展示名，如：模拟卷 01、精选模拟
+  final String paperId;
+  final String examSession;
   final JlptCategory category;
-  final String? subType; // 细分题型，如：star_order、task_comprehension
-  final String? passage; // 阅读短文
-  final String? audioScript; // 听力原文（可配合 TTS 朗读与错后/交卷后查看）
-  final List<JlptAudioTurn>? audioTurns; // 结构化多角色对话
-  final String? audioUrl; // 整段双人听力 MP3 链接
+  final String? subType;
+  final String? passage;
+  final String? audioScript;
+  final List<JlptAudioTurn>? audioTurns;
+  final String? audioUrl;
   final String prompt;
   final List<String> options;
   final int correctIndex;
 
-  // 基础解析 + 语法/考点深度拆解
   final String explanation;
   final String? grammarPoint;
   final String? connection;
@@ -90,9 +139,79 @@ class JlptQuestion {
     this.source,
   });
 
+  static List<JlptAudioTurn>? parseTurnsFromScript(String? script) {
+    if (script == null || script.trim().isEmpty) return null;
+    final parts = script
+        .split(_turnSplitRe)
+        .map((e) => e.trim())
+        .where((e) => e.isNotEmpty)
+        .toList();
+    if (parts.isEmpty) return null;
+
+    final turns = <JlptAudioTurn>[];
+    for (final p in parts) {
+      final m = _turnMatchRe.firstMatch(p);
+      if (m != null) {
+        final rawRole = m.group(1)!.trim();
+        final txt = m.group(2)!.trim();
+        if (txt.isEmpty) continue;
+        final role = (rawRole.contains('男') || rawRole == 'B')
+            ? 'male'
+            : ((rawRole.contains('質') ||
+                      rawRole.contains('旁') ||
+                      rawRole.contains('ナレ'))
+                  ? 'narrator'
+                  : 'female');
+        turns.add(JlptAudioTurn(role: role, text: txt));
+      } else {
+        turns.add(JlptAudioTurn(role: 'female', text: p));
+      }
+    }
+    return turns.isEmpty ? null : turns;
+  }
+
+  static String? buildScriptFromTurns(List<JlptAudioTurn>? turns) {
+    if (turns == null || turns.isEmpty) return null;
+    return turns
+        .map((t) {
+          final label = t.role == 'male'
+              ? '男'
+              : (t.role == 'narrator' ? '質問' : '女');
+          return '$label：${t.text}';
+        })
+        .join('\n');
+  }
+
+  static int parseCorrectIndex(dynamic raw, int optionCount) {
+    if (optionCount <= 0) return 0;
+    int idx = 0;
+    if (raw is num) {
+      idx = raw.toInt();
+    } else if (raw is String) {
+      final s = raw.trim().toUpperCase();
+      final asInt = int.tryParse(s);
+      if (asInt != null) {
+        idx = asInt;
+      } else if (s.startsWith('A')) {
+        idx = 0;
+      } else if (s.startsWith('B')) {
+        idx = 1;
+      } else if (s.startsWith('C')) {
+        idx = 2;
+      } else if (s.startsWith('D')) {
+        idx = 3;
+      }
+    }
+    return idx.clamp(0, optionCount - 1);
+  }
+
   factory JlptQuestion.fromJson(Map<String, dynamic> json) {
     final level = (json['level'] ?? 'N5').toString().trim().toUpperCase();
-    final examSession = ((json['examSession'] as String?) ?? '精选模拟').trim();
+    final examSession =
+        ((json['examSession'] ?? json['paperTitle'] ?? json['title'])
+                    as String? ??
+                '精选模拟')
+            .trim();
     final rawPaperId = json['paperId']?.toString().trim() ?? '';
     final effectivePaperId = rawPaperId.isNotEmpty
         ? rawPaperId
@@ -100,39 +219,51 @@ class JlptQuestion {
 
     final rawOptions = (json['options'] as List<dynamic>? ?? const [])
         .map((e) => e.toString().trim().replaceFirst(_optionPrefixRe, '').trim())
+        .where((e) => e.isNotEmpty)
         .toList();
-    final rawIndex = (json['correctIndex'] as num?)?.toInt() ?? 0;
-    final safeIndex = rawOptions.isEmpty
-        ? 0
-        : rawIndex.clamp(0, rawOptions.length - 1);
+    final safeIndex = parseCorrectIndex(
+      json['correctIndex'] ?? json['answerIndex'] ?? json['answer'],
+      rawOptions.length,
+    );
 
-    final rawTurns = json['audioTurns'];
-    final parsedTurns = rawTurns is List
+    final rawTurns = json['audioTurns'] ?? json['audio_turns'];
+    List<JlptAudioTurn>? parsedTurns = rawTurns is List
         ? rawTurns
               .whereType()
               .map((e) => JlptAudioTurn.fromJson(Map<String, dynamic>.from(e)))
               .where((t) => t.text.isNotEmpty)
               .toList()
         : null;
+    if (parsedTurns != null && parsedTurns.isEmpty) parsedTurns = null;
 
-    final rawAudioUrl = (json['audioUrl'] as String?)?.trim();
+    var script = (json['audioScript'] ?? json['audio_script']) as String?;
+    if (script != null && script.trim().isEmpty) script = null;
+    if (parsedTurns != null && script == null) {
+      script = buildScriptFromTurns(parsedTurns);
+    } else if (parsedTurns == null && script != null) {
+      parsedTurns = parseTurnsFromScript(script);
+    }
+
+    final rawAudioUrl = (json['audioUrl'] ?? json['audio_url'])
+        ?.toString()
+        .trim();
 
     return JlptQuestion(
       id: (json['id'] ?? '').toString().trim(),
       level: level,
       paperId: effectivePaperId,
       examSession: examSession.isEmpty ? '精选模拟' : examSession,
-      category: JlptCategory.fromKey((json['category'] as String?) ?? 'vocab'),
+      category: JlptCategory.fromKey(
+        (json['category'] ?? 'vocab').toString(),
+      ),
       subType: json['subType'] as String?,
       passage: json['passage'] as String?,
-      audioScript: json['audioScript'] as String?,
-      audioTurns: (parsedTurns == null || parsedTurns.isEmpty)
-          ? null
-          : parsedTurns,
+      audioScript: script,
+      audioTurns: parsedTurns,
       audioUrl: (rawAudioUrl == null || rawAudioUrl.isEmpty)
           ? null
           : rawAudioUrl,
-      prompt: (json['prompt'] ?? '').toString().trim(),
+      prompt: (json['prompt'] ?? json['question'] ?? '').toString().trim(),
       options: rawOptions,
       correctIndex: safeIndex,
       explanation: (json['explanation'] as String?) ?? '',
@@ -234,7 +365,6 @@ class JlptPaperResult {
   };
 }
 
-/// 错题本、已掌握题目与套卷模考成绩（本地持久化）
 class JlptProgressState {
   final Map<String, int> wrongCounts;
   final Set<String> masteredIds;
@@ -363,9 +493,10 @@ final jlptProgressProvider =
       JlptProgressNotifier.new,
     );
 
-/// 题库状态（支持本地打包 assets/data/jlpt_bank.json + 远程 JSON 自动更新缓存）
 class JlptBankState {
   final List<JlptQuestion> questions;
+  final List<JlptQuestion> localImportedQuestions;
+  final Set<String> localImportedPaperIds;
   final String version;
   final String remoteUrl;
   final DateTime? lastSyncedAt;
@@ -374,6 +505,8 @@ class JlptBankState {
 
   const JlptBankState({
     required this.questions,
+    this.localImportedQuestions = const [],
+    this.localImportedPaperIds = const {},
     this.version = '1.0.0',
     this.remoteUrl = '',
     this.lastSyncedAt,
@@ -383,6 +516,8 @@ class JlptBankState {
 
   JlptBankState copyWith({
     List<JlptQuestion>? questions,
+    List<JlptQuestion>? localImportedQuestions,
+    Set<String>? localImportedPaperIds,
     String? version,
     String? remoteUrl,
     DateTime? lastSyncedAt,
@@ -391,6 +526,10 @@ class JlptBankState {
   }) {
     return JlptBankState(
       questions: questions ?? this.questions,
+      localImportedQuestions:
+          localImportedQuestions ?? this.localImportedQuestions,
+      localImportedPaperIds:
+          localImportedPaperIds ?? this.localImportedPaperIds,
       version: version ?? this.version,
       remoteUrl: remoteUrl ?? this.remoteUrl,
       lastSyncedAt: lastSyncedAt ?? this.lastSyncedAt,
@@ -399,10 +538,38 @@ class JlptBankState {
     );
   }
 
+  List<({String paperId, String level, String title, int count})>
+  get importedPapers {
+    final map = <String, ({String level, String title, int count})>{};
+    for (final q in localImportedQuestions) {
+      final prev = map[q.paperId];
+      if (prev == null) {
+        map[q.paperId] = (level: q.level, title: q.examSession, count: 1);
+      } else {
+        map[q.paperId] = (
+          level: prev.level,
+          title: prev.title,
+          count: prev.count + 1,
+        );
+      }
+    }
+    final list = map.entries
+        .map(
+          (e) => (
+            paperId: e.key,
+            level: e.value.level,
+            title: e.value.title,
+            count: e.value.count,
+          ),
+        )
+        .toList();
+    list.sort((a, b) => b.title.compareTo(a.title));
+    return list;
+  }
+
   int countForLevel(String level) =>
       questions.where((q) => q.level == level).length;
 
-  /// 获取某级别下全部套卷（严格按 level 隔离，题序固定：词汇 -> 语法 -> 阅读 -> 听力）
   List<JlptPaperInfo> papersForLevel(String level) {
     final grouped = <String, List<JlptQuestion>>{};
     for (final q in questions) {
@@ -442,10 +609,13 @@ class JlptBankState {
     }).toList();
 
     papers.sort((a, b) {
-      final aIsMock = a.title.contains('模拟卷');
-      final bIsMock = b.title.contains('模拟卷');
+      final aLocal = localImportedPaperIds.contains(a.paperId);
+      final bLocal = localImportedPaperIds.contains(b.paperId);
+      if (aLocal != bLocal) return aLocal ? -1 : 1;
+      final aIsMock = a.title.contains('模拟卷') || a.title.contains('套卷');
+      final bIsMock = b.title.contains('模拟卷') || b.title.contains('套卷');
       if (aIsMock != bIsMock) return aIsMock ? -1 : 1;
-      return a.title.compareTo(b.title);
+      return b.title.compareTo(a.title);
     });
     return papers;
   }
@@ -521,11 +691,14 @@ class JlptBankNotifier extends Notifier<JlptBankState> {
   static const List<String> levels = ['N5', 'N4', 'N3', 'N2', 'N1'];
   static const String _assetBankPath = 'assets/data/jlpt_bank.json';
   static const String _keyCachedJson = 'jlpt_cached_bank_json_v1';
+  static const String _keyLocalImportedJson = 'jlpt_local_imported_json_v1';
   static const String _keyVersion = 'jlpt_cached_bank_version_v1';
   static const String _keyRemoteUrl = 'jlpt_remote_bank_url_v1';
   static const String _keyLastSynced = 'jlpt_last_synced_ms_v1';
 
   List<JlptQuestion> _bundledQuestions = _seedQuestions;
+  List<JlptQuestion> _remoteQuestions = const [];
+  List<JlptQuestion> _localImportedQuestions = const [];
 
   @override
   JlptBankState build() {
@@ -533,9 +706,45 @@ class JlptBankNotifier extends Notifier<JlptBankState> {
     return const JlptBankState(questions: []);
   }
 
+  String _shortHash(String input) {
+    var h = 5381;
+    for (final code in utf8.encode(input)) {
+      h = ((h * 33) ^ code) & 0x7fffffff;
+    }
+    return h.toRadixString(16).padLeft(8, '0');
+  }
+
+  void _rebuildMerged({
+    String? version,
+    String? remoteUrl,
+    DateTime? lastSyncedAt,
+    bool? isSyncing,
+    String? syncMessage,
+  }) {
+    final afterRemote = _mergeQuestions(_bundledQuestions, _remoteQuestions);
+    final merged = _mergeQuestions(afterRemote, _localImportedQuestions);
+    final localPaperIds = _localImportedQuestions
+        .map((q) => q.paperId)
+        .toSet();
+
+    state = state.copyWith(
+      questions: merged,
+      localImportedQuestions: List<JlptQuestion>.unmodifiable(
+        _localImportedQuestions,
+      ),
+      localImportedPaperIds: Set<String>.unmodifiable(localPaperIds),
+      version: version ?? state.version,
+      remoteUrl: remoteUrl ?? state.remoteUrl,
+      lastSyncedAt: lastSyncedAt ?? state.lastSyncedAt,
+      isSyncing: isSyncing ?? state.isSyncing,
+      syncMessage: syncMessage,
+    );
+  }
+
   Future<void> _init() async {
     final prefs = await SharedPreferences.getInstance();
     final cachedRaw = prefs.getString(_keyCachedJson);
+    final localRaw = prefs.getString(_keyLocalImportedJson);
     var version = prefs.getString(_keyVersion) ?? '1.0.0';
     final remoteUrl = prefs.getString(_keyRemoteUrl) ?? '';
     final lastSyncedMs = prefs.getInt(_keyLastSynced);
@@ -543,7 +752,6 @@ class JlptBankNotifier extends Notifier<JlptBankState> {
         ? null
         : DateTime.fromMillisecondsSinceEpoch(lastSyncedMs);
 
-    // 1. 优先加载 assets/data/jlpt_bank.json；仅在其为空/缺失时回退内置兜底题（避免混入单题场次）
     final assetResult = await _loadAssetBank();
     _bundledQuestions = assetResult.questions.isNotEmpty
         ? assetResult.questions
@@ -554,22 +762,29 @@ class JlptBankNotifier extends Notifier<JlptBankState> {
       version = assetResult.version!;
     }
 
-    // 2. 合并远程缓存题库
-    var loaded = _bundledQuestions;
     if (cachedRaw != null && cachedRaw.isNotEmpty) {
       try {
         final decoded = jsonDecode(cachedRaw) as List<dynamic>;
-        final remoteList = decoded
+        _remoteQuestions = decoded
             .whereType()
             .map((e) => JlptQuestion.fromJson(Map<String, dynamic>.from(e)))
             .where((q) => q.id.isNotEmpty && q.options.isNotEmpty)
             .toList();
-        loaded = _mergeQuestions(_bundledQuestions, remoteList);
       } catch (_) {}
     }
 
-    state = state.copyWith(
-      questions: loaded,
+    if (localRaw != null && localRaw.isNotEmpty) {
+      try {
+        final decoded = jsonDecode(localRaw) as List<dynamic>;
+        _localImportedQuestions = decoded
+            .whereType()
+            .map((e) => JlptQuestion.fromJson(Map<String, dynamic>.from(e)))
+            .where((q) => q.id.isNotEmpty && q.options.isNotEmpty)
+            .toList();
+      } catch (_) {}
+    }
+
+    _rebuildMerged(
       version: version,
       remoteUrl: remoteUrl,
       lastSyncedAt: lastSynced,
@@ -616,6 +831,229 @@ class JlptBankNotifier extends Notifier<JlptBankState> {
     }
   }
 
+  dynamic _extractJsonPayload(String rawText) {
+    final cleaned = rawText.replaceAll('\uFEFF', '').trim();
+    if (cleaned.isEmpty) {
+      throw const FormatException('粘贴内容为空');
+    }
+
+    final candidates = <String>[];
+    final fenceRe = RegExp(r'```(?:json)?\s*([\s\S]*?)\s*```', caseSensitive: false);
+    for (final m in fenceRe.allMatches(cleaned)) {
+      final body = (m.group(1) ?? '').trim();
+      if (body.contains('{') || body.contains('[')) {
+        candidates.add(body);
+      }
+    }
+    candidates.sort((a, b) => b.length.compareTo(a.length));
+    candidates.add(cleaned);
+
+    for (final cand in candidates) {
+      final objStart = cand.indexOf('{');
+      final objEnd = cand.lastIndexOf('}');
+      final arrStart = cand.indexOf('[');
+      final arrEnd = cand.lastIndexOf(']');
+
+      final slices = <String>[];
+      if (objStart != -1 && objEnd > objStart) {
+        slices.add(cand.substring(objStart, objEnd + 1));
+      }
+      if (arrStart != -1 && arrEnd > arrStart) {
+        slices.add(cand.substring(arrStart, arrEnd + 1));
+      }
+      slices.sort((a, b) => b.length.compareTo(a.length));
+
+      for (final s in slices) {
+        try {
+          return jsonDecode(s);
+        } catch (_) {
+          // 容错去除模型偶发的尾逗号
+          final noTrailing = s.replaceAll(RegExp(r',\s*([}\]])'), r'$1');
+          try {
+            return jsonDecode(noTrailing);
+          } catch (_) {}
+        }
+      }
+    }
+    throw const FormatException(
+      '未识别到完整的 JSON，请确认 Gemini 回复没有中断，并完整复制后再粘贴。',
+    );
+  }
+
+  Future<JlptImportResult> importFromRawText(
+    String rawText, {
+    String? overrideLevel,
+    String? overrideTitle,
+  }) async {
+    dynamic payload;
+    try {
+      payload = _extractJsonPayload(rawText);
+    } catch (e) {
+      return JlptImportResult(
+        ok: false,
+        message: e is FormatException ? e.message : '解析失败：$e',
+      );
+    }
+
+    String? metaLevel;
+    String? metaTitle;
+    String? metaPaperId;
+    List<dynamic> rawList;
+
+    if (payload is Map) {
+      metaLevel = payload['level']?.toString().trim().toUpperCase();
+      metaTitle = (payload['paperTitle'] ??
+              payload['examSession'] ??
+              payload['title'])
+          ?.toString()
+          .trim();
+      metaPaperId = payload['paperId']?.toString().trim();
+      rawList = (payload['questions'] as List<dynamic>?) ?? const [];
+    } else if (payload is List) {
+      rawList = payload;
+    } else {
+      return const JlptImportResult(ok: false, message: 'JSON 结构不支持，须为对象或题目数组。');
+    }
+
+    if (rawList.isEmpty) {
+      return const JlptImportResult(
+        ok: false,
+        message: '未找到 questions 题目列表，请检查粘贴内容。',
+      );
+    }
+
+    final now = DateTime.now();
+    final mm = now.month.toString().padLeft(2, '0');
+    final dd = now.day.toString().padLeft(2, '0');
+    final hh = now.hour.toString().padLeft(2, '0');
+    final min = now.minute.toString().padLeft(2, '0');
+
+    final userLevel = overrideLevel?.trim().toUpperCase();
+    final effectiveLevel = (userLevel != null && levels.contains(userLevel))
+        ? userLevel
+        : ((metaLevel != null && levels.contains(metaLevel))
+              ? metaLevel
+              : 'N3');
+
+    final userTitle = overrideTitle?.trim();
+    final effectiveTitle = (userTitle != null && userTitle.isNotEmpty)
+        ? userTitle
+        : ((metaTitle != null && metaTitle.isNotEmpty)
+              ? metaTitle
+              : 'AI套卷 $mm-$dd $hh:$min');
+
+    final effectivePaperId =
+        (userTitle != null && userTitle.isNotEmpty) ||
+            metaPaperId == null ||
+            metaPaperId.isEmpty
+        ? 'local_${effectiveLevel.toLowerCase()}_${_shortHash('$effectiveLevel|$effectiveTitle')}'
+        : 'local_${metaPaperId.replaceAll(RegExp(r'[^a-zA-Z0-9_-]'), '_')}';
+
+    final imported = <JlptQuestion>[];
+    final counts = <JlptCategory, int>{};
+    var skipped = 0;
+
+    for (final rawItem in rawList) {
+      if (rawItem is! Map) {
+        skipped++;
+        continue;
+      }
+      final map = Map<String, dynamic>.from(rawItem);
+      map['level'] = effectiveLevel;
+      map['examSession'] = effectiveTitle;
+      map['paperId'] = effectivePaperId;
+      map['source'] = 'mobile_gemini';
+
+      final q = JlptQuestion.fromJson(map);
+      if (q.prompt.isEmpty || q.options.length < 2) {
+        skipped++;
+        continue;
+      }
+
+      // 基于题目内容生成稳定 ID，方便同卷名分批追加且自动去重
+      final finalId =
+          '${effectivePaperId}_${q.category.name[0]}_${_shortHash('${q.category.name}|${q.prompt}|${q.audioScript ?? ''}')}';
+      final normalized = JlptQuestion(
+        id: finalId,
+        level: effectiveLevel,
+        paperId: effectivePaperId,
+        examSession: effectiveTitle,
+        category: q.category,
+        subType: q.subType,
+        passage: q.passage,
+        audioScript: q.audioScript,
+        audioTurns: q.audioTurns,
+        audioUrl: q.audioUrl,
+        prompt: q.prompt,
+        options: q.options,
+        correctIndex: q.correctIndex,
+        explanation: q.explanation,
+        grammarPoint: q.grammarPoint,
+        connection: q.connection,
+        usage: q.usage,
+        similarComparison: q.similarComparison,
+        exampleSentence: q.exampleSentence,
+        qaStatus: 'mobile_imported',
+        source: 'mobile_gemini',
+      );
+      imported.add(normalized);
+      counts[normalized.category] = (counts[normalized.category] ?? 0) + 1;
+    }
+
+    if (imported.isEmpty) {
+      return JlptImportResult(
+        ok: false,
+        message: '识别到 ${rawList.length} 项，但没有包含有效题干和选项的题目。',
+        skippedCount: skipped,
+      );
+    }
+
+    _localImportedQuestions = _mergeQuestions(_localImportedQuestions, imported);
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.setString(
+      _keyLocalImportedJson,
+      jsonEncode(_localImportedQuestions.map((e) => e.toJson()).toList()),
+    );
+    _rebuildMerged();
+
+    final summary = JlptCategory.values
+        .where((c) => (counts[c] ?? 0) > 0)
+        .map((c) => '${c.label} ${counts[c]}')
+        .join(' / ');
+    final skipText = skipped > 0 ? '（跳过异常项 $skipped 条）' : '';
+
+    return JlptImportResult(
+      ok: true,
+      message:
+          '已导入 $effectiveLevel · $effectiveTitle（本次 ${imported.length} 题：$summary）$skipText',
+      level: effectiveLevel,
+      paperId: effectivePaperId,
+      title: effectiveTitle,
+      importedCount: imported.length,
+      skippedCount: skipped,
+      countsByCategory: counts,
+    );
+  }
+
+  Future<void> deleteImportedPaper(String paperId) async {
+    _localImportedQuestions = _localImportedQuestions
+        .where((q) => q.paperId != paperId)
+        .toList();
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.setString(
+      _keyLocalImportedJson,
+      jsonEncode(_localImportedQuestions.map((e) => e.toJson()).toList()),
+    );
+    _rebuildMerged();
+  }
+
+  String exportLocalImportedJson() {
+    return const JsonEncoder.withIndent('  ').convert({
+      'version': DateTime.now().toIso8601String().substring(0, 10),
+      'questions': _localImportedQuestions.map((e) => e.toJson()).toList(),
+    });
+  }
+
   Future<void> setRemoteUrl(String url) async {
     final trimmed = url.trim();
     final prefs = await SharedPreferences.getInstance();
@@ -657,30 +1095,28 @@ class JlptBankNotifier extends Notifier<JlptBankState> {
         throw const FormatException('不支持的 JSON 结构');
       }
 
-      final parsed = rawList
+      _remoteQuestions = rawList
           .whereType()
           .map((e) => JlptQuestion.fromJson(Map<String, dynamic>.from(e)))
           .where((q) => q.id.isNotEmpty && q.options.isNotEmpty)
           .toList();
-      final merged = _mergeQuestions(_bundledQuestions, parsed);
       final now = DateTime.now();
 
       final prefs = await SharedPreferences.getInstance();
       await prefs.setString(
         _keyCachedJson,
-        jsonEncode(parsed.map((e) => e.toJson()).toList()),
+        jsonEncode(_remoteQuestions.map((e) => e.toJson()).toList()),
       );
       await prefs.setString(_keyVersion, nextVersion);
       await prefs.setString(_keyRemoteUrl, targetUrl);
       await prefs.setInt(_keyLastSynced, now.millisecondsSinceEpoch);
 
-      state = state.copyWith(
-        questions: merged,
+      _rebuildMerged(
         version: nextVersion,
         remoteUrl: targetUrl,
         lastSyncedAt: now,
         isSyncing: false,
-        syncMessage: '已同步 ${parsed.length} 道远程题目（版本 $nextVersion）',
+        syncMessage: '已同步 ${_remoteQuestions.length} 道远程题目（版本 $nextVersion）',
       );
       return true;
     } catch (e) {

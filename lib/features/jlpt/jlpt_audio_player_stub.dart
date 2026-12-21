@@ -10,3 +10,18 @@ Future<bool> playJlptUrlAudio({
 }
 
 void stopJlptUrlAudio() {}
+
+bool canPlayLiveTtsTurn({
+  required String text,
+  required String role,
+}) => false;
+
+Future<bool> playLiveTtsTurn({
+  required String text,
+  required String role,
+  double playbackRate = 1.0,
+}) async {
+  return false;
+}
+
+void stopLiveTtsTurn() {}

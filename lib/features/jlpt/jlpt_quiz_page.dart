@@ -149,6 +149,7 @@ class _JlptQuizPageState extends ConsumerState<JlptQuizPage>
     _examTimer?.cancel();
     _audioSessionToken++;
     stopJlptUrlAudio();
+    stopLiveTtsTurn();
     unawaited(_stopTts());
     super.dispose();
   }
@@ -175,6 +176,7 @@ class _JlptQuizPageState extends ConsumerState<JlptQuizPage>
   void _stopAllAudio({bool updateState = true}) {
     _audioSessionToken++;
     stopJlptUrlAudio();
+    stopLiveTtsTurn();
     unawaited(_stopTts());
     if (updateState && mounted && (_isPlayingAudio || _playingSlow)) {
       setState(() {
@@ -226,8 +228,40 @@ class _JlptQuizPageState extends ConsumerState<JlptQuizPage>
       }
     }
 
-    // 2. 回退到现有静态/在线 TTS 语音引擎
-    if (script != null && script.isNotEmpty && token == _audioSessionToken) {
+    // 2. 无固定 MP3 时，若在线神经语音可用且存在 audioTurns，按男女角色逐句带停顿播音
+    final turns = q.audioTurns;
+    var turnsHandled = false;
+    if (turns != null &&
+        turns.isNotEmpty &&
+        canPlayLiveTtsTurn(text: turns.first.text, role: turns.first.role)) {
+      var completedAll = true;
+      for (var i = 0; i < turns.length; i++) {
+        if (!mounted || token != _audioSessionToken) return;
+        final turn = turns[i];
+        if (i > 0) {
+          final pauseMs = turn.role == 'narrator' ? 950 : 480;
+          await Future.delayed(Duration(milliseconds: pauseMs));
+          if (!mounted || token != _audioSessionToken) return;
+        }
+        final ok = await playLiveTtsTurn(
+          text: turn.text,
+          role: turn.role,
+          playbackRate: slow ? 0.8 : 1.0,
+        );
+        if (!mounted || token != _audioSessionToken) return;
+        if (!ok) {
+          if (i == 0) completedAll = false;
+          break;
+        }
+      }
+      turnsHandled = completedAll;
+    }
+
+    // 3. 回退到现有静态/在线 TTS 或手机本地语音
+    if (!turnsHandled &&
+        script != null &&
+        script.isNotEmpty &&
+        token == _audioSessionToken) {
       await ref.read(ttsServiceProvider).speak(script, slow: slow);
     }
 
