@@ -4,6 +4,7 @@ import 'package:nihongo_evolution/core/services/tts_service.dart';
 import 'package:nihongo_evolution/features/vocab/vocab_repository.dart';
 import 'package:nihongo_evolution/widgets/interactive_example_text.dart';
 
+import 'grammar_cheatsheet_page.dart';
 import 'grammar_model.dart';
 import 'grammar_repository.dart';
 
@@ -143,6 +144,18 @@ class _GrammarPageState extends ConsumerState<GrammarPage> {
           ],
         ),
         actions: [
+          IconButton(
+            tooltip: '语法速查专题（特殊一类动词 / 呼应副词 / 易混辨析）',
+            onPressed: () {
+              ref.read(ttsServiceProvider).stop();
+              Navigator.of(context).push(
+                MaterialPageRoute(
+                  builder: (_) => const GrammarCheatsheetPage(),
+                ),
+              );
+            },
+            icon: const Icon(Icons.menu_book_rounded),
+          ),
           IconButton(
             tooltip: _isListView ? '切换到卡片模式' : '切换到列表速查',
             onPressed: () => setState(() => _isListView = !_isListView),
