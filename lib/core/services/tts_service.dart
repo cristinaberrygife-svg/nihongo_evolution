@@ -4,6 +4,8 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_tts/flutter_tts.dart';
 
+import 'web_edge_tts.dart';
+
 /// 全局日语语音朗读 Provider
 final ttsServiceProvider = Provider<TtsService>((ref) {
   final service = TtsService();
@@ -39,17 +41,11 @@ class _VoiceInfo {
     }
     return <String, String>{'name': name, 'locale': locale};
   }
-
-  @override
-  String toString() {
-    return '_VoiceInfo(name: $name, locale: $locale, quality: $quality, '
-        'gender: $gender, identifier: $identifier)';
-  }
 }
 
 enum _SetVoiceStatus { confirmedSuccess, unconfirmedNull, failed }
 
-/// 全站统一日语语音朗读服务
+/// 全站统一日语语音朗读服务：Web 端优先 Cloudflare Edge TTS，失败自动回退本地 TTS
 class TtsService {
   final FlutterTts _tts = FlutterTts();
   bool _initialized = false;
@@ -67,7 +63,6 @@ class TtsService {
 
   double _rateFor({required bool slow}) {
     if (kIsWeb) {
-      // iOS Safari 语速过慢会拉扯发虚，0.78~0.95 最自然
       return slow ? 0.78 : 0.95;
     }
     return slow ? 0.34 : 0.52;
@@ -95,8 +90,11 @@ class TtsService {
     return maleHints.any((h) => lower.contains(h.toLowerCase()));
   }
 
+  String _edgeVoiceForSpeaker(String? speaker) {
+    return _isMaleSpeaker(speaker) ? 'ja-JP-KeitaNeural' : 'ja-JP-NanamiNeural';
+  }
+
   double _pitchForSpeaker(String? speaker) {
-    // Web 端（尤其是 iOS Safari）严禁变调，否则声音会发扁变机械
     if (kIsWeb) return 1.0;
     if (speaker == null || speaker.isEmpty) return 1.0;
     return _isMaleSpeaker(speaker) ? 0.92 : 1.05;
@@ -178,7 +176,6 @@ class TtsService {
         lowerName.contains('sayaka');
   }
 
-  /// 是否明确为高音质/神经/优化版声线（排除 compact 精简版与旧桌面版）
   bool _isExplicitHighQuality(_VoiceInfo voice) {
     final combined =
         '${voice.name} ${voice.quality ?? ''} ${voice.identifier ?? ''}'
@@ -325,10 +322,7 @@ class TtsService {
     for (var attempt = 0; attempt < 3; attempt++) {
       try {
         rawVoices = await _tts.getVoices;
-      } catch (e) {
-        if (kDebugMode) {
-          debugPrint('[TTS][Diag] getVoices 异常 (attempt=${attempt + 1}): $e');
-        }
+      } catch (_) {
         rawVoices = null;
       }
       if (rawVoices is List && rawVoices.isNotEmpty) break;
@@ -384,10 +378,7 @@ class TtsService {
         _activeVoiceKey = voice.cacheKey;
       }
       return status;
-    } catch (e) {
-      if (kDebugMode) {
-        debugPrint('[TTS][Diag] setVoice 异常 payload=$payload: $e');
-      }
+    } catch (_) {
       return _SetVoiceStatus.failed;
     }
   }
@@ -395,10 +386,6 @@ class TtsService {
   Future<void> _applyVoiceForSpeaker(String? speaker) async {
     if (_jaVoices.isEmpty) return;
 
-    // Web 端策略：
-    // 1. 只有浏览器明确暴露了高音质日语声线（如 Kyoko 优化版 / Siri / Edge Nanami Natural）才显式 setVoice；
-    // 2. 否则不调用 setVoice，直接依赖 setLanguage('ja-JP')，让 iOS Safari 使用你在系统设置里选的日语声线，
-    //    避免把精简版 Kyoko 强行覆盖上去。
     if (kIsWeb) {
       final highQuality = _jaVoices.where(_isExplicitHighQuality).toList();
       if (highQuality.isEmpty) return;
@@ -412,7 +399,6 @@ class TtsService {
       return;
     }
 
-    // 原生端策略：按角色与声线分数优选
     final hasExplicitSpeaker = speaker != null && speaker.trim().isNotEmpty;
     final preferMale = _isMaleSpeaker(speaker);
 
@@ -467,19 +453,7 @@ class TtsService {
     }
   }
 
-  /// 排查用：返回当前浏览器/系统暴露的全部日语声线
-  Future<String> debugJapaneseVoices() async {
-    await _ensureInitialized();
-    if (_jaVoices.isEmpty) return '未获取到任何日语声线';
-    return _jaVoices
-        .map(
-          (v) =>
-              '${v.name} [${v.locale}] hq=${_isExplicitHighQuality(v)} score=${_voiceScore(v)}',
-        )
-        .join('\n');
-  }
-
-  /// 朗读日语文本，并在语音真正播完时返回（支持实时起播与逐词位置回调）
+  /// 朗读日语文本，并在语音真正播完时返回
   Future<void> speak(
     String text, {
     bool slow = false,
@@ -495,10 +469,27 @@ class TtsService {
         _activeSpeakCompleter != null && !_activeSpeakCompleter!.isCompleted;
     _finishActiveSpeak();
 
+    if (kIsWeb) {
+      stopWebEdgeTts();
+      if (wasSpeaking) {
+        await _tts.stop();
+      }
+      if (_speakSeq != seq) return;
+
+      final playedByEdge = await speakWithWebEdgeTts(
+        text: trimmed,
+        voice: _edgeVoiceForSpeaker(speaker),
+        playbackRate: slow ? 0.78 : 1.0,
+        onStart: onStart,
+        onProgress: onProgress,
+      );
+      if (playedByEdge || _speakSeq != seq) return;
+    }
+
+    // 兜底回退：原生端或云端不可用时走本地 flutter_tts
     await _ensureInitialized();
     if (_speakSeq != seq) return;
 
-    // 每次都强制声明日语，避免 Web 端切换页面或汉字文本时回退到中文/英文
     await _tts.setLanguage('ja-JP');
     await _applyVoiceForSpeaker(speaker);
     if (_speakSeq != seq) return;
@@ -548,6 +539,9 @@ class TtsService {
   Future<void> stop() async {
     _speakSeq++;
     _finishActiveSpeak();
+    if (kIsWeb) {
+      stopWebEdgeTts();
+    }
     await _tts.stop();
   }
 }

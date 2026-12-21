@@ -9,7 +9,7 @@
     it to work correctly.
 
     For more details:
-    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+- https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
 
     This is a placeholder for base href that will be replaced by the value of
     the `--base-href` argument provided to `flutter build`.
@@ -45,13 +45,211 @@
   <link rel="manifest" href="manifest.json">
 </head>
 <body>
+  <script>
+    window.__nihongoEdgeTts = (() => {
+      const BASE_URL = 'https://cloudflare-edge-tts.cristinaberrygife.workers.dev/tts';
+      const SILENT_WAV =
+        'data:audio/wav;base64,UklGRigAAABXQVZFZm10IBIAAAABAAEARKwAAIhYAQACABAAAABkYXRhAgAAAAEA';
+      const MAX_CACHE = 150;
+      const FETCH_TIMEOUT_MS = 10000;
+
+      const audio = new Audio();
+      audio.playsInline = true;
+      audio.preload = 'auto';
+
+      const cache = new Map(); // key -> blobUrl
+      let unlocked = false;
+      let currentSeq = 0;
+      let activeController = null;
+      let activeResolve = null;
+
+      function unlockAudio() {
+        if (unlocked) return;
+        unlocked = true;
+        if (currentSeq !== 0) return;
+        try {
+          audio.src = SILENT_WAV;
+          const p = audio.play();
+          if (p && typeof p.then === 'function') {
+            p.then(() => {
+              if (currentSeq === 0 && audio.src === SILENT_WAV) {
+                audio.pause();
+                audio.currentTime = 0;
+              }
+            }).catch(() => {
+              if (currentSeq === 0) unlocked = false;
+            });
+          }
+        } catch (_) {
+          if (currentSeq === 0) unlocked = false;
+        }
+      }
+
+      window.addEventListener('touchstart', unlockAudio, { capture: true, passive: true });
+      window.addEventListener('pointerdown', unlockAudio, { capture: true, passive: true });
+      window.addEventListener('click', unlockAudio, { capture: true, passive: true });
+
+      function putCache(key, blobUrl) {
+        if (cache.has(key)) {
+          cache.delete(key);
+        } else if (cache.size >= MAX_CACHE) {
+          const oldestKey = cache.keys().next().value;
+          const oldestUrl = cache.get(oldestKey);
+          cache.delete(oldestKey);
+          try {
+            URL.revokeObjectURL(oldestUrl);
+          } catch (_) {}
+        }
+        cache.set(key, blobUrl);
+      }
+
+      function clearAudioHandlers() {
+        audio.onloadedmetadata = null;
+        audio.onplay = null;
+        audio.ontimeupdate = null;
+        audio.onended = null;
+        audio.onerror = null;
+      }
+
+      function stop() {
+        currentSeq++;
+        if (activeController) {
+          try {
+            activeController.abort();
+          } catch (_) {}
+          activeController = null;
+        }
+        clearAudioHandlers();
+        try {
+          audio.pause();
+          audio.currentTime = 0;
+        } catch (_) {}
+        if (activeResolve) {
+          const r = activeResolve;
+          activeResolve = null;
+          r(true);
+        }
+      }
+
+      function playSrc(src, seq, textLen, playbackRate, onStart, onProgress) {
+        return new Promise((resolve) => {
+          if (seq !== currentSeq) {
+            resolve(true);
+            return;
+          }
+          activeResolve = resolve;
+          clearAudioHandlers();
+
+          let started = false;
+          const finish = (ok) => {
+            if (activeResolve === resolve) {
+              activeResolve = null;
+            }
+            clearAudioHandlers();
+            resolve(ok);
+          };
+
+          const applyRate = () => {
+            try {
+              audio.preservesPitch = true;
+              audio.webkitPreservesPitch = true;
+              audio.playbackRate = playbackRate;
+            } catch (_) {}
+          };
+
+          audio.onloadedmetadata = applyRate;
+          audio.onplay = () => {
+            applyRate();
+            if (!started) {
+              started = true;
+              if (typeof onStart === 'function') {
+                try {
+                  onStart();
+                } catch (_) {}
+              }
+            }
+          };
+          audio.ontimeupdate = () => {
+            if (typeof onProgress === 'function' && audio.duration > 0 && isFinite(audio.duration)) {
+              const ratio = Math.min(1, Math.max(0, audio.currentTime / audio.duration));
+              const end = Math.max(1, Math.round(textLen * ratio));
+              try {
+                onProgress(0, end);
+              } catch (_) {}
+            }
+          };
+          audio.onended = () => finish(true);
+          audio.onerror = () => finish(false);
+
+          try {
+            audio.src = src;
+            applyRate();
+            const playPromise = audio.play();
+            if (playPromise && typeof playPromise.catch === 'function') {
+              playPromise.catch(() => finish(false));
+            }
+          } catch (_) {
+            finish(false);
+          }
+        });
+      }
+
+      async function speak(text, voice, playbackRate, onStart, onProgress) {
+        stop();
+        const seq = currentSeq;
+        const cacheKey = `${voice}|${text}`;
+        const rate = playbackRate || 1.0;
+
+        if (cache.has(cacheKey)) {
+          const cachedUrl = cache.get(cacheKey);
+          putCache(cacheKey, cachedUrl);
+          return playSrc(cachedUrl, seq, text.length, rate, onStart, onProgress);
+        }
+
+        const controller = new AbortController();
+        activeController = controller;
+        const timer = setTimeout(() => controller.abort(), FETCH_TIMEOUT_MS);
+
+        try {
+          const res = await fetch(BASE_URL, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ text, voice }),
+            signal: controller.signal,
+          });
+          clearTimeout(timer);
+          if (seq !== currentSeq) return true;
+          if (!res.ok) return false;
+
+          const buf = await res.arrayBuffer();
+          if (seq !== currentSeq) return true;
+          if (!buf || buf.byteLength < 200) return false;
+
+          const blob = new Blob([buf], { type: 'audio/mpeg' });
+          const blobUrl = URL.createObjectURL(blob);
+          putCache(cacheKey, blobUrl);
+          return playSrc(blobUrl, seq, text.length, rate, onStart, onProgress);
+        } catch (_) {
+          clearTimeout(timer);
+          if (seq !== currentSeq) return true;
+          return false;
+        } finally {
+          if (activeController === controller) {
+            activeController = null;
+          }
+        }
+      }
+
+      return { speak, stop };
+    })();
+  </script>
   <!--
     You can customize the "flutter_bootstrap.js" script.
     This is useful to provide a custom configuration to the Flutter loader
     or to give the user feedback during the initialization process.
 
     For more details:
-    * https://docs.flutter.dev/platform-integration/web/initialization
+- https://docs.flutter.dev/platform-integration/web/initialization
   -->
   <script src="flutter_bootstrap.js" async></script>
 </body>
