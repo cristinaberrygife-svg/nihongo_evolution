@@ -1,5 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
+import 'kumo_transitions.dart';
+
 class AppTheme {
   static const Color _seedColor = Color(0xFF3F51B5); // 日式靛蓝
 
@@ -19,6 +21,8 @@ class AppTheme {
         backgroundColor: colorScheme.surface,
         foregroundColor: colorScheme.onSurface,
       ),
+      pageTransitionsTheme: kumoPageTransitionsTheme,
+      splashFactory: InkSparkle.splashFactory,
     );
   }
 }

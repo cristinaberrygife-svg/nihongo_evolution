@@ -1,9 +1,10 @@
-import 'dart:convert';
+﻿import 'dart:convert';
 
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:nihongo_evolution/core/services/tts_service.dart';
+import 'package:nihongo_evolution/widgets/kumo_press.dart';
 
 class GrammarCheatsheetPage extends ConsumerStatefulWidget {
   const GrammarCheatsheetPage({super.key});
@@ -29,6 +30,8 @@ class _GrammarCheatsheetPageState extends ConsumerState<GrammarCheatsheetPage> {
   List<dynamic> _counterList = [];
 
   VoidCallback? _stopTts;
+  String? _speakingKey;
+  int _speakTicket = 0;
 
   @override
   void initState() {
@@ -43,16 +46,33 @@ class _GrammarCheatsheetPageState extends ConsumerState<GrammarCheatsheetPage> {
     super.dispose();
   }
 
-  Future<void> _speak(String text) async {
-    final cleaned = text
+  String _cleanSpeechText(String text) {
+    return text
         .replaceAll(RegExp(r'（[^）]*）'), '')
         .replaceAll('／', '。')
         .replaceAll('—', '')
         .trim();
+  }
+
+  Future<void> _speak(String text, {String? key}) async {
+    final cleaned = _cleanSpeechText(text);
     if (cleaned.isEmpty) return;
+
+    final activeKey = key ?? cleaned;
+    final ticket = ++_speakTicket;
+    if (mounted) {
+      setState(() => _speakingKey = activeKey);
+    }
+
     final tts = ref.read(ttsServiceProvider);
     _stopTts = () => tts.stop();
-    await tts.speak(cleaned);
+    try {
+      await tts.speak(cleaned);
+    } finally {
+      if (mounted && ticket == _speakTicket) {
+        setState(() => _speakingKey = null);
+      }
+    }
   }
 
   Future<void> _loadData() async {
@@ -159,11 +179,11 @@ class _GrammarCheatsheetPageState extends ConsumerState<GrammarCheatsheetPage> {
                   Expanded(
                     child: TabBarView(
                       children: [
-                        _buildSpecialVerbsTab(cs),
-                        _buildAdverbsTab(cs),
-                        _buildConfusablesTab(cs),
-                        _buildKeigoTab(cs),
-                        _buildCounterTab(cs),
+                        _KeepAliveTab(child: _buildSpecialVerbsTab(cs)),
+                        _KeepAliveTab(child: _buildAdverbsTab(cs)),
+                        _KeepAliveTab(child: _buildConfusablesTab(cs)),
+                        _KeepAliveTab(child: _buildKeigoTab(cs)),
+                        _KeepAliveTab(child: _buildCounterTab(cs)),
                       ],
                     ),
                   ),
@@ -211,6 +231,7 @@ class _GrammarCheatsheetPageState extends ConsumerState<GrammarCheatsheetPage> {
         final masu = '${v['masu']}';
         final te = '${v['te']}';
         final nai = '${v['nai']}';
+        final wordKey = 'verb_word_$word';
 
         return Card(
           margin: const EdgeInsets.only(bottom: 8),
@@ -233,27 +254,31 @@ class _GrammarCheatsheetPageState extends ConsumerState<GrammarCheatsheetPage> {
                       '（${v['reading']}）',
                       style: TextStyle(color: cs.primary, fontSize: 14),
                     ),
-                    IconButton(
+                    const SizedBox(width: 8),
+                    KumoIconButton(
                       tooltip: '朗读单词',
-                      visualDensity: VisualDensity.compact,
-                      iconSize: 20,
-                      onPressed: () => _speak(word),
-                      icon: Icon(Icons.volume_up_rounded, color: cs.primary),
+                      icon: _speakingKey == wordKey
+                          ? Icons.graphic_eq_rounded
+                          : Icons.volume_up_rounded,
+                      active: _speakingKey == wordKey,
+                      size: 32,
+                      iconSize: 17,
+                      onTap: () => _speak(word, key: wordKey),
                     ),
                     const Spacer(),
                     _levelBadge(cs, '${v['level']}'),
                   ],
                 ),
-                const SizedBox(height: 2),
+                const SizedBox(height: 4),
                 Text('${v['meaning']}', style: const TextStyle(fontSize: 15)),
-                const SizedBox(height: 8),
+                const SizedBox(height: 10),
                 Wrap(
-                  spacing: 6,
-                  runSpacing: 6,
+                  spacing: 8,
+                  runSpacing: 8,
                   children: [
-                    _speakableChip(cs, 'ます形: $masu', masu),
-                    _speakableChip(cs, 'て形: $te', te),
-                    _speakableChip(cs, 'ない形: $nai', nai),
+                    _speakableChip(cs, 'ます形: $masu', masu, 'verb_m_$masu'),
+                    _speakableChip(cs, 'て形: $te', te, 'verb_t_$te'),
+                    _speakableChip(cs, 'ない形: $nai', nai, 'verb_n_$nai'),
                   ],
                 ),
                 if ((v['trap'] as String? ?? '').isNotEmpty) ...[
@@ -321,6 +346,9 @@ class _GrammarCheatsheetPageState extends ConsumerState<GrammarCheatsheetPage> {
             itemBuilder: (context, index) {
               final a = filtered[index] as Map;
               final exampleJp = '${a['exampleJp']}';
+              final key = 'adv_${index}_$exampleJp';
+              final active = _speakingKey == key;
+
               return Card(
                 margin: const EdgeInsets.only(bottom: 8),
                 child: Padding(
@@ -355,13 +383,13 @@ class _GrammarCheatsheetPageState extends ConsumerState<GrammarCheatsheetPage> {
                       const SizedBox(height: 8),
                       Container(
                         width: double.infinity,
-                        padding: const EdgeInsets.fromLTRB(10, 8, 4, 8),
+                        padding: const EdgeInsets.fromLTRB(10, 8, 8, 8),
                         decoration: BoxDecoration(
                           color: cs.surfaceContainerHighest,
-                          borderRadius: BorderRadius.circular(8),
+                          borderRadius: BorderRadius.circular(10),
                         ),
                         child: Row(
-                          crossAxisAlignment: CrossAxisAlignment.start,
+                          crossAxisAlignment: CrossAxisAlignment.center,
                           children: [
                             Expanded(
                               child: Column(
@@ -385,15 +413,14 @@ class _GrammarCheatsheetPageState extends ConsumerState<GrammarCheatsheetPage> {
                                 ],
                               ),
                             ),
-                            IconButton(
+                            const SizedBox(width: 8),
+                            KumoIconButton(
                               tooltip: '朗读例句',
-                              visualDensity: VisualDensity.compact,
-                              iconSize: 20,
-                              onPressed: () => _speak(exampleJp),
-                              icon: Icon(
-                                Icons.volume_up_rounded,
-                                color: cs.primary,
-                              ),
+                              icon: active
+                                  ? Icons.graphic_eq_rounded
+                                  : Icons.volume_up_rounded,
+                              active: active,
+                              onTap: () => _speak(exampleJp, key: key),
                             ),
                           ],
                         ),
@@ -450,13 +477,16 @@ class _GrammarCheatsheetPageState extends ConsumerState<GrammarCheatsheetPage> {
             children: items.map((raw) {
               final it = raw as Map;
               final example = '${it['example']}';
+              final key = 'conf_${g['id']}_$example';
+              final active = _speakingKey == key;
+
               return Container(
                 width: double.infinity,
                 margin: const EdgeInsets.only(top: 8),
-                padding: const EdgeInsets.fromLTRB(10, 10, 4, 8),
+                padding: const EdgeInsets.fromLTRB(10, 10, 8, 8),
                 decoration: BoxDecoration(
                   color: cs.surfaceContainerHighest,
-                  borderRadius: BorderRadius.circular(8),
+                  borderRadius: BorderRadius.circular(10),
                 ),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
@@ -477,7 +507,7 @@ class _GrammarCheatsheetPageState extends ConsumerState<GrammarCheatsheetPage> {
                         style: const TextStyle(fontSize: 13.5, height: 1.4),
                       ),
                     ),
-                    const SizedBox(height: 2),
+                    const SizedBox(height: 6),
                     Row(
                       children: [
                         Expanded(
@@ -489,15 +519,16 @@ class _GrammarCheatsheetPageState extends ConsumerState<GrammarCheatsheetPage> {
                             ),
                           ),
                         ),
-                        IconButton(
+                        const SizedBox(width: 8),
+                        KumoIconButton(
                           tooltip: '朗读例句',
-                          visualDensity: VisualDensity.compact,
-                          iconSize: 19,
-                          onPressed: () => _speak(example),
-                          icon: Icon(
-                            Icons.volume_up_rounded,
-                            color: cs.primary,
-                          ),
+                          icon: active
+                              ? Icons.graphic_eq_rounded
+                              : Icons.volume_up_rounded,
+                          active: active,
+                          size: 34,
+                          iconSize: 17,
+                          onTap: () => _speak(example, key: key),
                         ),
                       ],
                     ),
@@ -582,6 +613,8 @@ class _GrammarCheatsheetPageState extends ConsumerState<GrammarCheatsheetPage> {
               final sonkei = '${k['sonkei']}';
               final kenjo = '${k['kenjo']}';
               final exampleJp = '${k['exampleJp']}';
+              final exKey = 'keigo_ex_${index}_$exampleJp';
+              final exActive = _speakingKey == exKey;
 
               return Card(
                 margin: const EdgeInsets.only(bottom: 8),
@@ -618,6 +651,7 @@ class _GrammarCheatsheetPageState extends ConsumerState<GrammarCheatsheetPage> {
                         tagBg: cs.primaryContainer,
                         tagFg: cs.onPrimaryContainer,
                         text: sonkei,
+                        speakKey: 'keigo_s_${index}_$sonkei',
                       ),
                       const SizedBox(height: 6),
                       _keigoRow(
@@ -626,17 +660,18 @@ class _GrammarCheatsheetPageState extends ConsumerState<GrammarCheatsheetPage> {
                         tagBg: cs.tertiaryContainer,
                         tagFg: cs.onTertiaryContainer,
                         text: kenjo,
+                        speakKey: 'keigo_k_${index}_$kenjo',
                       ),
                       const SizedBox(height: 8),
                       Container(
                         width: double.infinity,
-                        padding: const EdgeInsets.fromLTRB(10, 8, 4, 8),
+                        padding: const EdgeInsets.fromLTRB(10, 8, 8, 8),
                         decoration: BoxDecoration(
                           color: cs.surfaceContainerHighest,
-                          borderRadius: BorderRadius.circular(8),
+                          borderRadius: BorderRadius.circular(10),
                         ),
                         child: Row(
-                          crossAxisAlignment: CrossAxisAlignment.start,
+                          crossAxisAlignment: CrossAxisAlignment.center,
                           children: [
                             Expanded(
                               child: Column(
@@ -660,15 +695,16 @@ class _GrammarCheatsheetPageState extends ConsumerState<GrammarCheatsheetPage> {
                                 ],
                               ),
                             ),
-                            IconButton(
+                            const SizedBox(width: 8),
+                            KumoIconButton(
                               tooltip: '朗读例句',
-                              visualDensity: VisualDensity.compact,
-                              iconSize: 19,
-                              onPressed: () => _speak(exampleJp),
-                              icon: Icon(
-                                Icons.volume_up_rounded,
-                                color: cs.primary,
-                              ),
+                              icon: exActive
+                                  ? Icons.graphic_eq_rounded
+                                  : Icons.volume_up_rounded,
+                              active: exActive,
+                              size: 34,
+                              iconSize: 17,
+                              onTap: () => _speak(exampleJp, key: exKey),
                             ),
                           ],
                         ),
@@ -700,8 +736,10 @@ class _GrammarCheatsheetPageState extends ConsumerState<GrammarCheatsheetPage> {
     required Color tagBg,
     required Color tagFg,
     required String text,
+    required String speakKey,
   }) {
     final canSpeak = text.trim().isNotEmpty && text.trim() != '—';
+    final active = _speakingKey == speakKey;
     return Row(
       children: [
         Container(
@@ -733,12 +771,13 @@ class _GrammarCheatsheetPageState extends ConsumerState<GrammarCheatsheetPage> {
           ),
         ),
         if (canSpeak)
-          IconButton(
+          KumoIconButton(
             tooltip: '朗读敬语',
-            visualDensity: VisualDensity.compact,
-            iconSize: 19,
-            onPressed: () => _speak(text),
-            icon: Icon(Icons.volume_up_rounded, color: cs.primary),
+            icon: active ? Icons.graphic_eq_rounded : Icons.volume_up_rounded,
+            active: active,
+            size: 32,
+            iconSize: 16,
+            onTap: () => _speak(text, key: speakKey),
           ),
       ],
     );
@@ -819,65 +858,86 @@ class _GrammarCheatsheetPageState extends ConsumerState<GrammarCheatsheetPage> {
               SizedBox(
                 width: double.infinity,
                 child: Wrap(
-                  spacing: 6,
-                  runSpacing: 6,
+                  spacing: 8,
+                  runSpacing: 8,
                   children: counts.map((raw) {
                     final c = raw as Map;
                     final kanji = '${c['k']}';
                     final reading = '${c['r']}';
                     final changed = c['c'] == true;
-                    return Material(
-                      color: changed
-                          ? cs.tertiaryContainer
-                          : cs.surfaceContainerHighest,
-                      borderRadius: BorderRadius.circular(8),
-                      child: InkWell(
-                        borderRadius: BorderRadius.circular(8),
-                        onTap: () => _speak(reading),
-                        child: Padding(
-                          padding: const EdgeInsets.symmetric(
-                            horizontal: 10,
-                            vertical: 6,
+                    final key = 'cnt_${g['counter']}_$kanji';
+                    final active = _speakingKey == key;
+
+                    return KumoPress(
+                      borderRadius: 10,
+                      pressedScale: 0.94,
+                      onTap: () => _speak(reading, key: key),
+                      child: AnimatedContainer(
+                        duration: const Duration(milliseconds: 140),
+                        padding: const EdgeInsets.symmetric(
+                          horizontal: 11,
+                          vertical: 7,
+                        ),
+                        decoration: BoxDecoration(
+                          color: active
+                              ? cs.primaryContainer
+                              : changed
+                              ? cs.tertiaryContainer
+                              : cs.surfaceContainerHighest,
+                          borderRadius: BorderRadius.circular(10),
+                          border: Border.all(
+                            color: active
+                                ? cs.primary.withValues(alpha: 0.6)
+                                : cs.outlineVariant.withValues(alpha: 0.45),
+                            width: 0.8,
                           ),
-                          child: Column(
-                            mainAxisSize: MainAxisSize.min,
-                            crossAxisAlignment: CrossAxisAlignment.start,
-                            children: [
-                              Row(
-                                mainAxisSize: MainAxisSize.min,
-                                children: [
-                                  Text(
-                                    kanji,
-                                    style: TextStyle(
-                                      fontSize: 13.5,
-                                      fontWeight: FontWeight.bold,
-                                      color: changed
-                                          ? cs.onTertiaryContainer
-                                          : null,
-                                    ),
-                                  ),
-                                  const SizedBox(width: 4),
-                                  Icon(
-                                    Icons.volume_up_rounded,
-                                    size: 13,
-                                    color: changed
+                        ),
+                        child: Column(
+                          mainAxisSize: MainAxisSize.min,
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Row(
+                              mainAxisSize: MainAxisSize.min,
+                              children: [
+                                Text(
+                                  kanji,
+                                  style: TextStyle(
+                                    fontSize: 13.5,
+                                    fontWeight: FontWeight.bold,
+                                    color: active
+                                        ? cs.onPrimaryContainer
+                                        : changed
                                         ? cs.onTertiaryContainer
-                                        : cs.onSurfaceVariant,
+                                        : null,
                                   ),
-                                ],
-                              ),
-                              const SizedBox(height: 2),
-                              Text(
-                                reading,
-                                style: TextStyle(
-                                  fontSize: 12,
-                                  color: changed
+                                ),
+                                const SizedBox(width: 4),
+                                Icon(
+                                  active
+                                      ? Icons.graphic_eq_rounded
+                                      : Icons.volume_up_rounded,
+                                  size: 13,
+                                  color: active
+                                      ? cs.onPrimaryContainer
+                                      : changed
                                       ? cs.onTertiaryContainer
                                       : cs.onSurfaceVariant,
                                 ),
+                              ],
+                            ),
+                            const SizedBox(height: 2),
+                            Text(
+                              reading,
+                              style: TextStyle(
+                                fontSize: 12,
+                                color: active
+                                    ? cs.onPrimaryContainer
+                                    : changed
+                                    ? cs.onTertiaryContainer
+                                    : cs.onSurfaceVariant,
                               ),
-                            ],
-                          ),
+                            ),
+                          ],
                         ),
                       ),
                     );
@@ -909,29 +969,72 @@ class _GrammarCheatsheetPageState extends ConsumerState<GrammarCheatsheetPage> {
     );
   }
 
-  Widget _speakableChip(ColorScheme cs, String label, String speechText) {
-    return Material(
-      color: cs.surfaceContainerHighest,
-      borderRadius: BorderRadius.circular(6),
-      child: InkWell(
-        borderRadius: BorderRadius.circular(6),
-        onTap: () => _speak(speechText),
-        child: Padding(
-          padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
-          child: Row(
-            mainAxisSize: MainAxisSize.min,
-            children: [
-              Text(label, style: const TextStyle(fontSize: 12.5)),
-              const SizedBox(width: 4),
-              Icon(
-                Icons.volume_up_rounded,
-                size: 14,
-                color: cs.onSurfaceVariant,
-              ),
-            ],
+  Widget _speakableChip(
+    ColorScheme cs,
+    String label,
+    String speechText,
+    String speakKey,
+  ) {
+    final active = _speakingKey == speakKey;
+    return KumoPress(
+      borderRadius: 9,
+      pressedScale: 0.94,
+      onTap: () => _speak(speechText, key: speakKey),
+      child: AnimatedContainer(
+        duration: const Duration(milliseconds: 140),
+        padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
+        decoration: BoxDecoration(
+          color: active ? cs.primaryContainer : cs.surfaceContainerHighest,
+          borderRadius: BorderRadius.circular(9),
+          border: Border.all(
+            color: active
+                ? cs.primary.withValues(alpha: 0.55)
+                : cs.outlineVariant.withValues(alpha: 0.5),
+            width: 0.8,
           ),
+        ),
+        child: Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Text(
+              label,
+              style: TextStyle(
+                fontSize: 12.5,
+                fontWeight: FontWeight.w500,
+                color: active ? cs.onPrimaryContainer : null,
+              ),
+            ),
+            const SizedBox(width: 5),
+            Icon(
+              active ? Icons.graphic_eq_rounded : Icons.volume_up_rounded,
+              size: 14,
+              color: active ? cs.onPrimaryContainer : cs.onSurfaceVariant,
+            ),
+          ],
         ),
       ),
     );
   }
 }
+
+class _KeepAliveTab extends StatefulWidget {
+  const _KeepAliveTab({required this.child});
+
+  final Widget child;
+
+  @override
+  State<_KeepAliveTab> createState() => _KeepAliveTabState();
+}
+
+class _KeepAliveTabState extends State<_KeepAliveTab>
+    with AutomaticKeepAliveClientMixin {
+  @override
+  bool get wantKeepAlive => true;
+
+  @override
+  Widget build(BuildContext context) {
+    super.build(context);
+    return widget.child;
+  }
+}
+
